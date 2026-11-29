@@ -1,4 +1,4 @@
-# 最終実行: 2026-11-29T01:51:51Z UTC / 成功: 1 / 失敗: 134
+# 最終実行: 2026-11-29T01:56:10Z UTC / 成功: 0 / 失敗: 135
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-09-22_note記事_墓参り_年に何度行くかは家によって違う… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-06_note記事_風除室_玄関の前にもうひとつ部屋がある… は写真待ち。自動取得しない
@@ -190,3 +190,4 @@
   ✗ 2026-11-11_note記事_するめ_乾いているのに食べ物だと分かる  (tried ['鯣', 'するめ 干物', 'するめ']): RuntimeError — 候補なし（query='するめ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 4, 'too_tall': 3, 'too_small': 3, 'nonjp': 1, 'jp_first': 1, 'place_in_name': 1}
   ✗ 2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる  (tried ['中華そば 生卵', 'ラーメン 卵黄']): RuntimeError — 候補なし（query='ラーメン 卵黄'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
   ✗ 2026-11-13_note記事_塩昆布_少しで足りるのでなかなか減らない  (tried ['塩吹き昆布', 'shio kombu', '塩昆布 小鉢', '塩昆布']): RuntimeError — 候補なし（query='塩昆布'） diag={'pages': 6, 'img': 6, 'nonphoto': 2, 'nojp_hint': 1, 'jp_first': 1, 'rejected_md5': 1, 'place_in_name': 2}
+  ✗ 2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている  (tried ['おにぎり', 'おむすび', '握り飯']): RuntimeError — 候補なし（query='握り飯'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_tall': 2, 'nojp_hint': 8, 'too_small': 2, 'jp_first': 0}
