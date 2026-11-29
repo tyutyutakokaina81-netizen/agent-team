@@ -2587,6 +2587,7 @@ except Exception as _e51:
     add("R51 noteログインの生存", "STALE", f"判定不能: {type(_e51).__name__} {str(_e51)[:60]}")
 
 
+
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
 results.sort(key=lambda r: order.get(r[1], 9))

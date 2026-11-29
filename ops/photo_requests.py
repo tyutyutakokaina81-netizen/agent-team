@@ -14,6 +14,7 @@
   python3 ops/photo_requests.py              # 画面に出す
   python3 ops/photo_requests.py --write      # ops/photo_requests.md に書き出す
 """
+import json
 import os
 import re
 import sys
@@ -51,30 +52,82 @@ def parse(path):
     return items
 
 
+def _published_titles():
+    """公開台帳のタイトル集合。無ければ空集合（判定を諦める）。"""
+    try:
+        with open(os.path.join(ROOT, "CDO/outputs/note_publisher/published_registry.json"),
+                  encoding="utf-8") as f:
+            return {e.get("title", "") for e in json.load(f) if isinstance(e, dict)}
+    except Exception:
+        return set()
+
+
+def _is_published(stem, pubtitles):
+    """その記事がもう公開されているか。
+
+    ★2026-11-29 追加。**なぜ分ける必要があるか**＝
+      この一覧の見出しは長いあいだ「どれも**1枚あれば公開できる**」だったが、
+      **実測したら 40本のうち 22本はすでに公開済み**だった。
+      公開済みのものに要るのは「公開」ではなく **`bash ops/fix_header_images.sh` での後付け**で、
+      **急ぐ理由がまるで違う。**
+      ⚠️**全部を同じ緊急度で並べると、オーナーは「40本も撮るのか」と見てしまい、
+      いちばん効く18本（撮れば1本出せる）が埋もれる。**
+    """
+    try:
+        with open(os.path.join(ROOT, "CMO/outputs", stem + ".md"), encoding="utf-8") as f:
+            src = f.read()
+    except OSError:
+        return False
+    m = re.search(r"##\s*タイトル\s*\n+```\s*\n(.+?)\n```", src, re.S)
+    if m and m.group(1).strip() in pubtitles:
+        return True
+    return os.path.exists(os.path.join(ROOT, "drafts/published", stem + ".md"))
+
+
+def _block(L, i, stem, b):
+    name = stem.split("_note記事_", 1)[-1] if "_note記事_" in stem else stem
+    L += [f"## {i}. {name.split('_')[0]}", "", f"`{stem}`", ""]
+    for x in b.get("撮", ["（撮るものの指定が `_await_photo.txt` に無い）"]):
+        L.append(f"- **撮る**: {x}")
+    for x in b.get("避", []):
+        L.append(f"- ⚠️ **写さない**: {x}")
+    for x in b.get("備", []):
+        L.append(f"- 備考: {x}")
+    L.append("")
+
+
 def render(items):
     shoot = [(s, b) for s, b in items if "保留" not in b]
     hold = [(s, b) for s, b in items if "保留" in b]
+    pubtitles = _published_titles()
+    unpub = [(s, b) for s, b in shoot if not _is_published(s, pubtitles)]
+    pubbed = [(s, b) for s, b in shoot if _is_published(s, pubtitles)]
     L = ["# 写真おねがいリスト（自動生成）", "",
          "> `CDO/outputs/note_publisher/thumbnails/_await_photo.txt` から生成。",
          "> **このファイルは直接編集しない**（上書きされる）。中身を直すなら",
          "> `_await_photo.txt` の `#撮:` `#避:` の行を直す。",
          "> 生成: `python3 ops/photo_requests.py --write`", "",
-         f"**{len(shoot)}本**。どれも**1枚あれば公開できる**。",
+         f"## いま撮ると何が起きるか（合計 {len(shoot)}本）", "",
+         f"| | 本数 | 1枚撮ると |",
+         f"|---|---|---|",
+         f"| **A 未公開** | **{len(unpub)}本** | ★**その記事が1本公開できる**（完成済みで、写真だけ待っている） |",
+         f"| B 公開済み | {len(pubbed)}本 | 見出し画像が後から付く（`bash ops/fix_header_images.sh`） |", "",
+         "★**急ぐのは A のほうです。** B は公開そのものは終わっているので、いつでも構いません。",
          "撮ったら: `bash ops/use_my_photo.sh <写真> <記事名の一部>`", "",
          "どれにも共通の注意（A4・却下型）:", "",
          "- 人の顔（とくに子ども）／個人名が読める物／表札・郵便物・宛名",
          "- 店名・業者名・電話番号・商品の箱や袋の銘柄",
-         "- 政治的な掲示物／絵画・イラスト／加工・合成した画像", ""]
-    for i, (stem, b) in enumerate(shoot, 1):
-        name = stem.split("_note記事_", 1)[-1] if "_note記事_" in stem else stem
-        L += [f"## {i}. {name.split('_')[0]}", "", f"`{stem}`", ""]
-        for x in b.get("撮", ["（撮るものの指定が `_await_photo.txt` に無い）"]):
-            L.append(f"- **撮る**: {x}")
-        for x in b.get("避", []):
-            L.append(f"- ⚠️ **写さない**: {x}")
-        for x in b.get("備", []):
-            L.append(f"- 備考: {x}")
-        L.append("")
+         "- 政治的な掲示物／絵画・イラスト／加工・合成した画像", "",
+         "---", "",
+         f"# A. 未公開 — 1枚で1本出せる（{len(unpub)}本）", ""]
+    for i, (stem, b) in enumerate(unpub, 1):
+        _block(L, i, stem, b)
+    L += ["---", "",
+          f"# B. 公開済み — 見出し画像を後から付ける（{len(pubbed)}本）", "",
+          "> こちらは**公開は終わっています**。写真が届いたら",
+          "> `bash ops/fix_header_images.sh` で note 側に後付けします。", ""]
+    for i, (stem, b) in enumerate(pubbed, 1):
+        _block(L, i, stem, b)
     if hold:
         L += ["---", "", "## 保留（写真依頼ではない）", ""]
         for stem, b in hold:
