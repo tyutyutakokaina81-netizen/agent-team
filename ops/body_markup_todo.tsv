@@ -1,0 +1,47 @@
+# 本文の記号を外す（公開済みぶん）— owner の Mac で実行
+# 形式: NID<TAB>記事md<TAB>状態  （DONE を書き込むと次回とばす）
+# なぜ: 2026-10-27〜11-14 に code が本文へ ★/⚠️/太字を大量に入れてしまい、
+#       note 上で読者にそのまま見えていた（オーナー指摘「記事の文章が読みづらい」）。
+#       md は 2026-11-29 に直したので、note 側を差し替える。
+n24009d30d300	CMO/outputs/2026-10-27_note記事_宇都宮の餃子_完成は買った人の台所でやる.md	TODO
+neeeccf913427	CMO/outputs/2026-10-28_note記事_瓦そば_器のほうが運べない.md	TODO
+na9a0b02131ac	CMO/outputs/2026-10-28_note記事_高野豆腐_凍らせて乾かした豆腐が棚に置いてある.md	TODO
+nf31d24723912	CMO/outputs/2026-10-29_note記事_きりたんぽ_主食が鍋の中に立っている.md	TODO
+n8d51a4375052	CMO/outputs/2026-10-30_note記事_じゃこ天_取り除く工程が無い.md	TODO
+n50cf6078d560	CMO/outputs/2026-10-30_note記事_もやし_暗いところで育った野菜.md	TODO
+n638fe139eb5d	CMO/outputs/2026-10-30_note記事_物置_庭に金属の箱が置いてある.md	TODO
+n2c8fefb01865	CMO/outputs/2026-10-31_note記事_ひじき_黒いまま戻ってくる乾物.md	TODO
+n5632e94c2856	CMO/outputs/2026-10-31_note記事_ブロック塀_灰色の壁が道を区切っている.md	TODO
+n6e9ba58d6cc1	CMO/outputs/2026-10-31_note記事_芋煮_一人分が無い.md	TODO
+n00213d7a258a	CMO/outputs/2026-11-01_note記事_しいたけ_裏を返してから決める.md	TODO
+nd16f8b69dbe0	CMO/outputs/2026-11-01_note記事_押し入れ_閉めてあるもうひとつの部屋.md	TODO
+n511803434d6e	CMO/outputs/2026-11-01_note記事_牛たん_端のほうが名前を持った.md	TODO
+nac009ac768fd	CMO/outputs/2026-11-02_note記事_ほうれん草_根元の赤いところを捨てるかどうか.md	TODO
+n4557ef5510c6	CMO/outputs/2026-11-02_note記事_佐世保バーガー_名前に場所しか入っていない.md	TODO
+n5d11d97849fc	CMO/outputs/2026-11-02_note記事_雨戸_壁の中にいる戸.md	TODO
+n605986b1398f	CMO/outputs/2026-11-03_note記事_塩鮭_切り身で買って一切れずつ焼く.md	TODO
+n5c0e719b133d	CMO/outputs/2026-11-03_note記事_洗濯ばさみ_冬のあいだ外で固くなっていく.md	TODO
+n188e9ee375f0	CMO/outputs/2026-11-03_note記事_讃岐うどん_店でも最後は客がやるらしい.md	TODO
+ncc12155dc118	CMO/outputs/2026-11-04_note記事_換気扇_家に一か所だけ開けてある穴.md	TODO
+ne18f20a70d32	CMO/outputs/2026-11-04_note記事_浜松餃子_同じ料理が盛り方で別の名前になる.md	TODO
+nf24a196e0506	CMO/outputs/2026-11-04_note記事_片栗粉_味を知らないまま使っている.md	TODO
+nda77e114aee2	CMO/outputs/2026-11-05_note記事_かつお節_削ってから使う.md	TODO
+n8ccfd5db1d8b	CMO/outputs/2026-11-05_note記事_南天_冬に庭だけ赤い.md	TODO
+n7de19eeab87d	CMO/outputs/2026-11-05_note記事_味噌煮込みうどん_湯を使わない麺.md	TODO
+n4d781f6c5507	CMO/outputs/2026-11-06_note記事_ガードレール_向こうが見えるのに通れない.md	TODO
+n3eb27a57d3a7	CMO/outputs/2026-11-06_note記事_卵かけご飯_火を使わない料理.md	TODO
+nddcd9648c02d	CMO/outputs/2026-11-06_note記事_盛岡冷麺_辛さをあとから足す.md	TODO
+n96491aae8cae	CMO/outputs/2026-11-07_note記事_いきなり団子_名前が作る速さを言っている.md	TODO
+ne99a074c2ee5	CMO/outputs/2026-11-07_note記事_やかん_暖房の上でついでに湯ができている.md	TODO
+n31eb8badd767	CMO/outputs/2026-11-07_note記事_茶碗蒸し_箸で食べない和食.md	TODO
+n269d69b9d45e	CMO/outputs/2026-11-08_note記事_たい焼き_尾まであんが入っているかどうか.md	TODO
+n7d002d31221a	CMO/outputs/2026-11-08_note記事_出雲そば_器から器へつゆを移す.md	TODO
+nc748eb973523	CMO/outputs/2026-11-08_note記事_急須_取っ手が横についている.md	TODO
+n2d83483be89f	CMO/outputs/2026-11-09_note記事_味噌汁_毎日出てくるのに作り方を習っていない.md	TODO
+nb2ccb22cccf6	CMO/outputs/2026-11-09_note記事_座布団_人が来るときだけ出てくる.md	TODO
+n578b86d1850c	CMO/outputs/2026-11-09_note記事_横手やきそば_家で作れる料理に土地の名前がついている.md	TODO
+n92190f7d7190	CMO/outputs/2026-11-10_note記事_五平餅_ご飯を串に刺して焼く.md	TODO
+n090ad9b1d3a7	CMO/outputs/2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる.md	TODO
+n2f79ca59e067	CMO/outputs/2026-11-11_note記事_風呂敷_形が決まっていない入れもの.md	TODO
+n4eee2e9b6843	CMO/outputs/2026-11-12_note記事_涙巻き_名前が食べた人の反応になっている.md	TODO
+n37a11a94ef3e	CMO/outputs/2026-11-22_note記事_泡盛コーヒー_限定が限定でなくなる.md	TODO

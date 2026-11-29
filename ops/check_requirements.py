@@ -2588,6 +2588,40 @@ except Exception as _e51:
 
 
 
+# R52 本文の記号:
+# 2026-11-29 にオーナーから「記事の文章が読みづらい／修正して欲しい」と指摘されて作った。
+# 数えたら **11月の記事は本文の行の49%（最新は78%）が `★` で始まり、84%が太字**だった。
+# **5月〜10月26日の410本は 0%**＝元のスタイルではなく、**2026-10-27 から code が持ち込んだ癖**。
+# `★` `★★` `★★★` は**検証ノートで使う自分用の強調の段階**で、**読者には意味が伝わらない。**
+# ★★★**これは語数のような曖昧な指標ではない**＝**本文ブロックの `★` は、常に誤り。**
+#   （同じ日に「検索語が4語以上なら警告」という検査を作って**取り下げた**。
+#     あちらは `薬缶` のような正しい語まで鳴ったが、こちらは誤検知しようがない）
+# 直す道具: `python3 ops/clean_body_markup.py --go`（md）
+#           `bash ops/fix_body_markup.sh --all`（公開済みの note 側）
+try:
+    _bad52 = []
+    for _f52 in sorted(glob.glob(os.path.join(ROOT, "CMO/outputs/*note記事*.md"))):
+        try:
+            _s52 = open(_f52, encoding="utf-8").read()
+        except OSError:
+            continue
+        _m52 = re.search(r"##\s*本文\s*\n+```\s*\n(.*?)\n```", _s52, re.S)
+        if _m52 and "★" in _m52.group(1):
+            _bad52.append(os.path.basename(_f52)[:-3])
+    if _bad52:
+        add("R52 本文の記号", "BROKEN",
+            f"**本文ブロックに `★` が入っている記事が {len(_bad52)}本**（例: {_bad52[0][:34]}…）"
+            " → `★` は検証ノート用の自分用の記号で、**読者には意味が伝わらない**。"
+            "`python3 ops/clean_body_markup.py --go` で外す。"
+            "**公開済みなら note 側も**＝`bash ops/fix_body_markup.sh --all`")
+    else:
+        add("R52 本文の記号", "OK",
+            f"記事 {len(glob.glob(os.path.join(ROOT, 'CMO/outputs/*note記事*.md')))}本の本文に "
+            "`★` の混入なし（読者に見えるのは文章だけ）")
+except Exception as _e52:
+    add("R52 本文の記号", "STALE", f"判定不能: {type(_e52).__name__} {str(_e52)[:60]}")
+
+
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
 results.sort(key=lambda r: order.get(r[1], 9))
