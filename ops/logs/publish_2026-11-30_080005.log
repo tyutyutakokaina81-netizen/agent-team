@@ -1,0 +1,114 @@
+=== publish run 2026-11-30_080005 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+=== summary(無料): published=0 failed=0 thumb_fail=0 ===
+=== summary(有料): published=0 failed=0 ===
+=== コメント収集（新着10本＋backlog15本） ===
+[1/2] 麺が、おかずの側にいる。— 徳島ラーメン（お取り寄せ㊱）
+[2/2] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 2 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/1] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 1 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/20] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[2/20] 氷見牛は、里山で育つ知る人ぞ知る牛だ。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[3/20] 岩瀬の家が大きいのは、北前船の商いの名残だ。
+[4/20] 富山で「甘えび」を頼むと、白えびは出てこない。
+[5/20] 日本でいちばん高いところから、水が落ちている。— 富山「
+[6/20] 冬じゃない。富山湾の岩ガキは、夏に食べる牡蠣だ。
+[7/20] 富山のガラス美術館は、図書館と同じ建物の中にある。
+[8/20] 【無料より使いやすい】フリーランスの収支管理Google
+[9/20] 工場の町の昼飯が、名物になっている。— 三重・四日市とん
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n9956d2c2e04b.html を保存
+    API命中: https://note.com/api/v3/notes/n9956d2c2e04b/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[10/20] ごぼう：土のついたまま売っている根
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n3ca8daa5ac15.html を保存
+    API命中: https://note.com/api/v3/notes/n3ca8daa5ac15/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[11/20] こたつ：机の下だけを暖める
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_nbb5afbfa26b7.html を保存
+    API命中: https://note.com/api/v3/notes/nbb5afbfa26b7/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[12/20] 甘いのとしょっぱいのが、同じ顔で並んでいる。— 長野・お
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n9a90b3cfd766.html を保存
+    API命中: https://note.com/api/v3/notes/n9a90b3cfd766/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[13/20] みかん：皮を、道具なしでむく
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n82dad849e1cb.html を保存
+    API命中: https://note.com/api/v3/notes/n82dad849e1cb/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[14/20] 仏壇と神棚：ひとつの家に、祈る場所が二つある
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_na5fac95f2eb2.html を保存
+    API命中: https://note.com/api/v3/notes/na5fac95f2eb2/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[15/20] 秋刀魚：日本の秋の魚。ただし富山では、少し事情が違う
+[16/20] 富山の電気は、冬に降った雪でできている
+[17/20] 立山の紅葉：日本の紅葉は十一月、と思っている人へ
+[18/20] 焼き芋：この二十年で、日本の芋は「ほくほく」から「ねっと
+[19/20] 夕方のチャイム：町じゅうのスピーカーが、決まった時刻に音
+[20/20] メジマグロ — 夜明けの海から、食卓まで
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 2 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
+[1/2] 麺が、おかずの側にいる。— 徳島ラーメン（お取り寄せ㊱）
+[2/2] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 2 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/1] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 1 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/20] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[2/20] 氷見牛は、里山で育つ知る人ぞ知る牛だ。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[3/20] 岩瀬の家が大きいのは、北前船の商いの名残だ。
+[4/20] 富山で「甘えび」を頼むと、白えびは出てこない。
+[5/20] 日本でいちばん高いところから、水が落ちている。— 富山「
+[6/20] 冬じゃない。富山湾の岩ガキは、夏に食べる牡蠣だ。
+[7/20] 富山のガラス美術館は、図書館と同じ建物の中にある。
+[8/20] 【無料より使いやすい】フリーランスの収支管理Google
+[9/20] 工場の町の昼飯が、名物になっている。— 三重・四日市とん
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n9956d2c2e04b.html を保存
+    API命中: https://note.com/api/v3/notes/n9956d2c2e04b/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[10/20] ごぼう：土のついたまま売っている根
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n3ca8daa5ac15.html を保存
+    API命中: https://note.com/api/v3/notes/n3ca8daa5ac15/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[11/20] こたつ：机の下だけを暖める
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_nbb5afbfa26b7.html を保存
+    API命中: https://note.com/api/v3/notes/nbb5afbfa26b7/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[12/20] 甘いのとしょっぱいのが、同じ顔で並んでいる。— 長野・お
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n9a90b3cfd766.html を保存
+    API命中: https://note.com/api/v3/notes/n9a90b3cfd766/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[13/20] みかん：皮を、道具なしでむく
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n82dad849e1cb.html を保存
+    API命中: https://note.com/api/v3/notes/n82dad849e1cb/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[14/20] 仏壇と神棚：ひとつの家に、祈る場所が二つある
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_na5fac95f2eb2.html を保存
+    API命中: https://note.com/api/v3/notes/na5fac95f2eb2/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[15/20] 秋刀魚：日本の秋の魚。ただし富山では、少し事情が違う
+[16/20] 富山の電気は、冬に降った雪でできている
+[17/20] 立山の紅葉：日本の紅葉は十一月、と思っている人へ
+[18/20] 焼き芋：この二十年で、日本の芋は「ほくほく」から「ねっと
+[19/20] 夕方のチャイム：町じゅうのスピーカーが、決まった時刻に音
+[20/20] メジマグロ — 夜明けの海から、食卓まで
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 2 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
+posted: ops/outbox/2026-11-30_001_cowork_code.yaml  id=2026-11-30_001

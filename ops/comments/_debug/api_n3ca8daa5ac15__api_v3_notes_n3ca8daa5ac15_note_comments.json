@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-11-13T08:46:23.530+09:00",
    "updated_at": "2026-11-13T08:46:23.530+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "d5df541b018949f3deafcca8d283f57d",
     "urlname": "ozconsultingeasy",
@@ -38,7 +38,51 @@
    "note_key": "n3ca8daa5ac15",
    "is_blocked": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "ncbf06a9980ae9",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "ごぼうの記事を読んでくださって、ありがとうございます。「根を食べる」が説明しにくい、というところまでは書きましたが、その先にそういう話があるとは知りませんでした。自分では確かめようがないので中身には踏み込めませんけれど、何がふつうかが土地ごとに違うというのは、おっしゃるとおり根が深いのだと思います。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 1,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-11-20T08:03:53.849+09:00",
+    "updated_at": "2026-11-20T08:03:53.849+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "d5df541b018949f3deafcca8d283f57d",
+     "urlname": "ozconsultingeasy",
+     "nickname": "刻空",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/261487970/profile_0207c79d5a95b79d85e934fa294a3300.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n3ca8daa5ac15",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,
