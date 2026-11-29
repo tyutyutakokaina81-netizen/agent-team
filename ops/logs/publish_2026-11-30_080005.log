@@ -112,3 +112,77 @@ Already up to date.
   未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
   未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
 posted: ops/outbox/2026-11-30_001_cowork_code.yaml  id=2026-11-30_001
+[main 5ee23fe6] cowork auto: publish 0/0 paid=0/0 thumb_fail=0 (2026-11-30_080005)
+ 55 files changed, 14588 insertions(+), 154 deletions(-)
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n00213d7a258a.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n090ad9b1d3a7.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n188e9ee375f0.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n24009d30d300.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n269d69b9d45e.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n2c8fefb01865.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n2d83483be89f.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n2f79ca59e067.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n31eb8badd767.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n37a11a94ef3e.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n3eb27a57d3a7.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n4557ef5510c6.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n4d781f6c5507.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n4eee2e9b6843.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n50cf6078d560.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n511803434d6e.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n5632e94c2856.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n578b86d1850c.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n5c0e719b133d.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n5d11d97849fc.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n605986b1398f.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n638fe139eb5d.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n6e9ba58d6cc1.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n7d002d31221a.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n7de19eeab87d.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n8ccfd5db1d8b.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n8d51a4375052.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n92190f7d7190.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/n96491aae8cae.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/na9a0b02131ac.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nac009ac768fd.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nb2ccb22cccf6.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nc748eb973523.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/ncc12155dc118.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nd16f8b69dbe0.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nda77e114aee2.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nddcd9648c02d.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/ne18f20a70d32.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/ne99a074c2ee5.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/neeeccf913427.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nf24a196e0506.txt
+ create mode 100644 CDO/outputs/note_publisher/_before_update/nf31d24723912.txt
+ create mode 100644 ops/logs/publish_2026-11-30_080005.log
+ create mode 100644 ops/outbox/2026-11-30_001_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   e8a96739..5ee23fe6  main -> main
+done. published=0 failed=0 paid=0/0 thumb_fail=0  log=ops/logs/publish_2026-11-30_080005.log
+
+=== 売る導線(sell_flow)が未完のため続けて実行します ===
+=== sell_flow 2026-11-30_080204 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+
+※ 8/19の事故で本文7文字の有料note3本が¥300で公開されたままなら、先に下げてください:
+    bash ops/finish_pending.sh --go
+
+=== ① 有料note(¥500)を公開 ===
+✅ 入口記事のURLは差し込み済みです。①②をとばします。
+   差し込み済みURL: （見つかりません・手で確認してください）
+
+✗ 有料noteのURLが取れませんでした。**入口記事は公開しません**（行き先の無いリンクを出さないため）。
+  noteの管理画面で公開されているか見て、URLが分かったら:
+    bash ops/sell_flow.sh --go --paid-url <そのURL>
+⚠️ sell_flow が途中で止まりました（上のログに理由）
+
+=== 有料note導線の差し込み（済 43 本／今回 10 本まで）===
+対象がありません（すべて処理済みか、条件に合う記事なし）。
+=== 結果: 更新 0 / スキップ 0 / 失敗 0（対象なし＝すべて処理済み・正常） ===
+posted: ops/outbox/2026-11-30_002_cowork_code.yaml  id=2026-11-30_002
