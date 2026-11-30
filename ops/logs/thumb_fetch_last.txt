@@ -1,36 +1,24 @@
-# 最終実行: 2026-11-30T03:27:54Z UTC / 成功: 1 / 失敗: 133
+# 最終実行: 2026-11-30T03:33:29Z UTC / 成功: 11 / 失敗: 133
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-09-22_note記事_墓参り_年に何度行くかは家によって違う… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-06_note記事_風除室_玄関の前にもうひとつ部屋がある… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-09_note記事_肉ケーキ_形だけを借りている… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-16_note記事_灯油を買う_燃料を自分で運ぶ暖房… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-18_note記事_ゴミ出し_曜日で出せるものが決まっている… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-19_note記事_部屋干し_冬は外に干せない… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-21_note記事_畳_床に草を敷いてある… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-22_note記事_年賀状_一年に一度だけ紙で届く… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-22_note記事_甲府鳥もつ煮_そば屋のもう一皿… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-23_note記事_出汁_湯に入れて引き上げる… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-23_note記事_湯たんぽ_湯を入れて布団に入れる… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-25_note記事_報恩講_秋になると家で法要をする… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-25_note記事_焼きラーメン_売る場所が料理の形を決めた… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-26_note記事_厚揚げ_揚げても中は豆腐のまま… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-27_note記事_カーブミラー_角ごとに鏡が立っている… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-27_note記事_大学芋_なぜ大学なのかは誰も説明しない… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-28_note記事_電柱_空に線が何本も渡してある… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-29_note記事_春菊_春と名前にあるのに冬に食べる… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-29_note記事_踏切_道が線路で切れている… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-30_note記事_物置_庭に金属の箱が置いてある… は写真待ち。自動取得しない
-  skip(await_photo): 2026-10-31_note記事_ひじき_黒いまま戻ってくる乾物… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-31_note記事_ブロック塀_灰色の壁が道を区切っている… は写真待ち。自動取得しない
   skip(await_photo): 2026-10-31_note記事_芋煮_一人分が無い… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-01_note記事_押し入れ_閉めてあるもうひとつの部屋… は写真待ち。自動取得しない
-  skip(await_photo): 2026-11-02_note記事_ほうれん草_根元の赤いところを捨てるかどうか… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-02_note記事_佐世保バーガー_名前に場所しか入っていない… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-04_note記事_換気扇_家に一か所だけ開けてある穴… は写真待ち。自動取得しない
-  skip(await_photo): 2026-11-04_note記事_片栗粉_味を知らないまま使っている… は写真待ち。自動取得しない
-  skip(await_photo): 2026-11-05_note記事_かつお節_削ってから使う… は写真待ち。自動取得しない
-  skip(await_photo): 2026-11-05_note記事_南天_冬に庭だけ赤い… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-06_note記事_ガードレール_向こうが見えるのに通れない… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-06_note記事_盛岡冷麺_辛さをあとから足す… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-07_note記事_いきなり団子_名前が作る速さを言っている… は写真待ち。自動取得しない
@@ -38,6 +26,7 @@
   skip(await_photo): 2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-11_note記事_するめ_乾いているのに食べ物だと分かる… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-13_note記事_塩昆布_少しで足りるのでなかなか減らない… は写真待ち。自動取得しない
+  skip(await_photo): 2026-11-13_note記事_物干し竿_使わない季節のほうが長い… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-22_note記事_泡盛コーヒー_限定が限定でなくなる… は写真待ち。自動取得しない
   skip(place): 2026-05-28_note記事_氷見牛_富山のブランド牛… は「氷見」を名乗る記事。土地名を含まないクエリ ['wagyu beef'] は使わない
@@ -190,7 +179,7 @@
   ✗ 2026-09-07_note記事_栗ご飯_甘くしない栗の食べ方  (tried ['栗ご飯', '栗飯', 'むき栗', 'いがぐり']): RuntimeError — 候補なし（query='いがぐり'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
   ✗ 2026-09-21_note記事_ざくろ_実が生っているのに誰も採らない木  (tried ['ザクロ 木', 'ザクロ 実 枝', 'ザクロ 果実', '柘榴']): RuntimeError — 候補なし（query='柘榴'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 11, 'jp_first': 0}
   ✗ 2026-09-27_note記事_渡り鳥_いなくなったほうに先に気づく  (tried ['田んぼ 鳥', '水田 鳥', '刈田 鳥', '渡り鳥']): RuntimeError — 候補なし（query='渡り鳥'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 2, 'nojp_hint': 8, 'too_tall': 2, 'jp_first': 0}
+  ✗ 2026-10-16_note記事_灯油を買う_燃料を自分で運ぶ暖房  (tried ['ポリタンク', '灯油 ポリタンク', '灯油 容器']): RuntimeError — 候補なし（query='灯油 容器'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
+  ✗ 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む  (tried ['ほうじ茶', '焙じ茶', 'hojicha']): RuntimeError — 候補なし（query='hojicha'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 3, 'too_tall': 5, 'nonjp': 2, 'jp_first': 0, 'rejected_md5': 1, 'mono': 1}
   ✗ 2026-11-07_note記事_やかん_暖房の上でついでに湯ができている  (tried ['ストーブ やかん', '石油ストーブ', 'やかん', '薬缶']): RuntimeError — 候補なし（query='薬缶'） diag={'pages': 12, 'img': 12, 'nonphoto': 4, 'too_tall': 4, 'nonjp': 1, 'nojp_hint': 2, 'badname': 1, 'badname_why': ['museum←Pahrump, Nevada -
   ✗ 2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる  (tried ['中華そば 生卵', 'ラーメン 卵黄']): RuntimeError — 候補なし（query='ラーメン 卵黄'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
-  ✗ 2026-11-12_note記事_ふすま_壁なのに動かせる  (tried ['引き手 襖', 'ふすま 和室', '襖紙']): RuntimeError — 候補なし（query='襖紙'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 6, 'nonjp': 1, 'too_small': 2, 'too_tall': 2, 'jp_first': 0}
-  ✗ 2026-11-13_note記事_物干し竿_使わない季節のほうが長い  (tried ['物干し竿', '物干し ベランダ', '洗濯物 干す']): RuntimeError — 候補なし（query='洗濯物 干す'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
