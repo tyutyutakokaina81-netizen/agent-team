@@ -239,3 +239,9 @@ DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-
 ✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
 X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
 posted: ops/outbox/2026-12-01_003_cowork_code.yaml  id=2026-12-01_003
+[main c465e356] cowork: daily backfill (english/follow/x-queue) 2026-12-01_080004
+ 11 files changed, 234 insertions(+), 102 deletions(-)
+ create mode 100644 ops/logs/backfill_tags_2026-12-01_081406.log
+ create mode 100644 ops/outbox/2026-12-01_003_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   29b35409..c465e356  main -> main
