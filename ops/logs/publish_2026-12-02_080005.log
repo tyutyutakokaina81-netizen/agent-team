@@ -1,0 +1,98 @@
+=== publish run 2026-12-02_080005 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+=== summary(無料): published=0 failed=0 thumb_fail=0 ===
+=== summary(有料): published=0 failed=0 ===
+=== コメント収集（新着10本＋backlog15本） ===
+[1/3] かぶ：抜くまで、どれだけ太ったか分からない
+[2/3] 中華のあんを、洋食の麺にかける。— 愛知・あんかけスパゲ
+[3/3] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 3 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/1] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 1 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/20] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[2/20] 氷見牛は、里山で育つ知る人ぞ知る牛だ。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[3/20] そば屋のカレーが、箱になって全国に届く。— 新潟・バスセ
+[4/20] 晴れた日に、ベランダから布団が出ている
+[5/20] 煎餅を、汁で煮る。— 青森・八戸せんべい汁（お取り寄せ⑧
+[6/20] 席に着いたとき、もう火がついていた
+[7/20] 粕汁：酒を搾ったあとに残ったものを、食べる
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_nc629bffb59a6.html を保存
+    API命中: https://note.com/api/v3/notes/nc629bffb59a6/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[8/20] 運べなかったものが、土地の料理になる。— 岡山・津山ホル
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n2e5c5edd3849.html を保存
+    API命中: https://note.com/api/v3/notes/n2e5c5edd3849/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[9/20] 完成は、買った人の台所でやる。— 栃木・宇都宮の餃子（お
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n24009d30d300.html を保存
+    API命中: https://note.com/api/v3/notes/n24009d30d300/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[10/20] 白鳥：刈ったあとの田に、白いものが降りている
+[11/20] 同じ名前で、別の料理を指す。— 福井・ソースカツ丼（お取
+[12/20] どこへも行かない旅行
+[13/20] 湯が、止まらない
+[14/20] 蓋を開けるまで、中身が分からない
+[15/20] 料理より先に、紙が一枚置かれる
+[16/20] 鍋が終わったあとに、もう一食ある
+[17/20] おにぎりに、海苔を巻かない土地がある
+[18/20] 食べない魚を、買う。
+[19/20] 玄関の前に、もうひとつ部屋がある
+[20/20] 丸のままの魚が、氷の上に並んでいる
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 2 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
+[1/3] かぶ：抜くまで、どれだけ太ったか分からない
+[2/3] 中華のあんを、洋食の麺にかける。— 愛知・あんかけスパゲ
+[3/3] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 3 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/1] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 1 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/20] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[2/20] 氷見牛は、里山で育つ知る人ぞ知る牛だ。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[3/20] そば屋のカレーが、箱になって全国に届く。— 新潟・バスセ
+[4/20] 晴れた日に、ベランダから布団が出ている
+[5/20] 煎餅を、汁で煮る。— 青森・八戸せんべい汁（お取り寄せ⑧
+[6/20] 席に着いたとき、もう火がついていた
+[7/20] 粕汁：酒を搾ったあとに残ったものを、食べる
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_nc629bffb59a6.html を保存
+    API命中: https://note.com/api/v3/notes/nc629bffb59a6/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[8/20] 運べなかったものが、土地の料理になる。— 岡山・津山ホル
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n2e5c5edd3849.html を保存
+    API命中: https://note.com/api/v3/notes/n2e5c5edd3849/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[9/20] 完成は、買った人の台所でやる。— 栃木・宇都宮の餃子（お
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n24009d30d300.html を保存
+    API命中: https://note.com/api/v3/notes/n24009d30d300/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[10/20] 白鳥：刈ったあとの田に、白いものが降りている
+[11/20] 同じ名前で、別の料理を指す。— 福井・ソースカツ丼（お取
+[12/20] どこへも行かない旅行
+[13/20] 湯が、止まらない
+[14/20] 蓋を開けるまで、中身が分からない
+[15/20] 料理より先に、紙が一枚置かれる
+[16/20] 鍋が終わったあとに、もう一食ある
+[17/20] おにぎりに、海苔を巻かない土地がある
+[18/20] 食べない魚を、買う。
+[19/20] 玄関の前に、もうひとつ部屋がある
+[20/20] 丸のままの魚が、氷の上に並んでいる
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 2 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
+posted: ops/outbox/2026-12-02_001_cowork_code.yaml  id=2026-12-02_001
