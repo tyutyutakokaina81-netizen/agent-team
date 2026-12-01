@@ -26,12 +26,27 @@ echo "== 最新を取得 =="
 git pull --rebase --autostash || echo "⚠️ git pull に失敗。ローカルのまま続行します"
 
 MODE="one"; ONLY=""
+# 2026-12-01: ここも fix_header_images.sh と同じ壊れ方をしていた。
+#   `sed 's/[^A-Za-z0-9_=-]*$//'` は **末尾の日本語を全部落とす**ので、説明文つきで貼られると
+#   別の語に化けて n* に当たり、**ありもしない note id で「対象なし」になって黙って終わる**。
+#   こちらは落ちずに成功したように見えるぶん、header 側より質が悪い。
+#   ①`#` 以降は読まない ②知らない引数は黙って無視せず、ここで止める。
 for a in "$@"; do
-  a="$(printf '%s' "$a" | sed -e 's/[^A-Za-z0-9_=-]*$//')"
+  case "$a" in '#'*) break ;; esac
+  a="${a%"${a##*[!]\)\"\'\`,.;:]}"}"
   case "$a" in
     --all)  MODE="all" ;;
     --only) MODE="only" ;;
-    n*)     ONLY="$a"; MODE="only" ;;
+    n[0-9a-f]*) ONLY="$a"; MODE="only" ;;
+    "") : ;;
+    *)
+      echo "⚠️ 知らない引数です: 「$a」"
+      echo "   使えるのは --all / --only <note id> だけです。"
+      echo "   コマンドのうしろに説明文を貼っていませんか。コマンドだけを貼ってください:"
+      echo "     bash ops/fix_body_markup.sh --all"
+      echo "   （何も直さずに終わります）"
+      exit 2
+      ;;
   esac
 done
 
