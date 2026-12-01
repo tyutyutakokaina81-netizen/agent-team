@@ -1,0 +1,10 @@
+### 見出し画像の修復 2026-12-01_111705
+--- 手順1: 今のUIを実測（変更しない・1本だけ） ---
+usage: set_header_image.py [-h] [--probe] [--only ONLY] [--no-update]
+                           [--replace] [--headless]
+set_header_image.py: error: unrecognized arguments:  公開済み7
+
+--- 手順2: 見出し画像を設定して更新 ---
+usage: set_header_image.py [-h] [--probe] [--only ONLY] [--no-update]
+                           [--replace] [--headless]
+set_header_image.py: error: unrecognized arguments:  公開済み7
