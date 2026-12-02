@@ -158,8 +158,26 @@ def main() -> int:
         #   12-03 の実行ログに `PERIOD:` の行が1行も出ていない＝押せていない。
         #   押せたかどうかと、**いま何の期間を見ているのか**を必ず出す。
         #   どの期間の数字かを知らずに記事を比べると、古い記事が不利になる。
+        # ★2026-12-03(2回目): **押せていなかったのは、選択肢が畳まれているから。**
+        #   12-03 の実行では `PERIOD: 切り替えられなかった` と出た。そのうえ
+        #   `PERIOD_NOW` は「過去7日間」と報告したのに `PERIOD_RANGE` は 2026/11/6〜12/3＝28日。
+        #   ★★**つまり PERIOD_NOW は、畳まれた選択肢リストの先頭の語を拾っていた＝嘘だった。**
+        #   前の「全部 2026」と同じ型＝**通ってしまう失敗**で、こちらのほうが質が悪い。
+        #   直し方は二つ:
+        #     ⒈ まず**期間のボタンを押して開く**（開かないと「全期間」は画面に無い）
+        #     ⒉ 期間の判定は**語をやめて、日付の範囲から日数を計算する**（範囲は画面の事実）
         _period_set = False
-        for label in ("全期間", "過去365日間"):
+        for opener in ("過去28日間", "過去7日間", "過去90日間", "期間"):
+            try:
+                el = page.get_by_text(opener, exact=True).first
+                if el and el.is_visible():
+                    el.click()
+                    page.wait_for_timeout(1500)
+                    print(f"PERIOD_OPEN: 「{opener}」を押して選択肢を開いた")
+                    break
+            except Exception:
+                continue
+        for label in ("全期間", "過去365日間", "過去90日間"):
             try:
                 el = page.get_by_text(label, exact=True).first
                 if el and el.is_visible():
@@ -174,13 +192,16 @@ def main() -> int:
             print("PERIOD: 切り替えられなかった（既定の期間のまま読む）")
         try:
             _head = (page.inner_text("body") or "")[:600]
-            _m = re.search(r"(過去\d+日間|全期間|今月|先月|カスタム)", _head)
-            print(f"PERIOD_NOW: 画面に出ている期間らしき語 = {_m.group(1) if _m else '読めない'}")
-            _m2 = re.search(r"(20\d{2}/\d{1,2}/\d{1,2}\s*[〜~-]\s*20\d{2}/\d{1,2}/\d{1,2})", _head)
+            _m2 = re.search(r"(20\d{2})/(\d{1,2})/(\d{1,2})\s*[〜~-]\s*(20\d{2})/(\d{1,2})/(\d{1,2})", _head)
             if _m2:
-                print(f"PERIOD_RANGE: {_m2.group(1)}")
-        except Exception:
-            pass
+                import datetime as _dt
+                _a = _dt.date(*(int(_m2.group(i)) for i in (1, 2, 3)))
+                _b = _dt.date(*(int(_m2.group(i)) for i in (4, 5, 6)))
+                print(f"PERIOD_RANGE: {_a}〜{_b}（{(_b - _a).days + 1} 日ぶんの数字）")
+            else:
+                print("PERIOD_RANGE: 画面に期間の範囲が出ていない（何日ぶんか不明のまま読む）")
+        except Exception as e:
+            print(f"PERIOD_RANGE_FAILED: {type(e).__name__}")
 
         # ★2026-12-03: **記事の表が一度も取れていなかった原因に手を入れる。**
         #   保存した画面（ops/logs/note_stats_dump.json・11-13）を読むと、
@@ -226,17 +247,46 @@ def main() -> int:
             print("    （期間を変える・ダッシュボードを一度手で開いてから再実行する、で直ることがある）")
             return 1
 
-        # 無限スクロール: 行数が増えなくなるまで下げる
+        # ★2026-12-03(2回目): **`--all` を付けても 20 行で止まっていた。**
+        #   339本公開してあるのに `ROWS: 20 行（スクロール 2 回）`＝
+        #   「行数が増えなくなったら終わり」で、**1回の停滞で抜けていた**。
+        #   note の記事一覧は**続きを押して読み込む**形なので、送るだけでは最初の20件で終わる。
+        #   ⒈ 停滞しても**すぐ抜けない**（続けて3回増えなかったときだけ終わる）
+        #   ⒉ 停滞したら**「もっとみる」系のボタンを探して押す**
+        #   ⒊ `--all` なのに 20 行のままなら、**画面を保存して名前を調べ直す**
         limit = 400 if ALL else 60
-        rows, last = [], -1
+        rows, last, stalls, clicks = [], -1, 0, 0
         for i in range(limit):
             rows = _rows_from_page(page)
             if len(rows) == last:
-                break
-            last = len(rows)
+                stalls += 1
+                pushed = False
+                for label in ("もっとみる", "もっと見る", "さらに読み込む", "続きを読む", "次へ"):
+                    try:
+                        el = page.get_by_text(label, exact=True).first
+                        if el and el.is_visible():
+                            el.click()
+                            page.wait_for_timeout(2200)
+                            clicks += 1
+                            pushed = True
+                            print(f"MORE: 「{label}」を押した（{clicks} 回目・いま {len(rows)} 行）")
+                            break
+                    except Exception:
+                        continue
+                if pushed:
+                    stalls = 0
+                elif stalls >= 3:
+                    break
+            else:
+                stalls = 0
+                last = len(rows)
             page.mouse.wheel(0, 4000)
             page.wait_for_timeout(900)
-        print(f"ROWS: {len(rows)} 行を読んだ（スクロール {i + 1} 回）")
+        print(f"ROWS: {len(rows)} 行を読んだ（スクロール {i + 1} 回・続きを {clicks} 回押した）")
+        if ALL and len(rows) <= 20:
+            print("⚠️ --all なのに 20 行で止まっている＝続きのボタンの名前が合っていない。")
+            print("   `--go` を外して実行し、ops/logs/note_stats_dump.json を貼ってほしい")
+            _dump(page, "--all なのに 20 行しか取れない（続きのボタンの名前が分からない）")
 
         if not rows:
             _dump(page, "行が1件も取れなかった（DOM が変わった）")
@@ -263,6 +313,16 @@ def main() -> int:
         #     （表示された回数）であって、開かれた回数ではない。**
         #   `-` は 0 とは違う（まだ数が出ていない）ので、**None のまま残す**。
         #   日付を落としたあとの行を、`-` も含めて**位置どおり**に読む。
+        # ★2026-12-03(2回目): **公開日を捨てていた。**
+        #   行には「公開中 2026年12月2日」と出ているのに、数を読むために消していた。
+        #   ★★だが**インプレッションは公開からの経過日数でほぼ決まる**（新しい記事は少ない）。
+        #   日付が無いと表示回数どうしを比べられない＝分析の側がいちばん欲しい列だった。
+        def _pubdate(raw: str) -> str:
+            m = re.search(r"(20\d{2})\s*[/年-]\s*(\d{1,2})\s*[/月-]\s*(\d{1,2})", raw or "")
+            if not m:
+                return ""
+            return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+
         def _cols(raw: str):
             t = re.sub(r"\d{4}\s*[/年-]\s*\d{1,2}\s*[/月-]\s*\d{1,2}\s*日?", " ", raw or "")
             t = re.sub(r"\b20\d{2}\b", " ", t)
@@ -285,6 +345,7 @@ def main() -> int:
             recs.append({
                 "id": r["id"],
                 "title": r["title"],
+                "date": _pubdate(r.get("row") or ""),
                 "imp": imp, "pv": pv, "like": like, "comment": cmt,
                 "nums": ",".join(str(n) for n in ns),
                 "raw": r["row"],
@@ -321,10 +382,12 @@ def main() -> int:
             f.write("#     like=スキ / comment=コメント\n")
             f.write("# ★空欄は 0 ではなく『画面に - と出ていた＝まだ数が出ていない』。0 と混ぜない\n")
             f.write("# ★2026-12-03 以前の版は imp を view と書いていた＝表示回数を閲覧数と誤っていた\n")
-            f.write("note_id\timp\tpv\tlike\tcomment\tnums\ttitle\n")
+            f.write("# ★date=note の画面に出ている公開日。表示回数は公開からの日数でほぼ決まるので、\n")
+            f.write("#   日付が無いと記事どうしを比べられない（2026-12-03 まで捨てていた）\n")
+            f.write("note_id\tdate\timp\tpv\tlike\tcomment\tnums\ttitle\n")
             _e = lambda v: ("" if v is None else str(v))
             for x in sorted(recs, key=lambda y: -(y["imp"] or -1)):
-                f.write(f"{x['id']}\t{_e(x['imp'])}\t{_e(x['pv'])}\t{_e(x['like'])}"
+                f.write(f"{x['id']}\t{x['date']}\t{_e(x['imp'])}\t{_e(x['pv'])}\t{_e(x['like'])}"
                         f"\t{_e(x['comment'])}\t{x['nums']}\t{x['title']}\n")
         print(f"WROTE: {OUT}（{len(recs)} 行）")
         if len(got) < len(recs):
