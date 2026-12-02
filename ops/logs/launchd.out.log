@@ -13509,3 +13509,99 @@ posted: ops/outbox/2026-12-02_003_cowork_code.yaml  id=2026-12-02_003
  create mode 100644 ops/outbox/2026-12-02_003_cowork_code.yaml
 To https://github.com/tyutyutakokaina81-netizen/agent-team.git
    2391c89e..7c7398b4  main -> main
+=== publish run 2026-12-03_080005 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+--- 公開試行: 2026-11-18_note記事_甘酒_酒と名前がついているのに酒ではない.md ---
+📝 記事: 2026-11-18_note記事_甘酒_酒と名前がついているのに酒ではない.md
+🏷️  タイトル: 甘酒：酒と名前がついているのに、酒ではない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-18_note記事_甘酒_酒と名前がついているのに酒ではない.jpg
+🔖 ハッシュタグ: 8 個 (甘酒, 富山, 冬の飲みもの, 発酵, 高岡の食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n14837ecca141/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-18_note記事_甘酒_酒と名前がついているのに酒ではない.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n14837ecca141/publish/
+📒 published_registry.json に追記しました（340件）
+--- 公開試行: 2026-11-18_note記事_皿うどん_麺が二種類ある.md ---
+📝 記事: 2026-11-18_note記事_皿うどん_麺が二種類ある.md
+🏷️  タイトル: 麺が、二種類ある。— 長崎・皿うどん（お取り寄せ㊸）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-18_note記事_皿うどん_麺が二種類ある.jpg
+🔖 ハッシュタグ: 8 個 (皿うどん, 長崎, お取り寄せ, B級グルメ, ちゃんぽん…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nb7de03076b6a/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-18_note記事_皿うどん_麺が二種類ある.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nb7de03076b6a/publish/
+📒 published_registry.json に追記しました（341件）
+=== summary(無料): published=2 failed=0 thumb_fail=0 ===
+=== summary(有料): published=0 failed=0 ===
+=== コメント収集（新着10本＋backlog15本） ===
+[1/9] 麺が、二種類ある。— 長崎・皿うどん（お取り寄せ㊸）
+[2/9] 甘酒：酒と名前がついているのに、酒ではない
+[3/9] 土鍋：火から下ろしても、煮えている
+[4/9] おでん：同じ鍋から、全員が違うものを取る
+[5/9] 麺が、麺ではない。— 熊本・太平燕（お取り寄せ㊶）
+[6/9] コシが無いことが、特徴になっている。— 三重・伊勢うどん
+[7/9] 切らずに、引いて細くする。— 氷見の手延べうどん
+[8/9] 寒ぶり：切り身になると、大きさが消える
+[9/9] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 9 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/1] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+=== 結果: 巡回 1 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 1 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+[1/20] 氷見牛は、地元でもめったに食べられない。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[2/20] 氷見牛は、里山で育つ知る人ぞ知る牛だ。
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json の記載と食い違うので確認が要る
+[3/20] 届いた箱の中に、料理が入っていない。— 福岡のもつ鍋（お
+[4/20] 日本に住んでいる人が、理由を考えたことがないもの20
+    debug: /Users/apple/agent-team-run/ops/comments/_debug/https_note_com_safe_canna441_n_n3042c8477cab.html を保存
+    API命中: https://note.com/api/v3/notes/n3042c8477cab/note_comments （root 1件はすべて返信済み＝返信待ちなし）
+    ✅ コメント 1件はすべて返信済み（返信待ちなし）
+[5/20] おでんに、味噌をかける。— 名古屋のおでん（お取り寄せ③
+[6/20] おでんを、駄菓子屋で買う。— 静岡おでん（お取り寄せ②）
+[7/20] 案山子：誰が立てたのか、分からないまま立っている
+[8/20] 富山から、ふつうのものの話を200本書いてきた。— 名所
+[9/20] 納豆：なぜか混ぜる回数の話になる
+[10/20] 湯豆腐：鍋に入れるものが、豆腐しかない
+[11/20] 長靴：脱ぐのに、もう片方の足が要る
+[12/20] 朝霧：出かけるころには、もう無い
+[13/20] きのこ：売り場のほうには、季節が無い
+[14/20] 回覧板：自分のところで、止まっている
+[15/20] 障子：破れるのは、だいたい同じ高さ
+[16/20] かぼちゃ：包丁が、途中で止まる
+[17/20] 味噌：買うときに、種類を選んでいない
+[18/20] 白菜：一玉のまま買うかどうかで、毎回止まる
+[19/20] カメムシ：数を数えて、冬を占う人がいる
+[20/20] 石油ストーブ：出す日を、自分で決めないといけない
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 2 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n0443f87ce4df  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nc7a3522ade60  ← registryは公開済みとしているが note 上は下書き
+posted: ops/outbox/2026-12-03_001_cowork_code.yaml  id=2026-12-03_001
