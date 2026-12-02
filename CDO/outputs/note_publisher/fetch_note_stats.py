@@ -154,16 +154,33 @@ def main() -> int:
             print("WARN: 数字が入らないまま先へ進みます（ログインや集計の遅れの可能性）")
 
         # ★期間を「全期間」にする。既定は過去28日で、記事どうしを比べるには短い。
+        # ★2026-12-03: **切り替わったかどうかが分からないまま進んでいた。**
+        #   12-03 の実行ログに `PERIOD:` の行が1行も出ていない＝押せていない。
+        #   押せたかどうかと、**いま何の期間を見ているのか**を必ず出す。
+        #   どの期間の数字かを知らずに記事を比べると、古い記事が不利になる。
+        _period_set = False
         for label in ("全期間", "過去365日間"):
             try:
                 el = page.get_by_text(label, exact=True).first
                 if el and el.is_visible():
                     el.click()
                     page.wait_for_timeout(3500)
-                    print(f"PERIOD: {label} に切り替えた")
+                    print(f"PERIOD: 「{label}」を押した")
+                    _period_set = True
                     break
-            except Exception:
-                continue
+            except Exception as e:
+                print(f"PERIOD_SKIP 「{label}」: {type(e).__name__}")
+        if not _period_set:
+            print("PERIOD: 切り替えられなかった（既定の期間のまま読む）")
+        try:
+            _head = (page.inner_text("body") or "")[:600]
+            _m = re.search(r"(過去\d+日間|全期間|今月|先月|カスタム)", _head)
+            print(f"PERIOD_NOW: 画面に出ている期間らしき語 = {_m.group(1) if _m else '読めない'}")
+            _m2 = re.search(r"(20\d{2}/\d{1,2}/\d{1,2}\s*[〜~-]\s*20\d{2}/\d{1,2}/\d{1,2})", _head)
+            if _m2:
+                print(f"PERIOD_RANGE: {_m2.group(1)}")
+        except Exception:
+            pass
 
         # ★2026-12-03: **記事の表が一度も取れていなかった原因に手を入れる。**
         #   保存した画面（ops/logs/note_stats_dump.json・11-13）を読むと、
@@ -236,8 +253,30 @@ def main() -> int:
         if len(rows) != _before:
             print(f"SKIP: 記事でない行を {_before - len(rows)} 行外した（提案カード）")
 
+        # ★2026-12-03: **列の名前が分かった。**
+        #   生の行を出したら、こう並んでいた:
+        #     「土鍋：… 公開中 2026年12月2日 69 - 4 - -」
+        #     「麺が、麺ではない。… 公開中 2026年12月2日 87 3 1 - -」
+        #   note のダッシュボードの列は
+        #     **インプレッション / ページビュー / スキ / コメント / 売上** の5つ。
+        #   ★★★**これまで「閲覧数」として先頭の数を使っていたのは、インプレッション
+        #     （表示された回数）であって、開かれた回数ではない。**
+        #   `-` は 0 とは違う（まだ数が出ていない）ので、**None のまま残す**。
+        #   日付を落としたあとの行を、`-` も含めて**位置どおり**に読む。
+        def _cols(raw: str):
+            t = re.sub(r"\d{4}\s*[/年-]\s*\d{1,2}\s*[/月-]\s*\d{1,2}\s*日?", " ", raw or "")
+            t = re.sub(r"\b20\d{2}\b", " ", t)
+            toks = re.findall(r"(?:\d[\d,]*(?:\.\d+)?万?|[-—–ー])", t)
+            # 末尾から5つが インプレ/PV/スキ/コメント/売上。足りなければ None で埋める
+            tail = toks[-5:] if len(toks) >= 5 else toks
+            vals = [_num(x) for x in tail]
+            while len(vals) < 5:
+                vals.insert(0, None)
+            return vals  # [imp, pv, like, comment, sales]
+
         recs = []
         for r in rows:
+            imp, pv, like, cmt, sales = _cols(r.get("row") or "")
             ns = [_num(x) for x in r["nums"]]
             ns = [n for n in ns if n is not None]
             # note のダッシュボードは「ビュー / コメント / スキ」の順で並ぶことが多いが、
@@ -246,15 +285,20 @@ def main() -> int:
             recs.append({
                 "id": r["id"],
                 "title": r["title"],
-                "view": ns[0] if ns else None,
+                "imp": imp, "pv": pv, "like": like, "comment": cmt,
                 "nums": ",".join(str(n) for n in ns),
                 "raw": r["row"],
             })
 
-        got = [x for x in recs if x["view"] is not None]
-        print(f"VIEW_OK: {len(got)} / {len(recs)} 本で数が読めた")
-        for x in sorted(got, key=lambda y: -y["view"])[:20]:
-            print(f"  {x['view']:>7}  {x['id']}  {x['title'][:46]}")
+        got = [x for x in recs if x["imp"] is not None]
+        pv_got = [x for x in recs if x["pv"] is not None]
+        print(f"OK: {len(got)} / {len(recs)} 本でインプレッションが読めた"
+              f"（ページビューが入っているのは {len(pv_got)} 本）")
+        print("   ※ `-` は 0 ではなく『まだ数が出ていない』。0 と混ぜない")
+        print(f"   {'表示':>6} {'開かれ':>6} {'スキ':>4}  記事")
+        for x in sorted(got, key=lambda y: -(y["imp"] or 0))[:20]:
+            f = lambda v: ("-" if v is None else str(v))
+            print(f"   {f(x['imp']):>6} {f(x['pv']):>6} {f(x['like']):>4}  {x['title'][:42]}")
 
         if not GO:
             # ★2026-12-03: **生の行を出す。**
@@ -263,7 +307,7 @@ def main() -> int:
             #   並びが分かるまでは、生のまま見せて人が確かめる。
             print("\n--- 生の行（上3本・列の並びを確かめる用） ---")
             for x in recs[:3]:
-                print(f"  {x['id']}  nums=[{x['nums']}]")
+                print(f"  {x['id']}  imp={x['imp']} pv={x['pv']} like={x['like']} comment={x['comment']}")
                 print(f"    raw: {x['raw'][:180]}")
             print("\nDRY: 書き出していない。`--go` を付けると ops/note_stats.tsv に保存する")
             print("     ⚠️ 上の raw を Claude に貼ると、どの数がページビューかを確定できる")
@@ -271,12 +315,17 @@ def main() -> int:
 
         OUT.parent.mkdir(parents=True, exist_ok=True)
         with OUT.open("w", encoding="utf-8") as f:
-            f.write("# note 記事ごとの閲覧数（fetch_note_stats.py が書く・読み取りのみ）\n")
+            f.write("# note 記事ごとの数字（fetch_note_stats.py が書く・読み取りのみ）\n")
             f.write(f"# 取得: {time.strftime('%Y-%m-%d %H:%M')}  元ページ: {opened}\n")
-            f.write("# view は画面の先頭の数。並びが違う可能性があるので nums に生の数列も残す\n")
-            f.write("note_id\tview\tnums\ttitle\n")
-            for x in sorted(recs, key=lambda y: -(y["view"] or -1)):
-                f.write(f"{x['id']}\t{x['view'] if x['view'] is not None else ''}\t{x['nums']}\t{x['title']}\n")
+            f.write("# 列: imp=インプレッション(表示された回数) / pv=ページビュー(開かれた回数)\n")
+            f.write("#     like=スキ / comment=コメント\n")
+            f.write("# ★空欄は 0 ではなく『画面に - と出ていた＝まだ数が出ていない』。0 と混ぜない\n")
+            f.write("# ★2026-12-03 以前の版は imp を view と書いていた＝表示回数を閲覧数と誤っていた\n")
+            f.write("note_id\timp\tpv\tlike\tcomment\tnums\ttitle\n")
+            _e = lambda v: ("" if v is None else str(v))
+            for x in sorted(recs, key=lambda y: -(y["imp"] or -1)):
+                f.write(f"{x['id']}\t{_e(x['imp'])}\t{_e(x['pv'])}\t{_e(x['like'])}"
+                        f"\t{_e(x['comment'])}\t{x['nums']}\t{x['title']}\n")
         print(f"WROTE: {OUT}（{len(recs)} 行）")
         if len(got) < len(recs):
             _dump(page, f"数が読めない行が {len(recs) - len(got)} 本あった")
