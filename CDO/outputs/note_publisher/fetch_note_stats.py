@@ -157,10 +157,49 @@ def main() -> int:
             except Exception:
                 continue
 
+        # ★2026-12-03: **記事の表が一度も取れていなかった原因に手を入れる。**
+        #   保存した画面（ops/logs/note_stats_dump.json・11-13）を読むと、
+        #   ①概要の数字が全部「-」のまま ②「記事／メンバーシップ／マガジン」の見出しと
+        #   並び替えタブ（インプレッション順・ページビュー順…）までは出ているのに
+        #   **その下の行が1行も無い**、という状態だった。
+        #   つまり**記事一覧そのものが描画されていない**。待つだけでは出ない。
+        #   そこで、**タブを明示的に押して一覧を呼び出す**。
+        #     ⒈「記事」タブ（メンバーシップ／マガジンではなく記事の一覧にする）
+        #     ⒉「ページビュー順」（並び替えを押すと一覧の取得が走る）
+        #   押せなくても止めない＝押せた分だけ先へ進む。
+        for label in ("記事", "ページビュー順"):
+            try:
+                el = page.get_by_text(label, exact=True).first
+                if el and el.is_visible():
+                    el.click()
+                    page.wait_for_timeout(2500)
+                    print(f"TAB: 「{label}」を押した")
+            except Exception as e:
+                print(f"TAB_SKIP 「{label}」: {type(e).__name__}")
+
         # 記事ごとの表は下のほうにあるので、そこまで送ってから読む
         for _ in range(6):
             page.mouse.wheel(0, 2500)
             page.wait_for_timeout(800)
+
+        # ★一覧が出たかを、**数の入った記事行があるか**で確かめる。
+        #   「あなたへの提案」カードも /n/n のリンクを持つので、件数だけ見ても判定にならない。
+        for _ in range(20):
+            probe = _rows_from_page(page)
+            real = [r for r in probe
+                    if not any(w in ((r.get("row") or "") + (r.get("title") or ""))
+                               for w in ("くわしくみる", "あなたへの提案"))
+                    and r.get("nums")]
+            if len(real) >= 3:
+                print(f"LIST: 数の入った記事行を {len(real)} 行みつけた")
+                break
+            page.mouse.wheel(0, 2000)
+            page.wait_for_timeout(1200)
+        else:
+            _dump(page, "並び替えタブまでは出るのに、数の入った記事行が3行も出ない")
+            print("NG: 記事一覧が描画されていない。画面を ops/logs/note_stats_dump.json に保存した")
+            print("    （期間を変える・ダッシュボードを一度手で開いてから再実行する、で直ることがある）")
+            return 1
 
         # 無限スクロール: 行数が増えなくなるまで下げる
         limit = 400 if ALL else 60
@@ -181,8 +220,11 @@ def main() -> int:
         # ★2026-10-08: 「あなたへの提案」カードも /n/n へのリンクを持つので、記事と混ざる。
         #   数が1つも無い行・案内文だけの行は落とす。**0件を記事0件と読み違えない**ため。
         _before = len(rows)
+        # ★2026-12-03: **title 側も見る**。10-08 の TSV には title が「くわしくみる」の行が
+        #   2本残っていた＝row だけ見ていて落としきれなかった。
         rows = [r for r in rows
-                if not any(w in (r.get("row") or "") for w in ("くわしくみる", "あなたへの提案"))]
+                if not any(w in ((r.get("row") or "") + (r.get("title") or ""))
+                           for w in ("くわしくみる", "あなたへの提案", "メンバーシップに加入"))]
         if len(rows) != _before:
             print(f"SKIP: 記事でない行を {_before - len(rows)} 行外した（提案カード）")
 
