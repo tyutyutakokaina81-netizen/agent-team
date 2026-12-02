@@ -3686,5 +3686,23 @@
 "license": "CC BY 2.0",
 "query": "sasa kamaboko",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%E3%83%95%E3%83%A9%E3%82%A4%E6%96%99%E7%90%86_%2837125799522%29.jpg/1280px-%E3%83%95%E3%83%A9%E3%82%A4%E6%96%99%E7%90%86_%2837125799522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-11-18_note記事_甘酒_酒と名前がついているのに酒ではない": {
+"author": "Syced",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Yuzu_amazake.jpg",
+"file": "File:Yuzu amazake.jpg",
+"license": "CC0",
+"query": "甘酒",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Yuzu_amazake.jpg/1280px-Yuzu_amazake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-11-18_note記事_皿うどん_麺が二種類ある": {
+"author": "Ryosuke Hosoi from Kyoto, Japan",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E9%A4%83%E5%AD%90%E3%81%AE%E7%8E%8B%E5%B0%86_%E7%9A%BF%E3%81%86%E3%81%A9%E3%82%93_(4580922222).jpg",
+"file": "File:餃子の王将 皿うどん (4580922222).jpg",
+"license": "CC BY 2.0",
+"query": "皿うどん",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E9%A4%83%E5%AD%90%E3%81%AE%E7%8E%8B%E5%B0%86_%E7%9A%BF%E3%81%86%E3%81%A9%E3%82%93_%284580922222%29.jpg/1280px-%E9%A4%83%E5%AD%90%E3%81%AE%E7%8E%8B%E5%B0%86_%E7%9A%BF%E3%81%86%E3%81%A9%E3%82%93_%284580922222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
