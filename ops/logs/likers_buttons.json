@@ -1,6 +1,6 @@
 {
  "why": "一覧は開いたが handle が増えなかった",
- "url": "https://note.com/safe_canna441/n/n090ad9b1d3a7",
+ "url": "https://note.com/safe_canna441/n/n8410a68e671f",
  "buttons": [
   {
    "tag": "a",
@@ -71,14 +71,8 @@
   {
    "tag": "a",
    "txt": "",
-   "aria": "",
-   "href": "https://www.help-note.com/hc/ja/articles/360015040773-%E3%82%88%E3%82%8A%E5%A4%9A%E3%81%8F%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%AB%E6%9B%B8%E3%81%84%E3%81%9F%E8%A8%98%E4%BA%8B%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%82%82%E3%82%89%E3%81%86%E3%81%9F%E3%82%81%E3%81%AB#10"
-  },
-  {
-   "tag": "a",
-   "txt": "設定する",
-   "aria": "",
-   "href": "https://editor.note.com/notes/n090ad9b1d3a7/edit"
+   "aria": "見出し画像を拡大",
+   "href": "https://assets.st-note.com/production/uploads/images/343765282/rectangle_large_type_2_ea65f5591afd39c76204c38b6ddee19e.jpeg?width=1200"
   },
   {
    "tag": "button",
@@ -88,14 +82,8 @@
   },
   {
    "tag": "button",
-   "txt": "",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "button",
-   "txt": "13",
-   "aria": "13スキ この記事にスキをつけたユーザーを見る",
+   "txt": "1",
+   "aria": "1スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -120,23 +108,23 @@
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n578b86d1850c"
+   "href": "https://note.com/safe_canna441/n/n090ad9b1d3a7"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/ne7bae917a328"
+   "href": "https://note.com/safe_canna441/n/n2e5c5edd3849"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/nddcd9648c02d"
+   "href": "https://note.com/safe_canna441/n/n92190f7d7190"
   },
   {
    "tag": "a",
-   "txt": "#\n\nご当地グルメ\n\n33,162件\n3.3万件",
+   "txt": "#\n\nご当地グルメ\n\n33,197件\n3.3万件",
    "aria": "",
    "href": "https://note.com/contest/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%B0%E3%83%AB%E3%83%A1?f=popular"
   },
@@ -148,12 +136,6 @@
   },
   {
    "tag": "a",
-   "txt": "#ラーメン",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
-  },
-  {
-   "tag": "a",
    "txt": "#japan",
    "aria": "",
    "href": "https://note.com/hashtag/japan"
@@ -166,9 +148,9 @@
   },
   {
    "tag": "a",
-   "txt": "#徳島",
+   "txt": "#うどん",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%BE%B3%E5%B3%B6"
+   "href": "https://note.com/hashtag/%E3%81%86%E3%81%A9%E3%82%93"
   },
   {
    "tag": "a",
@@ -178,15 +160,21 @@
   },
   {
    "tag": "a",
+   "txt": "#三重",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E4%B8%89%E9%87%8D"
+  },
+  {
+   "tag": "a",
    "txt": "#B級グルメ",
    "aria": "",
    "href": "https://note.com/hashtag/B%E7%B4%9A%E3%82%B0%E3%83%AB%E3%83%A1"
   },
   {
    "tag": "a",
-   "txt": "#徳島ラーメン",
+   "txt": "#伊勢うどん",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%BE%B3%E5%B3%B6%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "href": "https://note.com/hashtag/%E4%BC%8A%E5%8B%A2%E3%81%86%E3%81%A9%E3%82%93"
   },
   {
    "tag": "a",
@@ -196,12 +184,6 @@
   },
   {
    "tag": "a",
-   "txt": "#ラーメン",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
-  },
-  {
-   "tag": "a",
    "txt": "#japan",
    "aria": "",
    "href": "https://note.com/hashtag/japan"
@@ -214,9 +196,9 @@
   },
   {
    "tag": "a",
-   "txt": "#徳島",
+   "txt": "#うどん",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%BE%B3%E5%B3%B6"
+   "href": "https://note.com/hashtag/%E3%81%86%E3%81%A9%E3%82%93"
   },
   {
    "tag": "a",
@@ -226,15 +208,21 @@
   },
   {
    "tag": "a",
+   "txt": "#三重",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E4%B8%89%E9%87%8D"
+  },
+  {
+   "tag": "a",
    "txt": "#B級グルメ",
    "aria": "",
    "href": "https://note.com/hashtag/B%E7%B4%9A%E3%82%B0%E3%83%AB%E3%83%A1"
   },
   {
    "tag": "a",
-   "txt": "#徳島ラーメン",
+   "txt": "#伊勢うどん",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%BE%B3%E5%B3%B6%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3"
+   "href": "https://note.com/hashtag/%E4%BC%8A%E5%8B%A2%E3%81%86%E3%81%A9%E3%82%93"
   },
   {
    "tag": "button",
@@ -244,8 +232,8 @@
   },
   {
    "tag": "button",
-   "txt": "13",
-   "aria": "13スキ この記事にスキをつけたユーザーを見る",
+   "txt": "1",
+   "aria": "1スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -310,9 +298,9 @@
   },
   {
    "tag": "a",
-   "txt": "食レポ・トレンド",
+   "txt": "レシピ・作り方",
    "aria": "",
-   "href": "https://note.com/topic/cooking_gourmet/food_reports_trends"
+   "href": "https://note.com/topic/cooking_gourmet/recipes_how_to"
   },
   {
    "tag": "a",
@@ -352,8 +340,8 @@
   },
   {
    "tag": "button",
-   "txt": "13",
-   "aria": "13スキ この記事にスキをつけたユーザーを見る",
+   "txt": "1",
+   "aria": "1スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -400,8 +388,8 @@
   },
   {
    "tag": "button",
-   "txt": "13",
-   "aria": "13スキ この記事にスキをつけたユーザーを見る",
+   "txt": "1",
+   "aria": "1スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -487,120 +475,6 @@
    "txt": "投資情報の免責事項",
    "aria": "",
    "href": "https://note.com/terms/investment_disclaimer"
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "柿音のの",
-   "href": "https://note.com/fond_clover3979"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー中",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "森田恵",
-   "href": "https://note.com/megumi_bunsho"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "酒と泪とラジオと漫画、ときどきパチ",
-   "href": "https://note.com/mild_orchid6842"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー中",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "しちゃうおじさん🐤",
-   "href": "https://note.com/shichaoji"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "sugihirock",
-   "href": "https://note.com/sugihirock"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "イワツキ🇺🇸ハワイ大学准教授",
-   "href": "https://note.com/iwatsuki_editor"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "リョウコ｜狩猟",
-   "href": "https://note.com/lovely_eagle145"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "miiの日記",
-   "href": "https://note.com/pigmarion22"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー中",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "きのうち まみ｜相互フォロー！",
-   "href": "https://note.com/miraiowa"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "href": ""
-  },
-  {
-   "tag": "a",
-   "txt": "",
-   "aria": "マニー",
-   "href": "https://note.com/sou_yuz_ryo"
   }
  ]
 }
