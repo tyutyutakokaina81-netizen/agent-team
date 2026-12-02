@@ -92,11 +92,19 @@ def _rows_from_page(page) -> list[dict]:
         const id = m[1];
         if (seen.has(id)) continue;
         // 数が載っている一番近い祖先まで登る（最大6段）
-        let row = a, nums = [];
+        let row = a, nums = [], rawt = '';
         for (let i = 0; i < 6 && row; i++) {
           row = row.parentElement;
           if (!row) break;
-          const t = (row.innerText || '').replace(/\s+/g, ' ');
+          rawt = (row.innerText || '').replace(/\s+/g, ' ');
+          // ★2026-12-03: **日付を先に取り除く。**
+          //   直さずに動かしたら、20本すべての「閲覧数」が 2026 になった
+          //   ＝行の先頭にある公開日「2026/12/2」の年を拾っていた。
+          //   日付・年・月日・時刻を落としてから数を取る。
+          const t = rawt
+            .replace(/\d{4}\s*[\/年-]\s*\d{1,2}\s*[\/月-]\s*\d{1,2}\s*日?/g, ' ')
+            .replace(/\b20\d{2}\b/g, ' ')
+            .replace(/\d{1,2}:\d{2}/g, ' ');
           nums = t.match(/(?:\d[\d,]*(?:\.\d+)?万?)/g) || [];
           if (nums.length >= 2) break;
         }
@@ -105,7 +113,7 @@ def _rows_from_page(page) -> list[dict]:
           id,
           title: (a.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 120),
           nums: nums.slice(0, 6),
-          row: row ? (row.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 200) : '',
+          row: (rawt || '').trim().slice(0, 200),
         });
       }
       return out;
@@ -249,7 +257,16 @@ def main() -> int:
             print(f"  {x['view']:>7}  {x['id']}  {x['title'][:46]}")
 
         if not GO:
+            # ★2026-12-03: **生の行を出す。**
+            #   どの列がインプレッションで、どれがページビューなのかを code は知らない。
+            #   12-03 に「全部 2026」で出したのは、確かめずに先頭の数を使ったせい。
+            #   並びが分かるまでは、生のまま見せて人が確かめる。
+            print("\n--- 生の行（上3本・列の並びを確かめる用） ---")
+            for x in recs[:3]:
+                print(f"  {x['id']}  nums=[{x['nums']}]")
+                print(f"    raw: {x['raw'][:180]}")
             print("\nDRY: 書き出していない。`--go` を付けると ops/note_stats.tsv に保存する")
+            print("     ⚠️ 上の raw を Claude に貼ると、どの数がページビューかを確定できる")
             return 0
 
         OUT.parent.mkdir(parents=True, exist_ok=True)
