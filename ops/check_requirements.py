@@ -2622,6 +2622,36 @@ except Exception as _e52:
     add("R52 本文の記号", "STALE", f"判定不能: {type(_e52).__name__} {str(_e52)[:60]}")
 
 
+
+# R53 サムネ検索語の重複キー: JP_QUERY に**同じ題材キーが2回**書いてあると、
+# 先に当たったほうだけが使われ、**あとから足したほうは一度も動かない**。
+# 2026-12-03 に実際にやった: `醤油` のキーが 533行目に既にあり、その1語目が英語の `soy sauce`
+# だった。それに気づかず表の末尾に `("醤油", ["醤油", "醤油差し", …])` を足したので、
+# 足した語は一度も使われず、**東南アジアの食堂の卓上**（人物・品書き板・業者名つき）が来た。
+# ★質が悪いのは、**取得そのものは成功して見える**こと。jpg は落ちてくるし、ログも ✗ を出さない。
+#   検品で画像を開くまで、語が効いていないと分からない＝「通ってしまう失敗」。
+# 判定: JP_QUERY のキーに重複があれば BROKEN（どちらが勝つかは行の順で決まり、書いた本人は気づけない）。
+try:
+    import re as _re53, collections as _c53
+    _src53 = open(os.path.join(
+        ROOT, "CDO/outputs/note_publisher/fetch_thumbnails_wikimedia.py"), encoding="utf-8").read()
+    _blk53 = _src53[_src53.index("JP_QUERY = ["):]
+    _blk53 = _blk53[:_blk53.index("\n]")]
+    _keys53 = _re53.findall(r'^\s*\("([^"]+)",', _blk53, _re53.M)
+    _dup53 = {k: c for k, c in _c53.Counter(_keys53).items() if c > 1}
+    if _dup53:
+        _ex53 = ", ".join(f"`{k}`×{c}" for k, c in sorted(_dup53.items(), key=lambda x: -x[1])[:5])
+        add("R53 サムネ検索語の重複キー", "BROKEN",
+            f"**JP_QUERY に同じキーが2回あるものが {len(_dup53)}種**: {_ex53} → "
+            "**先に書いてあるほうだけが使われ、あとのほうは一度も動かない**。"
+            "取得は成功して見えるので検品まで気づけない（2026-12-03 の `醤油` がこれ）。"
+            "後ろの行を消して、**前の行を直す**")
+    else:
+        add("R53 サムネ検索語の重複キー", "OK",
+            f"JP_QUERY のキー {len(_keys53)}件に重複なし（あとから足した語が死なない）")
+except Exception as _e53:
+    add("R53 サムネ検索語の重複キー", "STALE", f"判定不能: {type(_e53).__name__} {str(_e53)[:60]}")
+
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
 results.sort(key=lambda r: order.get(r[1], 9))
