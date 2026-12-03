@@ -328,11 +328,19 @@ def topic_conflict(title: str):
         pub_toks = _topic_tokens(pt)
         pub_norm = _norm_title(pt)
         shared = set(pub_toks & new_toks)  # ①完全一致
+        # ★2026-12-03 修正: **長さを正規化前で測っていた。**
+        #   `_norm_title` は長音符 `ー` を落とすので、「コーラ」（3字）は「コラ」（2字）になる。
+        #   2字の断片を他タイトルに部分一致させると、関係のない語の内側に当たる。
+        #   実際に「トルコライス」（ト・ル・**コ・ラ**・イ・ス）が既公開の「クラフトコーラ」と
+        #   重複判定され、**公開ゲートではねられるところだった**（R26 が BROKEN を出して気づいた）。
+        #   包含判定は**正規化したあとの長さ**で測る。①の完全一致は従来どおり効く。
         for t in pub_toks:                 # ②既公開トークンが新タイトルに包含
-            if len(t) >= 3 and _norm_title(t) in new_norm:
+            _tn = _norm_title(t)
+            if len(_tn) >= 3 and _tn in new_norm:
                 shared.add(t)
         for t in new_toks:                 # ②新トークンが既公開タイトルに包含
-            if len(t) >= 3 and _norm_title(t) in pub_norm:
+            _tn = _norm_title(t)
+            if len(_tn) >= 3 and _tn in pub_norm:
                 shared.add(t)
         if shared:
             return e, shared
