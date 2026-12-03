@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-03T04:16:17Z UTC / 成功: 2 / 失敗: 68
+# 最終実行: 2026-12-03T04:28:59Z UTC / 成功: 2 / 失敗: 68
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-08-25_note記事_富山の8月_仕事と帰省と祭りのサイクル… は写真待ち。自動取得しない
   skip(await_photo): 2026-09-22_note記事_墓参り_年に何度行くかは家によって違う… は写真待ち。自動取得しない
@@ -42,7 +42,9 @@
   skip(await_photo): 2026-11-20_note記事_醤油_他県の人が使うと甘いと言う… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-21_note記事_煮しめ_一つの鍋で煮たのに味が別々になる… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない… は写真待ち。自動取得しない
+  skip(await_photo): 2026-11-22_note記事_ちゃぶ台_脚をたたむとただの板になる… は写真待ち。自動取得しない
   skip(await_photo): 2026-11-22_note記事_泡盛コーヒー_限定が限定でなくなる… は写真待ち。自動取得しない
+  skip(await_photo): 2026-11-22_note記事_長芋_芋なのに生のまま食べる… は写真待ち。自動取得しない
   ✗ 2026-05-30_note記事_富山の甘えび_甘い刺身の定番  (tried ['white shrimp sashimi']): RuntimeError — 候補なし（query='white shrimp sashimi'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'jp_first': 0, 'rejected_md5': 1}
   ✗ 2026-05-30_note記事_岩瀬の町並み_北前船の廻船問屋  (tried ['japanese old merchant town']): RuntimeError — 候補なし（query='japanese old merchant town'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 4, 'nonjp': 1, 'too_tall': 4, 'jp_first': 0, 'rejected_md5': 
   ✗ 2026-06-01_note記事_細工かまぼこ_結婚式に鯛がついてくる富山  (tried ['japanese fish cake']): RuntimeError — 候補なし（query='japanese fish cake'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 4, 'nojp_hint': 3, 'too_tall': 1, 'badname': 1, 'badname_why': ['本店←ひ
@@ -76,7 +78,7 @@
   ✗ 2026-07-31_note記事_打ち水_夕方のささやかな涼  (tried ['打ち水']): RuntimeError — 候補なし（query='打ち水'） diag={'pages': 8, 'img': 8, 'nonphoto': 0, 'too_small': 1, 'nojp_hint': 6, 'too_tall': 1, 'jp_first': 0}
   ✗ 2026-08-02_note記事_FIRE報告_本日FIREしました  (tried ['books reading desk']): RuntimeError — 候補なし（query='books reading desk'） diag={'pages': 12, 'img': 12, 'nonphoto': 4, 'too_tall': 3, 'rejected': 3, 'nonjp': 1, 'jp_first': 0, 'rejected_md5': 1}
   ✗ 2026-08-03_note記事_夕立と入道雲_夏の空の急変  (tried ['入道雲']): RuntimeError — 候補なし（query='入道雲'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 11, 'too_tall': 1, 'jp_first': 0}
-  ✗ 2026-08-04_note記事_夏の高校野球_テレビの前の夏  (tried ['高校野球', 'スコアボード', '野球 グラウンド', '野球 ボール']): RuntimeError — 候補なし（query='野球 ボール'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 4, 'nojp_hint': 7, 'nonjp': 1, 'jp_first': 0}
+  ✗ 2026-08-04_note記事_夏の高校野球_テレビの前の夏  (tried ['高校野球', 'スコアボード', '野球 グラウンド', '野球 ボール']): RuntimeError — 候補なし（query='野球 ボール'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 4, 'nojp_hint': 6, 'too_tall': 1, 'nonjp': 1, 'jp_first': 0}
   ✗ 2026-08-04_note記事_扇風機_首を振る夏の音  (tried ['扇風機']): RuntimeError — 候補なし（query='扇風機'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 3, 'too_tall': 6, 'nojp_hint': 3, 'jp_first': 0}
   ✗ 2026-08-04_note記事_鮎の塩焼き_夏の川の魚  (tried ['鮎']): RuntimeError — 候補なし（query='鮎'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 7, 'too_tall': 1, 'too_small': 2, 'jp_first': 1, 'rejected_md5': 1}
   ✗ 2026-08-05_note記事_ざるそば_つゆにちょんとつける  (tried ['蕎麦']): RuntimeError — 候補なし（query='蕎麦'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 7, 'too_tall': 2, 'rejected': 1, 'jp_first': 0, 'mono': 1}
