@@ -2701,6 +2701,37 @@ try:
 except Exception as _e54:
     add("R54 採用サムネが git に入っているか", "STALE", f"判定不能: {type(_e54).__name__} {str(_e54)[:60]}")
 
+
+# R55 公開済みの記事がキューに残っていないか: publisher は重複ゲートに当たると
+# **その場で run 全体を中断する**（2026-06-12 の重複事故以来の fail-closed）。
+# そのため、公開済みの記事が1本キューに残っているだけで、**後ろに並んだ記事が全部出ない**。
+# 2026-12-04 に実害: 白子を手動で公開したあと、キューのコピーが残ったまま次を実行したら
+# 「✗ 重複ゲート(台帳): このタイトルは既に公開済みです」で止まり、**後続5本が1本も出なかった**。
+# ★owner 側では「公開が0件だった」としか見えない＝気づくまで毎回ここで止まる。
+# 判定: キューの記事のタイトルが published_registry.json にあれば BROKEN（キューから外せば直る）。
+try:
+    import json as _j55
+    _reg55 = _j55.load(open(os.path.join(ROOT, "CDO/outputs/note_publisher/published_registry.json"),
+                            encoding="utf-8"))
+    _nm55 = lambda _x: re.sub(r"[^\w]", "", _x or "")
+    _pub55 = {_nm55(_e.get("title")) for _e in _reg55 if not _e.get("unpublished")}
+    _blocked55 = []
+    for _q in sorted(glob.glob(os.path.join(ROOT, "drafts/queue/*.md"))):
+        _t55 = open(_q, encoding="utf-8").read()
+        _m55 = re.search(r"##\s*タイトル\s*\n```\n(.+?)\n```", _t55)
+        if _m55 and _nm55(_m55.group(1)) in _pub55:
+            _blocked55.append(os.path.basename(_q)[:-3])
+    if _blocked55:
+        add("R55 公開済みがキューに残っている", "BROKEN",
+            f"**公開済みなのにキューにある記事が {len(_blocked55)}本**: {_blocked55[0][:38]}… → "
+            "publisher は重複ゲートで**run 全体を中断**するので、**後ろに並んだ記事が全部出ない**。"
+            "キューから外す（本体は CMO/outputs に残る）")
+    else:
+        add("R55 公開済みがキューに残っている", "OK",
+            f"キュー {len(glob.glob(os.path.join(ROOT, 'drafts/queue/*.md')))}本に公開済みのものは無い")
+except Exception as _e55:
+    add("R55 公開済みがキューに残っている", "STALE", f"判定不能: {type(_e55).__name__} {str(_e55)[:60]}")
+
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
 results.sort(key=lambda r: order.get(r[1], 9))
