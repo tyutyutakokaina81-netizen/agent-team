@@ -240,7 +240,13 @@ def main() -> int:
         for s in stock:
             mark = "写真待ち" if s in awaiting else ("画像なし" if s in one_photo else "画像あり")
             print(f"      [{mark}] {s}")
-    print("\n   ★ 写真が1枚届くごとに1本出せます: bash ops/use_my_photo.sh <写真> <記事名の一部>")
+    # ★2026-12-04: 1本ずつの use_my_photo.sh だけを案内していたが、写真待ちは28本あり、
+    #   28回打つ前提だから動いていなかった。まとめて入れる道を先に出す
+    #   （2か所が違うことを言う、というこのリポジトリで何度もやった失敗を避ける）。
+    print("\n   ★ 写真が1枚届くごとに1本出せます。")
+    print("     撮るもの（場所ごと）: python3 ops/photo_requests.py")
+    print("     まとめて入れる      : python3 ops/import_photos.py <フォルダ>   # 見てから --go")
+    print("     1本だけ入れる        : bash ops/use_my_photo.sh <写真> <記事名の一部>")
     return 0
 
 
