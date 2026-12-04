@@ -566,6 +566,23 @@ def main():
     seen = load_seen_comment_ids()
     now = datetime.datetime.now().isoformat(timespec="seconds")
     new_rows, swept_rows, drafts = [], [], []
+    # ★2026-12-04: **意図して下書きに戻した記事を、毎回「食い違い」として鳴らしていた。**
+    #   実例＝氷見牛（n0443f87ce4df）。重複3本のうち1本を 2026-10-31 に下書きへ戻した記録が
+    #   `ops/intentional_drafts.tsv` にあり、published_registry.json も `unpublished: True` に
+    #   なっている。それなのに「registryは公開済みとしているが note 上は下書き」と出していた＝
+    #   **報告文の中身も事実と違っていた。**
+    #   ★鳴りっぱなしの警告は、本物の下書き事故（公開したつもりが下書きだった）が混ざったときに
+    #     気づけなくする。R17 の誤検知と同じ型なので、意図した分は数から外す。
+    _intentional_drafts = {}
+    try:
+        _idp = ROOT / "ops" / "intentional_drafts.tsv"
+        if _idp.exists():
+            for _l in _idp.read_text(encoding="utf-8").splitlines():
+                if _l.strip() and not _l.startswith("#") and "\t" in _l:
+                    _c = _l.split("\t")
+                    _intentional_drafts[_c[0].strip()] = (_c[1].strip() if len(_c) > 1 else "")
+    except Exception as _e:
+        log(f"intentional_drafts.tsv が読めない: {type(_e).__name__}")
     unreadable, unreadable_urls = 0, []
     visited = found_total = no_selector = not_rendered = 0
     # 2026-09-22: 404等は**巡回では直らない**（削除/非公開/下書き/URL誤り）ので別に数える。
@@ -651,9 +668,16 @@ def main():
                     "セレクタの問題ではないので次の便で再訪する")
                 continue
             if status == "draft":
+                _m_id = re.search(r"/n/(n[0-9a-f]{12})", url or "")
+                _nid = _m_id.group(1) if _m_id else ""
+                if _nid in _intentional_drafts:
+                    # 意図して下書きに戻したもの（理由が台帳にある）＝食い違いではない
+                    log(f"    ・下書きだが**意図したもの**（{_intentional_drafts[_nid][:40]}）＝数に入れない")
+                    continue
                 drafts.append(url)
                 log("    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。"
-                    "published_registry.json の記載と食い違うので確認が要る")
+                    "published_registry.json は公開済みとしているので食い違う。確認が要る"
+                    "（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）")
                 continue
             if status.startswith("has-") and status.endswith("-unreadable"):
                 # ★2026-10-06: **いちばん危ない状態**＝コメントが在ることは分かっているのに
