@@ -179,3 +179,9 @@ DONE	n8ccfd5db1d8b	CDO/outputs/note_publisher/thumbnails/2026-11-05_note記事_�
 #   残り5本は却下（透かし入り／フランスの禅寺の鐘／学名がつると葉を引いた／佐渡のたらい舟／
 #   コカ・コーラのロゴが読める回転そうめん器）。語を直して取り直す。
 n578b86d1850c	CDO/outputs/note_publisher/thumbnails/2026-11-09_note記事_横手やきそば_家で作れる料理に土地の名前がついている.jpg
+# 2026-12-04 追加: **白子の昆布焼き（オーナー実写）がサムネ無しで公開された。**
+#   原因＝`thumbnails/` は .gitignore で丸ごと除外されていて、code が手で置いた画像は
+#   `git add -A` では入らない（普段は Actions の bot が入れている）。
+#   `_verified.txt` の行だけが push され、画像が無いまま公開された＝note 既定サムネ。
+#   画像は `git add -f` で入れたので、この行で後付けできる。R54 を新設して再発を止めた。
+n95346e814311	CDO/outputs/note_publisher/thumbnails/2026-11-26_note記事_白子の昆布焼き_昆布が焼く面と皿を兼ねている.jpg

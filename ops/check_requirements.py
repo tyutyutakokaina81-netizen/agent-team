@@ -2665,6 +2665,42 @@ try:
 except Exception as _e53:
     add("R53 サムネ検索語の重複キー", "STALE", f"判定不能: {type(_e53).__name__} {str(_e53)[:60]}")
 
+
+# R54 採用サムネが git に入っているか: `thumbnails/` は **.gitignore で丸ごと除外**されていて、
+# 普段は GitHub Actions の bot が `git add -f` 相当で入れている。
+# そのため **code が手で置いたオーナー実写は `git add -A` では入らない**。
+# 2026-12-04 に実害: 白子の昆布焼き（オーナー実写）を置いて `_verified.txt` に載せ、R32 も OK だったが、
+# **jpg だけが commit されず**、オーナーの Mac には画像が無かった。
+# publisher は「自動サムネ候補: なし」「_verified.txt 未掲載 or _no_auto」と出して
+# **note 既定サムネのまま公開**した（`n95346e814311`）。
+# ★R32 は「_verified に載っているか」と「ディスクにあるか」しか見ていない＝**この穴を通る**。
+#   ディスクにあるのは code のコンテナの中だけで、オーナーの clone には無い。
+# 判定: `_verified.txt` に載っている stem のうち、jpg がディスクにあるのに **git の管理下に無い**ものがあれば BROKEN。
+try:
+    import subprocess as _sp54
+    _d54 = os.path.join(ROOT, "CDO/outputs/note_publisher/thumbnails")
+    _ver54 = [_l.strip() for _l in open(os.path.join(_d54, "_verified.txt"), encoding="utf-8")
+              if _l.strip() and not _l.startswith("#")]
+    _tracked54 = set()
+    _out54 = _sp54.run(["git", "ls-files", "-z", "CDO/outputs/note_publisher/thumbnails"],
+                       cwd=ROOT, capture_output=True, text=True, timeout=30)
+    for _f in _out54.stdout.split("\0"):
+        if _f.endswith(".jpg"):
+            _tracked54.add(os.path.basename(_f)[:-4])
+    _miss54 = [_st for _st in _ver54
+               if os.path.exists(os.path.join(_d54, _st + ".jpg")) and _st not in _tracked54]
+    if _miss54:
+        add("R54 採用サムネが git に入っているか", "BROKEN",
+            f"**採用済みなのに git に入っていない画像が {len(_miss54)}本**: {_miss54[0][:40]}… → "
+            "`thumbnails/` は .gitignore で丸ごと除外されているので、**手で置いた画像は "
+            "`git add -f <path>` が要る**。入れずに push すると、オーナーの clone に画像が無く、"
+            "**note 既定サムネのまま公開される**（2026-12-04 の白子で実際に起きた）")
+    else:
+        add("R54 採用サムネが git に入っているか", "OK",
+            f"_verified の {len(_ver54)}本のうち、手元にある画像はすべて git の管理下にある")
+except Exception as _e54:
+    add("R54 採用サムネが git に入っているか", "STALE", f"判定不能: {type(_e54).__name__} {str(_e54)[:60]}")
+
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
 results.sort(key=lambda r: order.get(r[1], 9))
