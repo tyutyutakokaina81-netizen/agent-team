@@ -40,7 +40,7 @@ def parse(path):
         s = raw.strip()
         if not s:
             continue
-        for k in ("撮", "避", "備", "保留"):
+        for k in ("場", "撮", "避", "備", "保留"):
             if s.startswith(f"#{k}:"):
                 buf.setdefault(k, []).append(s.split(":", 1)[1].strip())
                 break
@@ -84,9 +84,38 @@ def _is_published(stem, pubtitles):
     return os.path.exists(os.path.join(ROOT, "drafts/published", stem + ".md"))
 
 
+# ★2026-12-04 追加: **場所ごとにまとめる**。
+#   それまでは 47本が1列に並んでいて、オーナーは家の中を47回いったり来たりすることになっていた。
+#   **写真待ちが公開をいちばん止めている**（未公開28本＝9日分）のに、11-13 に一覧を作ってから
+#   3週間で減ったのはごく一部。読む手間と歩く手間の両方が残っていたのが原因だと見ている。
+#   → 正本（`_await_photo.txt`）に `#場:` を足し、ここでその順に並べ替える。
+#   台所に立ったついでに13本、居間で5本、という撮り方ができる。
+PLACE_ORDER = ["台所", "居間・座敷", "玄関・家のまわり", "机の上",
+               "散歩（外・道）", "買ってくるもの", "季節待ち"]
+PLACE_NOTE = {
+    "台所": "流しとコンロのまわり。**窓際の明るいところに持っていって撮る**と失敗しにくい",
+    "居間・座敷": "畳の部屋。照明より**昼の窓明かり**のほうがよく写る",
+    "玄関・家のまわり": "外へ出るついでに。**表札・郵便物の宛名・近所の家**を入れない",
+    "机の上": "白い紙か無地の板の上に置いて、真上から",
+    "散歩（外・道）": "歩くついでに。**車のナンバー・看板の店名・人の顔**を入れない",
+    "買ってくるもの": "手に入ったときでよい。**箱や袋の銘柄が読めると却下**になるので、皿に出してから撮る",
+    "季節待ち": "いまは撮れない。季節が来たら",
+}
+
+
+def _by_place(rows):
+    """(stem, b) の並びを #場: ごとにまとめる。場の無いものは末尾の「その他」へ。"""
+    g = {}
+    for stem, b in rows:
+        g.setdefault((b.get("場") or ["その他"])[0], []).append((stem, b))
+    out = [(pl, g.pop(pl)) for pl in PLACE_ORDER if pl in g]
+    out += sorted(g.items())
+    return out
+
+
 def _block(L, i, stem, b):
     name = stem.split("_note記事_", 1)[-1] if "_note記事_" in stem else stem
-    L += [f"## {i}. {name.split('_')[0]}", "", f"`{stem}`", ""]
+    L += [f"### {i}. {name.split('_')[0]}", "", f"`{stem}`", ""]
     for x in b.get("撮", ["（撮るものの指定が `_await_photo.txt` に無い）"]):
         L.append(f"- **撮る**: {x}")
     for x in b.get("避", []):
@@ -113,21 +142,35 @@ def render(items):
          f"| **A 未公開** | **{len(unpub)}本** | ★**その記事が1本公開できる**（完成済みで、写真だけ待っている） |",
          f"| B 公開済み | {len(pubbed)}本 | 見出し画像が後から付く（`bash ops/fix_header_images.sh`） |", "",
          "★**急ぐのは A のほうです。** B は公開そのものは終わっているので、いつでも構いません。",
-         "撮ったら: `bash ops/use_my_photo.sh <写真> <記事名の一部>`", "",
+         "**撮ったら（まとめて）**: 写真を1つのフォルダに入れて",
+         "`python3 ops/import_photos.py <フォルダ>` で何が入るか見てから `--go`。",
+         "1本だけなら `bash ops/use_my_photo.sh <写真> <記事名の一部>`。", "",
          "どれにも共通の注意（A4・却下型）:", "",
          "- 人の顔（とくに子ども）／個人名が読める物／表札・郵便物・宛名",
          "- 店名・業者名・電話番号・商品の箱や袋の銘柄",
          "- 政治的な掲示物／絵画・イラスト／加工・合成した画像", "",
          "---", "",
-         f"# A. 未公開 — 1枚で1本出せる（{len(unpub)}本）", ""]
-    for i, (stem, b) in enumerate(unpub, 1):
-        _block(L, i, stem, b)
+         f"# A. 未公開 — 1枚で1本出せる（{len(unpub)}本）", "",
+         "**場所ごとにまとめてあります。** 台所に立ったついでに、居間に座ったついでに撮れます。",
+         "ファイル名を題材にして（例 `醤油.jpg`）1つのフォルダに入れておけば、まとめて取り込めます。", ""]
+    n = 0
+    for pl, rows in _by_place(unpub):
+        L += [f"## {pl}（{len(rows)}本）", ""]
+        if PLACE_NOTE.get(pl):
+            L += [f"> {PLACE_NOTE[pl]}", ""]
+        for stem, b in rows:
+            n += 1
+            _block(L, n, stem, b)
     L += ["---", "",
           f"# B. 公開済み — 見出し画像を後から付ける（{len(pubbed)}本）", "",
           "> こちらは**公開は終わっています**。写真が届いたら",
           "> `bash ops/fix_header_images.sh` で note 側に後付けします。", ""]
-    for i, (stem, b) in enumerate(pubbed, 1):
-        _block(L, i, stem, b)
+    n = 0
+    for pl, rows in _by_place(pubbed):
+        L += [f"## {pl}（{len(rows)}本）", ""]
+        for stem, b in rows:
+            n += 1
+            _block(L, n, stem, b)
     if hold:
         L += ["---", "", "## 保留（写真依頼ではない）", ""]
         for stem, b in hold:
