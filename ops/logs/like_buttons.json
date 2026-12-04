@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/hitominn_0/n/n5bcea28dd250",
+ "url": "https://note.com/yohaku_no_tane/n/n63a16d35d9fe",
  "buttons": [
   {
    "tag": "button",
@@ -58,8 +58,8 @@
   },
   {
    "tag": "button",
-   "txt": "4",
-   "aria": "4スキ この記事にスキをつけたユーザーを見る",
+   "txt": "5",
+   "aria": "5スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -78,12 +78,24 @@
    "tag": "button",
    "txt": "",
    "aria": "",
+   "cls": "relative inline-block  outline-0 hover:outline-0 focus:outline-0 activ"
+  },
+  {
+   "tag": "button",
+   "txt": "チップで応援する",
+   "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
-   "txt": "4",
-   "aria": "4スキ この記事にスキをつけたユーザーを見る",
+   "txt": "",
+   "aria": "",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
+   "txt": "5",
+   "aria": "5スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -115,18 +127,6 @@
    "txt": "フォロー",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
   },
   {
    "tag": "button",
@@ -148,8 +148,8 @@
   },
   {
    "tag": "button",
-   "txt": "4",
-   "aria": "4スキ この記事にスキをつけたユーザーを見る",
+   "txt": "5",
+   "aria": "5スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -196,8 +196,8 @@
   },
   {
    "tag": "button",
-   "txt": "4",
-   "aria": "4スキ この記事にスキをつけたユーザーを見る",
+   "txt": "5",
+   "aria": "5スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
