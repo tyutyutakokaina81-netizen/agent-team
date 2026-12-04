@@ -2644,13 +2644,26 @@ except Exception as _e52:
 # ★質が悪いのは、**取得そのものは成功して見える**こと。jpg は落ちてくるし、ログも ✗ を出さない。
 #   検品で画像を開くまで、語が効いていないと分からない＝「通ってしまう失敗」。
 # 判定: JP_QUERY のキーに重複があれば BROKEN（どちらが勝つかは行の順で決まり、書いた本人は気づけない）。
+# ★2026-12-04 に R53 自身の穴を直した。**この検査は自分が見ていない範囲で落ちていた。**
+#   元の実装は `^\s*\("([^"]+)",` ＝**行頭のエントリだけ**を数えていた。ところが表の前半は
+#   `("火を使わない", "そうめん"), ("そうめん", "そうめん"),` のように**1行に2件**書いてあり、
+#   **2件目が一度も数えられていなかった**＝452件のうち94件が検査の外。
+#   そしてその見えない側に、実際の重複が3件あった（そうめん／銀杏／甘酒）。
+#   いずれも「前半の単文字列エントリ」と「後半の豊かなリスト」の重複で、同じ長さなら先が勝つため
+#   **後半のリストが一度も動いていなかった**＝R53 が捕まえるはずだった 2026-12-03 `醤油` と同じ型。
+#   ★正規表現で表の構造を数えるのをやめ、**ast で実際の値を読む**（行の並べ方に依存しない）。
 try:
-    import re as _re53, collections as _c53
+    import ast as _ast53, collections as _c53
     _src53 = open(os.path.join(
         ROOT, "CDO/outputs/note_publisher/fetch_thumbnails_wikimedia.py"), encoding="utf-8").read()
-    _blk53 = _src53[_src53.index("JP_QUERY = ["):]
-    _blk53 = _blk53[:_blk53.index("\n]")]
-    _keys53 = _re53.findall(r'^\s*\("([^"]+)",', _blk53, _re53.M)
+    _keys53 = []
+    for _n53 in _ast53.parse(_src53).body:
+        if isinstance(_n53, _ast53.Assign) and any(
+                isinstance(_t53, _ast53.Name) and _t53.id == "JP_QUERY" for _t53 in _n53.targets):
+            for _e53x in _ast53.literal_eval(_n53.value):
+                _keys53.append(_e53x[0])
+    if not _keys53:
+        raise RuntimeError("JP_QUERY が読めなかった")
     _dup53 = {k: c for k, c in _c53.Counter(_keys53).items() if c > 1}
     if _dup53:
         _ex53 = ", ".join(f"`{k}`×{c}" for k, c in sorted(_dup53.items(), key=lambda x: -x[1])[:5])
