@@ -1339,13 +1339,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Outdoor_hot_spring_bath_in_Nigorigo_Onsen.jpg/1280px-Outdoor_hot_spring_bath_in_Nigorigo_Onsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-07-30_note記事_早期退職_今日で会社を辞めた": {
-"author": "Lee Haywood from Wollaton, Nottingham, England",
+"author": "Alexis Jazz",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Office_chair_(4444288246).jpg",
-"file": "File:Office chair (4444288246).jpg",
-"license": "CC BY-SA 2.0",
+"descpage": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_Nevada_-_Caesars_Palace_32,_Backrooms,_boxes_on_an_office_chair_and_doors.jpg",
+"file": "File:Las Vegas, Nevada - Caesars Palace 32, Backrooms, boxes on an office chair and doors.jpg",
+"license": "CC BY 4.0",
 "query": "office chair",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Office_chair_%284444288246%29.jpg/1280px-Office_chair_%284444288246%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Las_Vegas%2C_Nevada_-_Caesars_Palace_32%2C_Backrooms%2C_boxes_on_an_office_chair_and_doors.jpg/1280px-Las_Vegas%2C_Nevada_-_Caesars_Palace_32%2C_Backrooms%2C_boxes_on_an_office_chair_and_doors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-07-30_note記事_火を使わない夏ごはん_暑い日の手抜き": {
 "author": "くろふね",
@@ -3874,5 +3874,32 @@
 "license": "Public domain",
 "query": "rain gutter house roof",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/IVY3.jpg/1280px-IVY3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-01_note記事_富士宮やきそば_麺が最初から水分を持っていない": {
+"author": "girakku",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%A3%AB%E5%AE%AE%E3%82%84%E3%81%8D%E3%81%9D%E3%81%B0_(27454468067).jpg",
+"file": "File:富士宮やきそば (27454468067).jpg",
+"license": "CC0",
+"query": "富士宮やきそば",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/%E5%AF%8C%E5%A3%AB%E5%AE%AE%E3%82%84%E3%81%8D%E3%81%9D%E3%81%B0_%2827454468067%29.jpg/1280px-%E5%AF%8C%E5%A3%AB%E5%AE%AE%E3%82%84%E3%81%8D%E3%81%9D%E3%81%B0_%2827454468067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-01_note記事_白菜漬け_樽の中でかさが半分になる": {
+"author": "naotakem",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E8%8F%9C%E3%81%AE%E6%B5%85%E6%BC%AC%E3%81%91.jpg",
+"file": "File:白菜の浅漬け.jpg",
+"license": "CC BY 2.0",
+"query": "白菜漬け",
+"src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E7%99%BD%E8%8F%9C%E3%81%AE%E6%B5%85%E6%BC%AC%E3%81%91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
+"2026-12-01_note記事_雪吊り_枝を折れる前に吊っておく": {
+"author": "Ltd.super Express bound for E235",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E5%85%BC%E5%85%AD%E5%9C%92_%E3%80%9C%E9%9B%AA%E8%A7%A3%E3%81%91%E5%BE%8C%E3%81%AE%E9%9B%AA%E5%90%8A%E3%82%8A%E3%80%9C.jpg",
+"file": "File:兼六園 〜雪解け後の雪吊り〜.jpg",
+"license": "CC BY-SA 4.0",
+"query": "雪吊り",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%E5%85%BC%E5%85%AD%E5%9C%92_%E3%80%9C%E9%9B%AA%E8%A7%A3%E3%81%91%E5%BE%8C%E3%81%AE%E9%9B%AA%E5%90%8A%E3%82%8A%E3%80%9C.jpg/1280px-%E5%85%BC%E5%85%AD%E5%9C%92_%E3%80%9C%E9%9B%AA%E8%A7%A3%E3%81%91%E5%BE%8C%E3%81%AE%E9%9B%AA%E5%90%8A%E3%82%8A%E3%80%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
