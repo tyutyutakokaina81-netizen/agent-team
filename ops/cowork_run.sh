@@ -447,6 +447,23 @@ if [ -f "$HOME/.x_keys.env" ] && grep -q 'X_API_KEY="[^"]\+"' "$HOME/.x_keys.env
 fi
 echo "X 自動投稿: ${_x_post_sum}"
 
+# ★2026-12-05 追加: **キーが無い日に、手で貼れる文面を渡す。**
+#   それまでは「キー未投入」と報告するだけで、その日に貼る文面をどこにも出していなかった。
+#   `run_x.sh --manual` は出すが、**Mac でもう一度コマンドを打たないと見えない**＝
+#   手順が増えると動かない（X が126日ゼロだったのと同じ型）。
+#   ops/x_today.txt に書き出して commit するので、**スマホからでも開いてコピーできる**。
+_x_today_txt=""
+if [ -f "$HOME/.x_keys.env" ] && grep -q 'X_API_KEY="[^"]\+"' "$HOME/.x_keys.env" 2>/dev/null; then
+  # キーがある日は自動投稿が動くので、古い文面を残して取り違えないよう上書きしておく
+  printf '# %s\n# APIキーが入っていて自動投稿が動いています。手で貼る必要はありません。\n' \
+    "$(date +%F)" > ops/x_today.txt
+else
+  python3 ops/x_today.py >/dev/null 2>&1 || true
+  if [ -s ops/x_today.txt ]; then
+    _x_today_txt="$(sed -n '/^--- /,$p' ops/x_today.txt)"
+  fi
+fi
+
 python3 ops/process_inbox.py post --from cowork --to code --type report \
   --title "毎日の積み残し（英語/フォロー導線/タグ/Xキュー） ${TS}" \
   --body "英語の追記: ${_en_sum}
@@ -459,7 +476,12 @@ X 自動投稿: ${_x_post_sum}
 コメント返信: ${_rp_sum:-0} 件を投稿
 ※ キーが入っていれば1日1本だけ自動投稿する。入っていなければ文面を用意するだけ。
 ※ キーの入れ方: cd ~/agent-team-run && bash ops/run_x.sh --setup（ファイルが開くので4つ貼って保存）
-※ 失敗が続くなら本数を増やさないこと。セレクタが当たっていない可能性がある。" || true
+※ 失敗が続くなら本数を増やさないこと。セレクタが当たっていない可能性がある。
+
+── 今日Xに貼る文面（APIキーが無いとき。ops/x_today.txt にも同じものがあります）──
+${_x_today_txt:-（キーが入っているので自動投稿しました。手で貼る必要はありません）}
+
+貼ったら1回だけ: cd ~/agent-team-run && bash ops/run_x.sh --posted" || true
 
 git add -A
 git commit -m "cowork: daily backfill (english/follow/x-queue) ${TS}" || true

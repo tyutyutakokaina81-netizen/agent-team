@@ -158,7 +158,26 @@ def main():
         # 素材の末尾にタグ行がある。URL はタグより前に置く（タグが行末だと切れて見えることがある）
         lines = [x for x in body.split("\n") if x.strip()]
         tags = lines[-1] if lines and lines[-1].lstrip().startswith("#") else ""
-        text = " ".join(lines[:-1] if tags else lines).strip()
+        # ★2026-12-05 修正: **空行を落としてから全部を空白でつないでいたので、段落の切れ目が消えていた。**
+        #   実害＝油揚げの素材は「見出し／空行／本文／空行／タグ」の形で、
+        #   できあがったツイートが `Fry the Tofu and It Stops Being Tofu There is a packet on a shelf...`
+        #   と、見出しと本文が切れ目なくつながっていた。英語として読めない。
+        #   ★★**キューの322本がこの形**で、これが実際に X へ出ていく文面だった。
+        #   ⚠️ただし**古い素材（2026-05 など）は折り返しの行**で、そちらは空白でつなぐのが正しい。
+        #   → **空行は段落の区切り、行内の改行は折り返し**として扱い分ける。
+        #     段落内は空白でつなぎ、段落どうしは ` — ` でつなぐ。
+        #     （キューは「1行=1ツイート」なので、本文に改行を入れることはできない）
+        _src = body
+        if tags:
+            _ti = _src.rfind(tags)
+            if _ti >= 0:
+                _src = _src[:_ti]
+        _paras = []
+        for _blk in re.split(r"\n\s*\n", _src):
+            _j = " ".join(x.strip() for x in _blk.split("\n") if x.strip()).strip()
+            if _j:
+                _paras.append(_j)
+        text = " — ".join(_paras).strip()
         tags = _fix_tags(tags, art_text)
         tail = f" {url}" + (f" {tags.strip()}" if tags else "")
         budget = MAXLEN - len(tail)
