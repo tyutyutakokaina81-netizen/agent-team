@@ -140,7 +140,7 @@ def main() -> int:
 
     _append(line)
     jpg.unlink()
-    _drop_prov([stem])
+    _drop_prov([a.stem])
     print(f"\n✅ 台帳に記録し、{jpg.name} を消しました")
 
     # 範囲内の同じ画像のコピーも消す（取得側が飛ばして取り直せなくなるため）
