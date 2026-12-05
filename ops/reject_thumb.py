@@ -34,6 +34,32 @@ ROOT = Path(__file__).resolve().parents[1]
 THUMB = ROOT / "CDO/outputs/note_publisher/thumbnails"
 LEDGER = THUMB / "_rejected_hashes.tsv"
 PROV = THUMB / "_provenance.json"
+
+
+def _drop_prov(stems):
+    """却下した記事の出典記録を消す。
+
+    ★2026-12-05 追加。**jpg を消しても _provenance.json の行が残っていた。**
+      実害＝「すべて公開して」で36本をキューに入れたとき、**16本が
+      「ライセンス表示義務のある画像を使っているのにクレジット行が無い」と鳴った**。
+      画像は1枚も無いのに、消した画像の記録だけが残って義務ありと判定されていた。
+      ★消したものの記録を残すと、**使っていない画像の義務を負い続ける**ことになる。
+      （却下の事実そのものは `_rejected_hashes.tsv` に md5 付きで残るので、履歴は失わない）
+    """
+    import json as _j
+    if not PROV.exists():
+        return
+    try:
+        p = _j.loads(PROV.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    hit = [s for s in stems if s in p]
+    if not hit:
+        return
+    for s in hit:
+        p.pop(s, None)
+    PROV.write_text(_j.dumps(p, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    print(f"   出典記録も削除: {', '.join(hit)}")
 VERIFIED = THUMB / "_verified.txt"
 
 
@@ -114,6 +140,7 @@ def main() -> int:
 
     _append(line)
     jpg.unlink()
+    _drop_prov([stem])
     print(f"\n✅ 台帳に記録し、{jpg.name} を消しました")
 
     # 範囲内の同じ画像のコピーも消す（取得側が飛ばして取り直せなくなるため）
@@ -125,6 +152,7 @@ def main() -> int:
         if scope is not None and s not in scope:
             continue
         (THUMB / f"{s}.jpg").unlink()
+        _drop_prov([s])
         n += 1
         print(f"   コピーも削除: {s}")
     if n:
