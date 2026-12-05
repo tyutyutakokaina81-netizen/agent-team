@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/yohaku_no_tane/n/n63a16d35d9fe",
+ "url": "https://note.com/kagura_w/n/ned66029c9d74",
  "buttons": [
   {
    "tag": "button",
@@ -64,6 +64,12 @@
   },
   {
    "tag": "button",
+   "txt": "",
+   "aria": "この記事を別の言語で読む",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
    "txt": "フォローする",
    "aria": "",
    "cls": "hidden ml-1 text-text-clickable-icon text-xs underline md:inline"
@@ -76,15 +82,15 @@
   },
   {
    "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative inline-block  outline-0 hover:outline-0 focus:outline-0 activ"
-  },
-  {
-   "tag": "button",
    "txt": "チップで応援する",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
+   "txt": "タグを もっとみる",
+   "aria": "",
+   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
   },
   {
    "tag": "button",
@@ -127,6 +133,18 @@
    "txt": "フォロー",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "",
+   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "",
+   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
   },
   {
    "tag": "button",

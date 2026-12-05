@@ -1,5 +1,5 @@
-# 今日Xに貼る文面  2026-12-05
-# 2026-10-19_油揚げ_豆腐を揚げると別の食べものになる（1ツイート）  ／ 未投稿 322本
+# 今日Xに貼る文面  2026-12-06
+# 2026-10-19_部屋干し_冬は外に干せない（1ツイート）  ／ 未投稿 367本
 #
 # 下の --- の間をそのままコピーして X に貼ってください。
 # 2ツイート以上あるときは、1つ目を投稿 → それに返信する形で2つ目、と続けます。
@@ -7,5 +7,5 @@
 # 貼り終わったら、Mac で1回だけ:  bash ops/run_x.sh --posted
 #   （記録しないと、翌日も同じ文面がここに出ます）
 
---- 1/1  (202字) ---
-Fry the Tofu and It Stops Being Tofu — There is a packet on a shelf in the refrigerator holding something thin and pale brown. https://note.com/safe_canna441/n/ne60ae1b02305 #Japan #JapaneseFood #Toyama
+--- 1/1  (251字) ---
+In Winter the Washing Comes Indoors — As the end of October comes on, where the laundry hangs changes. From the balcony to inside the house. Once it moves, it does not go back until spring. https://note.com/safe_canna441/n/n0489fd1ad6d2 #Japan #Toyama
