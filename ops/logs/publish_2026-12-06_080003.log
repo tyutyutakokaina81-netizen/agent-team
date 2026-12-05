@@ -1,0 +1,1288 @@
+=== publish run 2026-12-06_080003 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+--- 公開試行: 2026-10-09_note記事_肉ケーキ_形だけを借りている.md ---
+📝 記事: 2026-10-09_note記事_肉ケーキ_形だけを借りている.md
+🏷️  タイトル: ケーキではないものが、ケーキの形で売られている
+📸 写真placeholder: 1 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (肉ケーキ, お取り寄せ, 誕生日, 日本の暮らし, japan…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n6024b6f34077/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n6024b6f34077/publish/
+📒 published_registry.json に追記しました（355件）
+--- 公開試行: 2026-10-16_note記事_灯油を買う_燃料を自分で運ぶ暖房.md ---
+📝 記事: 2026-10-16_note記事_灯油を買う_燃料を自分で運ぶ暖房.md
+🏷️  タイトル: 灯油を買う：燃料を自分で運ぶ暖房
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (灯油, 石油ストーブ, 冬支度, 富山, 高岡…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/na1d3d92ff16d/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/na1d3d92ff16d/publish/
+📒 published_registry.json に追記しました（356件）
+--- 公開試行: 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む.md ---
+📝 記事: 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む.md
+🏷️  タイトル: ほうじ茶：茶の葉を、焼いてから飲む
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (ほうじ茶, お茶, 富山, 高岡, 日本の食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/ndd927bb07147/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/ndd927bb07147/publish/
+📒 published_registry.json に追記しました（357件）
+--- 公開試行: 2026-10-18_note記事_ゴミ出し_曜日で出せるものが決まっている.md ---
+📝 記事: 2026-10-18_note記事_ゴミ出し_曜日で出せるものが決まっている.md
+🏷️  タイトル: ゴミ出し：曜日で、出せるものが決まっている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (ゴミ出し, 分別, 富山, 高岡, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nc0e9c9d8a28f/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nc0e9c9d8a28f/publish/
+📒 published_registry.json に追記しました（358件）
+--- 公開試行: 2026-10-19_note記事_部屋干し_冬は外に干せない.md ---
+📝 記事: 2026-10-19_note記事_部屋干し_冬は外に干せない.md
+🏷️  タイトル: 部屋干し：冬は、外に干せない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (部屋干し, 洗濯, 富山, 高岡, 北陸…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n0489fd1ad6d2/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡・富山を歩く
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n0489fd1ad6d2/publish/
+📒 published_registry.json に追記しました（359件）
+--- 公開試行: 2026-10-21_note記事_畳_床に草を敷いてある.md ---
+📝 記事: 2026-10-21_note記事_畳_床に草を敷いてある.md
+🏷️  タイトル: 畳：床に、草を敷いてある
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (畳, 和室, 富山, 高岡, 日本の住まい…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n571ec7d3364a/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡・富山を歩く
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n571ec7d3364a/publish/
+📒 published_registry.json に追記しました（360件）
+--- 公開試行: 2026-10-22_note記事_年賀状_一年に一度だけ紙で届く.md ---
+📝 記事: 2026-10-22_note記事_年賀状_一年に一度だけ紙で届く.md
+🏷️  タイトル: 年賀状：紙で届くのは、これだけになった
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (年賀状, 冬のくらし, 富山, 高岡, 日本の習慣…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nfd474c14f973/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 9 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡・富山を歩く
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nfd474c14f973/publish/
+📒 published_registry.json に追記しました（361件）
+--- 公開試行: 2026-10-22_note記事_甲府鳥もつ煮_そば屋のもう一皿.md ---
+📝 記事: 2026-10-22_note記事_甲府鳥もつ煮_そば屋のもう一皿.md
+🏷️  タイトル: 鶏の内臓を、甘辛く煮る。— 山梨・甲府鳥もつ煮（お取り寄せ⑮）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (甲府鳥もつ煮, 山梨, お取り寄せ, B級グルメ, そば…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+⚠️  note検索での重複確認に失敗: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://note.com/search?context=note&q=%E9%B6%8F%E3%81%AE%E5%86%85%E8%87%93%E3%82%92%E3%80%81%E7%94%98%E8%BE%9B%E3%81%8F%E7%85%AE%E3%82%8B%E3%80%82%E2%80%94%20%E5%B1%B1%E6%A2%A8%E3%83%BB%E7%94%B2%E5%BA%9C%E9%B3%A5%E3%82%82%E3%81%A4%E7%85%AE%EF%BC%88%E3%81%8A%E5%8F%96%E3%82%8A%E5%AF%84%E3%81%9B%E2%91%AE%EF%BC%89
+Call log:
+  - navigating to "https://note.com/search?context=note&q=%E9%B6%8F%E3%81%AE%E5%86%85%E8%87%93%E3%82%92%E3%80%81%E7%94%98%E8%BE%9B%E3%81%8F%E7%85%AE%E3%82%8B%E3%80%82%E2%80%94%20%E5%B1%B1%E6%A2%A8%E3%83%BB%E7%94%B2%E5%BA%9C%E9%B3%A5%E3%82%82%E3%81%A4%E7%85%AE%EF%BC%88%E3%81%8A%E5%8F%96%E3%82%8A%E5%AF%84%E3%81%9B%E2%91%AE%EF%BC%89", waiting until "domcontentloaded"
+
+✗ 重複ゲート: note検索で重複確認ができませんでした（fail-closed で公開中断）。
+  note検索UIの変更/回線不調の可能性。目視で重複なしを確認できた場合のみ
+  --skip-online-dedup を付けて再実行してください。
+--- 公開試行: 2026-10-23_note記事_出汁_湯に入れて引き上げる.md ---
+📝 記事: 2026-10-23_note記事_出汁_湯に入れて引き上げる.md
+🏷️  タイトル: 出汁：湯に入れて、引き上げる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 9 個 (出汁, 昆布, 富山, 高岡, 日本の食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+⚠️  note検索での重複確認に失敗: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://note.com/search?context=note&q=%E5%87%BA%E6%B1%81%EF%BC%9A%E6%B9%AF%E3%81%AB%E5%85%A5%E3%82%8C%E3%81%A6%E3%80%81%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%E3%82%8B
+Call log:
+  - navigating to "https://note.com/search?context=note&q=%E5%87%BA%E6%B1%81%EF%BC%9A%E6%B9%AF%E3%81%AB%E5%85%A5%E3%82%8C%E3%81%A6%E3%80%81%E5%BC%95%E3%81%8D%E4%B8%8A%E3%81%92%E3%82%8B", waiting until "domcontentloaded"
+
+✗ 重複ゲート: note検索で重複確認ができませんでした（fail-closed で公開中断）。
+  note検索UIの変更/回線不調の可能性。目視で重複なしを確認できた場合のみ
+  --skip-online-dedup を付けて再実行してください。
+--- 公開試行: 2026-10-25_note記事_報恩講_秋になると家で法要をする.md ---
+📝 記事: 2026-10-25_note記事_報恩講_秋になると家で法要をする.md
+🏷️  タイトル: 報恩講：家の一日が、寺の形になる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (報恩講, 富山, 高岡, 北陸の暮らし, 年中行事…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+⚠️  note検索での重複確認に失敗: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://note.com/search?context=note&q=%E5%A0%B1%E6%81%A9%E8%AC%9B%EF%BC%9A%E5%AE%B6%E3%81%AE%E4%B8%80%E6%97%A5%E3%81%8C%E3%80%81%E5%AF%BA%E3%81%AE%E5%BD%A2%E3%81%AB%E3%81%AA%E3%82%8B
+Call log:
+  - navigating to "https://note.com/search?context=note&q=%E5%A0%B1%E6%81%A9%E8%AC%9B%EF%BC%9A%E5%AE%B6%E3%81%AE%E4%B8%80%E6%97%A5%E3%81%8C%E3%80%81%E5%AF%BA%E3%81%AE%E5%BD%A2%E3%81%AB%E3%81%AA%E3%82%8B", waiting until "domcontentloaded"
+
+✗ 重複ゲート: note検索で重複確認ができませんでした（fail-closed で公開中断）。
+  note検索UIの変更/回線不調の可能性。目視で重複なしを確認できた場合のみ
+  --skip-online-dedup を付けて再実行してください。
+--- 公開試行: 2026-10-25_note記事_焼きラーメン_売る場所が料理の形を決めた.md ---
+📝 記事: 2026-10-25_note記事_焼きラーメン_売る場所が料理の形を決めた.md
+🏷️  タイトル: 売る場所が、料理の形を決めた。— 福岡・焼きラーメン（お取り寄せ⑱）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (焼きラーメン, 福岡, お取り寄せ, 屋台, ご当地グルメ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+⚠️  note検索での重複確認に失敗: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://note.com/search?context=note&q=%E5%A3%B2%E3%82%8B%E5%A0%B4%E6%89%80%E3%81%8C%E3%80%81%E6%96%99%E7%90%86%E3%81%AE%E5%BD%A2%E3%82%92%E6%B1%BA%E3%82%81%E3%81%9F%E3%80%82%E2%80%94%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E7%84%BC%E3%81%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%EF%BC%88%E3%81%8A%E5%8F%96%E3%82%8A%E5%AF%84%E3%81%9B%E2%91%B1%EF%BC%89
+Call log:
+  - navigating to "https://note.com/search?context=note&q=%E5%A3%B2%E3%82%8B%E5%A0%B4%E6%89%80%E3%81%8C%E3%80%81%E6%96%99%E7%90%86%E3%81%AE%E5%BD%A2%E3%82%92%E6%B1%BA%E3%82%81%E3%81%9F%E3%80%82%E2%80%94%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E7%84%BC%E3%81%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%EF%BC%88%E3%81%8A%E5%8F%96%E3%82%8A%E5%AF%84%E3%81%9B%E2%91%B1%EF%BC%89", waiting until "domcontentloaded"
+
+✗ 重複ゲート: note検索で重複確認ができませんでした（fail-closed で公開中断）。
+  note検索UIの変更/回線不調の可能性。目視で重複なしを確認できた場合のみ
+  --skip-online-dedup を付けて再実行してください。
+--- 公開試行: 2026-10-26_note記事_厚揚げ_揚げても中は豆腐のまま.md ---
+📝 記事: 2026-10-26_note記事_厚揚げ_揚げても中は豆腐のまま.md
+🏷️  タイトル: 厚揚げ：揚げても、中は豆腐のまま
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (厚揚げ, 豆腐, 富山, 高岡, 日本の食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+⚠️  note検索での重複確認に失敗: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://note.com/search?context=note&q=%E5%8E%9A%E6%8F%9A%E3%81%92%EF%BC%9A%E6%8F%9A%E3%81%92%E3%81%A6%E3%82%82%E3%80%81%E4%B8%AD%E3%81%AF%E8%B1%86%E8%85%90%E3%81%AE%E3%81%BE%E3%81%BE
+Call log:
+  - navigating to "https://note.com/search?context=note&q=%E5%8E%9A%E6%8F%9A%E3%81%92%EF%BC%9A%E6%8F%9A%E3%81%92%E3%81%A6%E3%82%82%E3%80%81%E4%B8%AD%E3%81%AF%E8%B1%86%E8%85%90%E3%81%AE%E3%81%BE%E3%81%BE", waiting until "domcontentloaded"
+
+✗ 重複ゲート: note検索で重複確認ができませんでした（fail-closed で公開中断）。
+  note検索UIの変更/回線不調の可能性。目視で重複なしを確認できた場合のみ
+  --skip-online-dedup を付けて再実行してください。
+--- 公開試行: 2026-11-10_note記事_かぶら寿し_買ったときにはまだ出来上がっていない.md ---
+📝 記事: 2026-11-10_note記事_かぶら寿し_買ったときにはまだ出来上がっていない.md
+🏷️  タイトル: かぶら寿し：買ったときには、まだ出来上がっていない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (かぶら寿し, 富山, 発酵食品, 冬の味, 食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n9794919f2dd8/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n9794919f2dd8/publish/
+📒 published_registry.json に追記しました（362件）
+--- 公開試行: 2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない.md ---
+📝 記事: 2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない.md
+🏷️  タイトル: 郵便受け：入れる人と、受け取る人が会わない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (郵便受け, 富山, 冬の暮らし, 暮らし, 玄関…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nae512e7c9b35/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nae512e7c9b35/publish/
+📒 published_registry.json に追記しました（363件）
+--- 公開試行: 2026-11-11_note記事_するめ_乾いているのに食べ物だと分かる.md ---
+📝 記事: 2026-11-11_note記事_するめ_乾いているのに食べ物だと分かる.md
+🏷️  タイトル: するめ：乾いているのに、食べ物だと分かる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (するめ, 富山, 乾物, 冬の暮らし, 食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n0195d01ed687/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n0195d01ed687/publish/
+📒 published_registry.json に追記しました（364件）
+--- 公開試行: 2026-11-12_note記事_ふすま_壁なのに動かせる.md ---
+📝 記事: 2026-11-12_note記事_ふすま_壁なのに動かせる.md
+🏷️  タイトル: ふすま：壁なのに、動かせる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (ふすま, 富山, 和室, 冬の暮らし, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n2327a788a62f/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n2327a788a62f/publish/
+📒 published_registry.json に追記しました（365件）
+--- 公開試行: 2026-11-13_note記事_塩昆布_少しで足りるのでなかなか減らない.md ---
+📝 記事: 2026-11-13_note記事_塩昆布_少しで足りるのでなかなか減らない.md
+🏷️  タイトル: 塩昆布：少しで足りるので、なかなか減らない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (塩昆布, 富山, 乾物, 冬の暮らし, 台所…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n511f6e16860b/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n511f6e16860b/publish/
+📒 published_registry.json に追記しました（366件）
+--- 公開試行: 2026-11-13_note記事_物干し竿_使わない季節のほうが長い.md ---
+📝 記事: 2026-11-13_note記事_物干し竿_使わない季節のほうが長い.md
+🏷️  タイトル: 物干し竿：使わない季節のほうが長い
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (物干し竿, 富山, 冬の暮らし, 洗濯, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n74a551f1685a/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n74a551f1685a/publish/
+📒 published_registry.json に追記しました（367件）
+--- 公開試行: 2026-11-14_note記事_冬囲い_降る前に縄で縛る.md ---
+📝 記事: 2026-11-14_note記事_冬囲い_降る前に縄で縛る.md
+🏷️  タイトル: 冬囲い：降る前に、縄で縛る
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (冬囲い, 富山, 高岡, 北陸の暮らし, 冬支度…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/naa4e5cfd8838/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/naa4e5cfd8838/publish/
+📒 published_registry.json に追記しました（368件）
+--- 公開試行: 2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている.md ---
+📝 記事: 2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている.md
+🏷️  タイトル: 昆布おにぎり：具が、真ん中に一点だけ入っている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (昆布おにぎり, 富山, おにぎり, お弁当, 食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n5b80cb648025/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n5b80cb648025/publish/
+📒 published_registry.json に追記しました（369件）
+--- 公開試行: 2026-11-16_note記事_漬物石_重さだけが仕事になっている.md ---
+📝 記事: 2026-11-16_note記事_漬物石_重さだけが仕事になっている.md
+🏷️  タイトル: 漬物石：重さだけが、仕事になっている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (漬物石, 漬物, 富山, 道具, 北陸の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n1db4c75e54f6/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n1db4c75e54f6/publish/
+📒 published_registry.json に追記しました（370件）
+--- 公開試行: 2026-11-17_note記事_笹かまぼこ_魚を魚でない形にしてある.md ---
+📝 記事: 2026-11-17_note記事_笹かまぼこ_魚を魚でない形にしてある.md
+🏷️  タイトル: 魚を、魚でない形にしてある。— 宮城・笹かまぼこ（お取り寄せ㊷）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (笹かまぼこ, 宮城, お取り寄せ, B級グルメ, かまぼこ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n5f0f59db0cc2/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n5f0f59db0cc2/publish/
+📒 published_registry.json に追記しました（371件）
+--- 公開試行: 2026-11-18_note記事_手ぬぐい_端が縫われていない.md ---
+📝 記事: 2026-11-18_note記事_手ぬぐい_端が縫われていない.md
+🏷️  タイトル: 手ぬぐい：端が縫われていない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (手ぬぐい, 富山, 道具, 暮らしの道具, 北陸の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/ndccf050eac90/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/ndccf050eac90/publish/
+📒 published_registry.json に追記しました（372件）
+--- 公開試行: 2026-11-19_note記事_だんご汁_具が汁のほうに溶けている.md ---
+📝 記事: 2026-11-19_note記事_だんご汁_具が汁のほうに溶けている.md
+🏷️  タイトル: 具が、汁のほうに溶けている。— 大分・だんご汁（お取り寄せ㊹）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-19_note記事_だんご汁_具が汁のほうに溶けている.jpg
+🔖 ハッシュタグ: 8 個 (だんご汁, 大分, お取り寄せ, B級グルメ, 汁物…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n999f6d0c58a6/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-19_note記事_だんご汁_具が汁のほうに溶けている.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n999f6d0c58a6/publish/
+📒 published_registry.json に追記しました（373件）
+--- 公開試行: 2026-11-19_note記事_スリッパ_家の中でだけ履く靴.md ---
+📝 記事: 2026-11-19_note記事_スリッパ_家の中でだけ履く靴.md
+🏷️  タイトル: スリッパ：外に出ない靴
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (スリッパ, 富山, 玄関, 暮らしの道具, 北陸の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/ncd2284851fdd/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/ncd2284851fdd/publish/
+📒 published_registry.json に追記しました（374件）
+--- 公開試行: 2026-11-19_note記事_餅_同じ米なのに粒が無くなっている.md ---
+📝 記事: 2026-11-19_note記事_餅_同じ米なのに粒が無くなっている.md
+🏷️  タイトル: 餅：同じ米なのに、粒が無くなっている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-19_note記事_餅_同じ米なのに粒が無くなっている.jpg
+🔖 ハッシュタグ: 8 個 (餅, 富山, 冬の食卓, 正月, 高岡の食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n600ae5659265/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-19_note記事_餅_同じ米なのに粒が無くなっている.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n600ae5659265/publish/
+📒 published_registry.json に追記しました（375件）
+--- 公開試行: 2026-11-20_note記事_室蘭やきとり_豚肉がやきとりという名前で売られている.md ---
+📝 記事: 2026-11-20_note記事_室蘭やきとり_豚肉がやきとりという名前で売られている.md
+🏷️  タイトル: 豚肉が、やきとりという名前で売られている。— 北海道・室蘭やきとり（お取り寄せ㊺）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (室蘭やきとり, 北海道, お取り寄せ, B級グルメ, 豚肉…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nd5da98b381e9/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nd5da98b381e9/publish/
+📒 published_registry.json に追記しました（376件）
+--- 公開試行: 2026-11-20_note記事_醤油_他県の人が使うと甘いと言う.md ---
+📝 記事: 2026-11-20_note記事_醤油_他県の人が使うと甘いと言う.md
+🏷️  タイトル: 醤油：他県の人が使うと、甘いと言う
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (醤油, 富山, 高岡, 暮らし, 食…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nc94f25424000/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nc94f25424000/publish/
+📒 published_registry.json に追記しました（377件）
+--- 公開試行: 2026-11-21_note記事_煮しめ_一つの鍋で煮たのに味が別々になる.md ---
+📝 記事: 2026-11-21_note記事_煮しめ_一つの鍋で煮たのに味が別々になる.md
+🏷️  タイトル: 煮しめ：一つの鍋で煮たのに、味が別々になる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (煮しめ, 富山, 高岡, 食, 家庭料理…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n1c30152f584b/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n1c30152f584b/publish/
+📒 published_registry.json に追記しました（378件）
+--- 公開試行: 2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない.md ---
+📝 記事: 2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない.md
+🏷️  タイトル: 落とし蓋：蓋なのに、鍋のふちに乗っていない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (落とし蓋, 富山, 高岡, 台所道具, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/ne6ca5d5c9552/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/ne6ca5d5c9552/publish/
+📒 published_registry.json に追記しました（379件）
+--- 公開試行: 2026-11-22_note記事_ちゃぶ台_脚をたたむとただの板になる.md ---
+📝 記事: 2026-11-22_note記事_ちゃぶ台_脚をたたむとただの板になる.md
+🏷️  タイトル: ちゃぶ台：脚をたたむと、ただの板になる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (ちゃぶ台, 富山, 高岡, 暮らし, 日本の家…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n12d935098e06/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n12d935098e06/publish/
+📒 published_registry.json に追記しました（380件）
+--- 公開試行: 2026-11-22_note記事_長芋_芋なのに生のまま食べる.md ---
+📝 記事: 2026-11-22_note記事_長芋_芋なのに生のまま食べる.md
+🏷️  タイトル: 長芋：芋なのに、生のまま食べる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (長芋, 富山, 高岡, 食, 野菜…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/ne88d0c6ac09d/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/ne88d0c6ac09d/publish/
+📒 published_registry.json に追記しました（381件）
+--- 公開試行: 2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる.md ---
+📝 記事: 2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる.md
+🏷️  タイトル: 信号機：雪の多い県では、縦に並んでいる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (信号機, 富山, 高岡, 雪国, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/na921ffa7937a/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/na921ffa7937a/publish/
+📒 published_registry.json に追記しました（382件）
+--- 公開試行: 2026-11-24_note記事_はんこ_署名ではなく押した跡で本人だとする.md ---
+📝 記事: 2026-11-24_note記事_はんこ_署名ではなく押した跡で本人だとする.md
+🏷️  タイトル: はんこ：署名ではなく、押した跡で本人だとする
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (はんこ, 印鑑, 富山, 高岡, 暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n13a654a5aa7e/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n13a654a5aa7e/publish/
+📒 published_registry.json に追記しました（383件）
+--- 公開試行: 2026-11-26_note記事_山賊焼き_鶏もも肉を一枚のまま揚げる.md ---
+📝 記事: 2026-11-26_note記事_山賊焼き_鶏もも肉を一枚のまま揚げる.md
+🏷️  タイトル: 鶏もも肉を、一枚のまま揚げる。— 長野・山賊焼き（お取り寄せ㊿）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (山賊焼き, 長野, お取り寄せ, B級グルメ, 鶏肉…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nf09bcf1c813f/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nf09bcf1c813f/publish/
+📒 published_registry.json に追記しました（384件）
+--- 公開試行: 2026-11-27_note記事_除雪車_朝には道が片付いている.md ---
+📝 記事: 2026-11-27_note記事_除雪車_朝には道が片付いている.md
+🏷️  タイトル: 除雪車：朝には、道が片付いている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (除雪車, 富山, 高岡, 雪国, 冬…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nf3e9593d3bce/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nf3e9593d3bce/publish/
+📒 published_registry.json に追記しました（385件）
+--- 公開試行: 2026-11-28_note記事_ぜんざい_豆が粒のまま残っている.md ---
+📝 記事: 2026-11-28_note記事_ぜんざい_豆が粒のまま残っている.md
+🏷️  タイトル: ぜんざい：豆が、粒のまま残っている
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-28_note記事_ぜんざい_豆が粒のまま残っている.jpg
+🔖 ハッシュタグ: 8 個 (ぜんざい, 富山, 高岡, 冬, 和菓子…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n184619e8374d/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-28_note記事_ぜんざい_豆が粒のまま残っている.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n184619e8374d/publish/
+📒 published_registry.json に追記しました（386件）
+--- 公開試行: 2026-11-28_note記事_シシリアンライス_熱いご飯の上に生野菜が乗っている.md ---
+📝 記事: 2026-11-28_note記事_シシリアンライス_熱いご飯の上に生野菜が乗っている.md
+🏷️  タイトル: レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアンライス（お取り寄せ52）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: なし
+🔖 ハッシュタグ: 8 個 (シシリアンライス, 佐賀, お取り寄せ, B級グルメ, 生野菜…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n89dabe34b555/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+ℹ️  写真サムネは未設定（_verified.txt 未掲載 or _no_auto）→ note既定サムネで公開する
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n89dabe34b555/publish/
+📒 published_registry.json に追記しました（387件）
+--- 公開試行: 2026-11-28_note記事_郵便ポスト_入れたらもう取り出せない.md ---
+📝 記事: 2026-11-28_note記事_郵便ポスト_入れたらもう取り出せない.md
+🏷️  タイトル: 郵便ポスト：入れたら、もう取り出せない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-28_note記事_郵便ポスト_入れたらもう取り出せない.jpg
+🔖 ハッシュタグ: 8 個 (郵便ポスト, 富山, 高岡, 暮らし, 手紙…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n8b12f3c0180b/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-28_note記事_郵便ポスト_入れたらもう取り出せない.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n8b12f3c0180b/publish/
+📒 published_registry.json に追記しました（388件）
+--- 公開試行: 2026-11-29_note記事_そばめし_主食を二つ同時に炒める.md ---
+📝 記事: 2026-11-29_note記事_そばめし_主食を二つ同時に炒める.md
+🏷️  タイトル: 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ53）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-29_note記事_そばめし_主食を二つ同時に炒める.jpg
+🔖 ハッシュタグ: 8 個 (そばめし, 兵庫, 神戸, お取り寄せ, B級グルメ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n4e1ec60883e2/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-29_note記事_そばめし_主食を二つ同時に炒める.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n4e1ec60883e2/publish/
+📒 published_registry.json に追記しました（389件）
+--- 公開試行: 2026-11-29_note記事_ぶり大根_魚は変わらず大根だけが変わる.md ---
+📝 記事: 2026-11-29_note記事_ぶり大根_魚は変わらず大根だけが変わる.md
+🏷️  タイトル: ぶり大根：魚は変わらず、大根だけが変わる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-29_note記事_ぶり大根_魚は変わらず大根だけが変わる.jpg
+🔖 ハッシュタグ: 8 個 (ぶり大根, 富山, 高岡, 氷見, 冬…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/na12011d2ac04/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-29_note記事_ぶり大根_魚は変わらず大根だけが変わる.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/na12011d2ac04/publish/
+📒 published_registry.json に追記しました（390件）
+--- 公開試行: 2026-11-29_note記事_まな板_削られることが仕事になっている.md ---
+✗ 重複ゲート(題材トークン): 既公開と同じ題材『仕事になっている』→ https://note.com/safe_canna441/n/n1db4c75e54f6
+  既公開: 漬物石：重さだけが、仕事になっている
+  今回  : まな板：削られることが、仕事になっている
+  角度が異なり別記事として出す場合のみ --allow-topic-dup を付けて再実行。
+--- 公開試行: 2026-11-30_note記事_昆布巻き_中身より外側のほうが多い.md ---
+📝 記事: 2026-11-30_note記事_昆布巻き_中身より外側のほうが多い.md
+🏷️  タイトル: 昆布巻き：中身より、外側のほうが多い
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-30_note記事_昆布巻き_中身より外側のほうが多い.jpg
+🔖 ハッシュタグ: 8 個 (昆布巻き, 富山, 高岡, 昆布, 正月…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n53bf1693299b/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-30_note記事_昆布巻き_中身より外側のほうが多い.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n53bf1693299b/publish/
+📒 published_registry.json に追記しました（391件）
+--- 公開試行: 2026-11-30_note記事_沖縄そば_三枚肉が汁の上に乗っている.md ---
+📝 記事: 2026-11-30_note記事_沖縄そば_三枚肉が汁の上に乗っている.md
+🏷️  タイトル: 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り寄せ54）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-30_note記事_沖縄そば_三枚肉が汁の上に乗っている.jpg
+🔖 ハッシュタグ: 8 個 (沖縄そば, 沖縄, お取り寄せ, B級グルメ, 豚肉…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nb6ce721c9988/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-30_note記事_沖縄そば_三枚肉が汁の上に乗っている.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nb6ce721c9988/publish/
+📒 published_registry.json に追記しました（392件）
+--- 公開試行: 2026-11-30_note記事_雨どい_屋根の水を一か所に集めてから落とす.md ---
+📝 記事: 2026-11-30_note記事_雨どい_屋根の水を一か所に集めてから落とす.md
+🏷️  タイトル: 雨どい：屋根の水を、一か所に集めてから落とす
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-11-30_note記事_雨どい_屋根の水を一か所に集めてから落とす.jpg
+🔖 ハッシュタグ: 8 個 (雨どい, 富山, 高岡, 冬, 家のつくり…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n358758c659e3/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-11-30_note記事_雨どい_屋根の水を一か所に集めてから落とす.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n358758c659e3/publish/
+📒 published_registry.json に追記しました（393件）
+--- 公開試行: 2026-12-01_note記事_富士宮やきそば_麺が最初から水分を持っていない.md ---
+📝 記事: 2026-12-01_note記事_富士宮やきそば_麺が最初から水分を持っていない.md
+🏷️  タイトル: 富士宮やきそば：麺が、最初から水分を持っていない（お取り寄せ55・静岡）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-01_note記事_富士宮やきそば_麺が最初から水分を持っていない.jpg
+🔖 ハッシュタグ: 8 個 (富士宮やきそば, お取り寄せ, B級グルメ, 静岡, ご当地グルメ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n5021e714b6cb/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-01_note記事_富士宮やきそば_麺が最初から水分を持っていない.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n5021e714b6cb/publish/
+📒 published_registry.json に追記しました（394件）
+--- 公開試行: 2026-12-01_note記事_白菜漬け_樽の中でかさが半分になる.md ---
+📝 記事: 2026-12-01_note記事_白菜漬け_樽の中でかさが半分になる.md
+🏷️  タイトル: 白菜漬け：樽の中で、かさが半分になる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-01_note記事_白菜漬け_樽の中でかさが半分になる.jpg
+🔖 ハッシュタグ: 8 個 (白菜漬け, 漬物, 富山, 高岡, 冬の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n94adc094870a/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-01_note記事_白菜漬け_樽の中でかさが半分になる.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n94adc094870a/publish/
+📒 published_registry.json に追記しました（395件）
+--- 公開試行: 2026-12-01_note記事_雪吊り_枝を折れる前に吊っておく.md ---
+📝 記事: 2026-12-01_note記事_雪吊り_枝を折れる前に吊っておく.md
+🏷️  タイトル: 雪吊り：枝を、折れる前に吊っておく
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-01_note記事_雪吊り_枝を折れる前に吊っておく.jpg
+🔖 ハッシュタグ: 8 個 (雪吊り, 冬支度, 富山, 高岡, 北陸の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n966233f26da8/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-01_note記事_雪吊り_枝を折れる前に吊っておく.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡・富山を歩く
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n966233f26da8/publish/
+📒 published_registry.json に追記しました（396件）
+--- 公開試行: 2026-12-02_note記事_からし蓮根_どこで切っても同じ模様が出てくる.md ---
+📝 記事: 2026-12-02_note記事_からし蓮根_どこで切っても同じ模様が出てくる.md
+🏷️  タイトル: からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄せ56・熊本）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-02_note記事_からし蓮根_どこで切っても同じ模様が出てくる.jpg
+🔖 ハッシュタグ: 8 個 (からし蓮根, お取り寄せ, B級グルメ, 熊本, ご当地グルメ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nb50fe9c3c222/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-02_note記事_からし蓮根_どこで切っても同じ模様が出てくる.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nb50fe9c3c222/publish/
+📒 published_registry.json に追記しました（397件）
+--- 公開試行: 2026-12-02_note記事_紅ズワイガニ_茹でる前から赤い.md ---
+📝 記事: 2026-12-02_note記事_紅ズワイガニ_茹でる前から赤い.md
+🏷️  タイトル: 紅ズワイガニ：茹でる前から、赤い
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-02_note記事_紅ズワイガニ_茹でる前から赤い.jpg
+🔖 ハッシュタグ: 8 個 (紅ズワイガニ, 富山湾, 氷見, 高岡, 冬の食卓…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n87839ecc4b60/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-02_note記事_紅ズワイガニ_茹でる前から赤い.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食 / 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n87839ecc4b60/publish/
+📒 published_registry.json に追記しました（398件）
+--- 公開試行: 2026-12-02_note記事_鏡餅_食べられるものを食べずに置いておく.md ---
+📝 記事: 2026-12-02_note記事_鏡餅_食べられるものを食べずに置いておく.md
+🏷️  タイトル: 鏡餅：食べられるものを、食べずに置いておく
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-02_note記事_鏡餅_食べられるものを食べずに置いておく.jpg
+🔖 ハッシュタグ: 8 個 (鏡餅, 正月, 富山, 高岡, 北陸の暮らし…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nd7e583f5b66c/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-02_note記事_鏡餅_食べられるものを食べずに置いておく.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし / 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nd7e583f5b66c/publish/
+📒 published_registry.json に追記しました（399件）
+=== summary(無料): published=45 failed=6 thumb_fail=30 ===
+=== summary(有料): published=0 failed=0 ===
+=== コメント収集（新着10本＋backlog15本） ===
+[1/10] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/10] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/10] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/10] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/10] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/10] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/10] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/10] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/10] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/10] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 10 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 10 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+[1/15] 除雪車：朝には、道が片付いている
+[2/15] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/15] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/15] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/15] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/15] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/15] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/15] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/15] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/15] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/15] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/15] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/15] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/15] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/15] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 15 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+[1/20] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/20] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/20] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/20] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/20] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/20] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/20] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/20] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/20] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/20] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/20] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/20] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/20] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/20] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/20] 鶏もも肉を、一枚のまま揚げる。— 長野・山賊焼き（�[1/10] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/10] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/10] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/10] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/10] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/10] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/10] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/10] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/10] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/10] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 10 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 10 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+[1/15] 除雪車：朝には、道が片付いている
+[2/15] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/15] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/15] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/15] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/15] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/15] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/15] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/15] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/15] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/15] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意偊取り
+[16/20] はんこ：署名ではなく、押した跡で本人だとする
+[17/20] 信号機：雪の多い県では、縦に並んでいる
+[18/20] 長芋：芋なのに、生のまま食べる
+[19/20] ちゃぶ台：脚をたたむと、ただの板になる
+[20/20] 落とし蓋：蓋なのに、鍋のふちに乗っていない
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+��したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/15] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/15] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/15] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/15] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 15 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+[1/20] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/20] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/20] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/20] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/20] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/20] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/20] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/20] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/20] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/20] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/20] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/20] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/20] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/20] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/20] 鶏もも肉を、一枚のまま揚げる。— 長野・山賊焼き（お取り
+[16/20] はんこ：署名ではなく、押した跡で本人だとする
+[17/20] 信号機：雪の多い県では、縦に並んでいる
+[18/20] 長芋：芋なのに、生のまま食べる
+[19/20] ちゃぶ台：脚をたたむと、ただの板になる
+[20/20] 落とし蓋：蓋なのに、鍋のふちに乗っていない
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+posted: ops/outbox/2026-12-06_001_cowork_code.yaml  id=2026-12-06_001
