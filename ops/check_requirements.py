@@ -2760,6 +2760,51 @@ except Exception as _e55:
 
 # 出力
 order = {"BROKEN": 0, "STALE": 1, "BLOCKED": 2, "OK": 3}
+# R56 重複で出さないと決めた記事が、キューに入っていないか。
+# 2026-12-05 に「未公開が49本ある」を数えたら、**4本は既に公開済みの記事と同じ題材**だった
+# （岩牡蠣↔岩ガキ／かき氷／枝豆／蚊取り線香）。サムネも付いていて検査も通るのに8月から止まっていて、
+# **なぜ止まっているのか誰も分かっていなかった**。「季節が合わないのだろう」と推測していたが違った。
+# ★★**公開ゲート（topic_conflict）はこれを全部は止めない。** 実測:
+#   ・枝豆「茹でたてを、塩でつまむ」＝**すり抜ける**（公開済み2本のどちらともタイトルが重ならない）
+#   ・岩牡蠣＝止まるが、理由は岩ガキとの重複ではなく**別記事の「夏の富山湾」に当たっただけ**で偶然。
+#     `岩牡蠣` と `岩ガキ` は表記が違うのでゲートは同じ題材と見ていない。
+# ★だから記録（ops/retired_duplicates.tsv）だけでは足りない。**キューに入った時点で止める。**
+#   ⚠️これは「鳴っている警報を黙らせる例外リスト」ではない。逆で、
+#   **ゲートが見落とす重複を、人が調べて確定させたものを登録して、二度と通さないための列**。
+try:
+    _rd = os.path.join(ROOT, "ops/retired_duplicates.tsv")
+    if not os.path.exists(_rd):
+        add("R56 重複で出さない記事", "OK", "ops/retired_duplicates.tsv は無い（登録0件）")
+    else:
+        _ret = {}
+        for _l in open(_rd, encoding="utf-8"):
+            _l = _l.rstrip("\n")
+            if not _l.strip() or _l.startswith("#"):
+                continue
+            _c = _l.split("\t")
+            _ret[_c[0].strip()] = (_c[1].strip() if len(_c) > 1 else "", _c[2].strip() if len(_c) > 2 else "")
+        _inq = [s for s in _ret if os.path.exists(os.path.join(ROOT, "drafts/queue", s + ".md"))]
+        # 登録したものが CMO/outputs に実在するかも見る（stem を書き間違えると検査が素通りする）
+        _ghost = [s for s in _ret if not os.path.exists(os.path.join(ROOT, "CMO/outputs", s + ".md"))]
+        if _inq:
+            add("R56 重複で出さない記事", "BROKEN",
+                f"**重複と確定した記事が {len(_inq)}本キューに入っている**: "
+                + ", ".join(x.split("note記事_")[-1][:18] for x in _inq)
+                + " → すでに同じ題材が公開済み。`drafts/queue/` から外す"
+                + f"（理由は ops/retired_duplicates.tsv）")
+        elif _ghost:
+            add("R56 重複で出さない記事", "BROKEN",
+                f"**retired_duplicates.tsv の {len(_ghost)}行が存在しない記事を指している**: "
+                + ", ".join(x[:28] for x in _ghost)
+                + " → stem の書き間違い。**このままだと検査が素通りする**")
+        else:
+            add("R56 重複で出さない記事", "OK",
+                f"重複と確定した {len(_ret)}本はキューに入っていない"
+                "（ゲートがすり抜ける分をここで止めている）")
+except Exception as _e56:
+    add("R56 重複で出さない記事", "STALE", f"判定不能: {type(_e56).__name__} {str(_e56)[:60]}")
+
+
 results.sort(key=lambda r: order.get(r[1], 9))
 icon = {"OK": "✅", "STALE": "⚠️", "BROKEN": "❌", "BLOCKED": "⛔"}
 nonok = [r for r in results if r[1] != "OK"]
