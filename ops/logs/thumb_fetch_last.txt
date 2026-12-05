@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-05T03:00:56Z UTC / 成功: 3 / 失敗: 68
+# 最終実行: 2026-12-05T03:12:11Z UTC / 成功: 0 / 失敗: 68
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -76,7 +76,7 @@
   ✗ 2026-07-12_note記事_黒部峡谷トロッコ  (「黒部」を名乗る記事なのに土地名入りのクエリが無い → JP_QUERY に「黒部」入りの語を足すこと)
   ✗ 2026-07-27_note記事_散居村_家が点在する風景  (tried ['田んぼ']): RuntimeError — 候補なし（query='田んぼ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 1, 'nonjp': 11, 'jp_first': 0}
   ✗ 2026-07-28_note記事_富山のにおい_潮と鋳物と田んぼ  (tried ['田んぼ']): RuntimeError — 候補なし（query='田んぼ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 1, 'nonjp': 11, 'jp_first': 0}
-  ✗ 2026-07-28_note記事_富山弁きときと_言葉でわかる富山  (tried ['富山 方言', '富山県', '富山 まちなみ']): RuntimeError — 候補なし（query='富山 まちなみ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'too_small': 2, 'too_tall': 1, 'jp_first': 0}
+  ✗ 2026-07-28_note記事_富山弁きときと_言葉でわかる富山  (tried ['富山 方言', '富山県', '富山 まちなみ']): RuntimeError — 候補なし（query='富山 まちなみ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 8, 'too_small': 3, 'too_tall': 1, 'jp_first': 0}
   ✗ 2026-07-30_note記事_入善ジャンボ西瓜_富山の夏の大玉  (tried ['スイカ']): RuntimeError — 候補なし（query='スイカ'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'too_tall': 1, 'nojp_hint': 6, 'too_small': 3, 'nonjp': 1, 'jp_first': 0}
   ✗ 2026-07-30_note記事_夏のとうもろこし_もぎたての甘さ  (tried ['とうもろこし']): RuntimeError — 候補なし（query='とうもろこし'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'nonjp_lic': 2, 'too_tall': 1, 'jp_first': 0}
   ✗ 2026-07-30_note記事_夏のトマト_丸かじりの贅沢  (tried ['トマト']): RuntimeError — 候補なし（query='トマト'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 7, 'too_small': 2, 'too_tall': 3, 'jp_first': 0}
