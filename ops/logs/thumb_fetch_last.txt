@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-05T19:06:44Z UTC / 成功: 4 / 失敗: 67
+# 最終実行: 2026-12-05T19:11:22Z UTC / 成功: 0 / 失敗: 67
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -102,7 +102,7 @@
   ✗ 2026-08-08_note記事_田んぼの夏_緑の波とカエルの声  (tried ['田んぼ']): RuntimeError — 候補なし（query='田んぼ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 1, 'nonjp': 11, 'jp_first': 0}
   ✗ 2026-08-09_note記事_日焼け_跡がくっきり残る夏  (tried ['夏 日差し', '強い日差し', '真夏 太陽']): RuntimeError — 候補なし（query='真夏 太陽'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/ogg': 1}, 'jp_first': 0}
   ✗ 2026-08-09_note記事_麦わら帽子_かぶると夏になる  (tried ['麦わら帽子']): RuntimeError — 候補なし（query='麦わら帽子'） diag={'pages': 12, 'img': 12, 'nonphoto': 7, 'nojp_hint': 4, 'nonjp': 1, 'jp_first': 0}
-  ✗ 2026-08-10_note記事_うちわ_自分であおぐ風  (tried ['うちわ']): RuntimeError — 候補なし（query='うちわ'） diag={'pages': 12, 'img': 12, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.
+  ✗ 2026-08-10_note記事_うちわ_自分であおぐ風  (tried ['うちわ']): RuntimeError — 候補なし（query='うちわ'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'too_tall': 2, 'nojp_hint': 4, 'too_small': 3, 'badname': 1, 'badname_why': ['ホテル←ホテルぎおん美先（うちわ）.j
   ✗ 2026-08-11_note記事_サンダル_夏はこれ一足  (tried ['ビーチサンダル']): RuntimeError — 候補なし（query='ビーチサンダル'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 8, 'too_tall': 1, 'too_small': 2, 'nonjp': 1, 'jp_first': 0}
   ✗ 2026-08-11_note記事_汗_かいてもかいても  (tried ['扇子', 'folding fan japan', '団扇 無地']): RuntimeError — 候補なし（query='団扇 無地'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
   ✗ 2026-08-12_note記事_盆踊り_やぐらを囲む輪  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 3, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 3, 'place_in_name': 3}
