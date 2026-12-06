@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/kagura_w/n/ned66029c9d74",
+ "url": "https://note.com/m_aki531/n/nc31e0706d96b",
  "buttons": [
   {
    "tag": "button",
@@ -88,12 +88,6 @@
   },
   {
    "tag": "button",
-   "txt": "タグを もっとみる",
-   "aria": "",
-   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
-  },
-  {
-   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
@@ -133,18 +127,6 @@
    "txt": "フォロー",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
   },
   {
    "tag": "button",
