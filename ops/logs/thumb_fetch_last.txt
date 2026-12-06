@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-06T10:12:18Z UTC / 成功: 3 / 失敗: 67
+# 最終実行: 2026-12-06T10:15:56Z UTC / 成功: 1 / 失敗: 68
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -90,10 +90,10 @@
   ✗ 2026-08-03_note記事_夕立と入道雲_夏の空の急変  (tried ['入道雲']): RuntimeError — 候補なし（query='入道雲'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 11, 'too_tall': 1, 'jp_first': 0}
   ✗ 2026-08-04_note記事_夏の高校野球_テレビの前の夏  (tried ['高校野球', 'スコアボード', '野球 グラウンド', '野球 ボール']): RuntimeError — 候補なし（query='野球 ボール'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 4, 'nojp_hint': 7, 'nonjp': 1, 'jp_first': 0}
   ✗ 2026-08-04_note記事_扇風機_首を振る夏の音  (tried ['扇風機']): RuntimeError — 候補なし（query='扇風機'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 3, 'too_tall': 6, 'nojp_hint': 3, 'jp_first': 0}
-  ✗ 2026-08-04_note記事_鮎の塩焼き_夏の川の魚  (tried ['鮎']): RuntimeError — 候補なし（query='鮎'） diag={'pages': 12, 'img': 12, 'nonphoto': 2, 'nojp_hint': 6, 'too_tall': 1, 'too_small': 2, 'jp_first': 1, 'rejected_md5': 1}
+  ✗ 2026-08-04_note記事_鮎の塩焼き_夏の川の魚  (tried ['鮎']): RuntimeError — 候補なし（query='鮎'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 7, 'too_tall': 1, 'too_small': 2, 'jp_first': 1, 'rejected_md5': 1}
   ✗ 2026-08-05_note記事_ざるそば_つゆにちょんとつける  (tried ['蕎麦']): RuntimeError — 候補なし（query='蕎麦'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 7, 'too_tall': 2, 'rejected': 1, 'jp_first': 0, 'mono': 1}
   ✗ 2026-08-05_note記事_夏の星空_庭に寝ころんで  (tried ['天の川']): RuntimeError — 候補なし（query='天の川'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 8, 'too_tall': 4, 'jp_first': 0}
-  ✗ 2026-08-05_note記事_桃_したたる夏の果物  (tried ['桃']): RuntimeError — 候補なし（query='桃'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 7, 'nonjp': 1, 'too_small': 1, 'too_tall': 2, 'jp_first': 0, 'rejected_md5': 1}
+  ✗ 2026-08-05_note記事_桃_したたる夏の果物  (tried ['桃']): RuntimeError — 候補なし（query='桃'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 8, 'nonjp': 1, 'too_tall': 2, 'jp_first': 0, 'rejected_md5': 1}
   ✗ 2026-08-05_note記事_蚊帳_緑の中で眠る夜  (tried ['蚊帳']): RuntimeError — 候補なし（query='蚊帳'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'badname': 1, 'badname_why': ['museum←Beauty Coming Out from Mosquito Net-by S'], 
   ✗ 2026-08-06_note記事_夏休みの宿題_最終日の攻防  (tried ['朝顔', 'morning glory flower', 'ドリル 学習']): RuntimeError — 候補なし（query='ドリル 学習'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
   ✗ 2026-08-07_note記事_夏のプール_塩素の匂いと唇の紫  (tried ['プール']): RuntimeError — 候補なし（query='プール'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'too_small': 2, 'nonjp': 1, 'jp_first': 0}
@@ -130,3 +130,4 @@
   ✗ 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む  (tried ['ほうじ茶', '焙じ茶 茶葉', '焙じ茶', 'hojicha']): RuntimeError — 候補なし（query='hojicha'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 3, 'too_tall': 5, 'nonjp': 2, 'jp_first': 0, 'rejected_md5': 1, 'mono': 1}
   ✗ 2026-11-07_note記事_やかん_暖房の上でついでに湯ができている  (tried ['ストーブ やかん', '石油ストーブ', 'やかん', '薬缶']): RuntimeError — 候補なし（query='薬缶'） diag={'pages': 12, 'img': 12, 'nonphoto': 4, 'too_tall': 4, 'nonjp': 1, 'nojp_hint': 2, 'badname': 1, 'badname_why': ['museum←Pahrump, Nevada -
   ✗ 2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる  (tried ['中華そば 生卵', 'ラーメン 卵黄']): RuntimeError — 候補なし（query='ラーメン 卵黄'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
+  ✗ 2026-12-03_note記事_下駄箱_履いていない靴のほうがずっと多い  (tried ['玄関収納 扉', 'シューズボックス 玄関', '靴入れ 扉', 'shoe cupboard door']): RuntimeError — 候補なし（query='shoe cupboard door'） diag={'pages': 12, 'img': 12, 'nonphoto': 10, 'too_small': 1, 'jp_first': 0, 'mono': 1}
