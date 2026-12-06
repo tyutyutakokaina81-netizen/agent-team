@@ -50,6 +50,42 @@ def loose(w: str) -> str:
     return unicodedata.normalize("NFKC", (w or "")).translate(_SMALL).lower()
 
 
+# ★2026-12-06 追加。**漢字の表記ゆれは loose() でも kana_variants() でも埋まらない。**
+#   実例: `玉子焼き` を引いて「空き」と出たが、既公開は `卵焼き：焼くと言いながら、巻いている`。
+#   `玉子`/`卵` は読みも字も違うので、小書き仮名の正規化でもカナ変換でも届かない。
+#   **一般解は無いので、踏んだ組をここに手で足していく**（踏まないと分からない種類の穴）。
+SPELL_PAIRS = [
+    ("玉子", "卵"),
+    ("蓮根", "れんこん"),
+    ("薩摩芋", "さつまいも"),
+    ("南瓜", "かぼちゃ"),
+    ("大根", "だいこん"),
+    ("人参", "にんじん"),
+    ("饂飩", "うどん"),
+    ("蕎麦", "そば"),
+    ("海老", "えび"),
+    ("烏賊", "いか"),
+    ("蛸", "たこ"),
+    ("鰤", "ぶり"),
+    ("鮪", "まぐろ"),
+    ("鰻", "うなぎ"),
+    ("胡瓜", "きゅうり"),
+    ("茄子", "なす"),
+]
+
+
+def spell_variants(w):
+    """手入れの表記ゆれ辞書で、別の綴りも足す。"""
+    out = {w}
+    for a, b in SPELL_PAIRS:
+        for x in list(out):
+            if a in x:
+                out.add(x.replace(a, b))
+            if b in x:
+                out.add(x.replace(b, a))
+    return out
+
+
 def kana_variants(w):
     """ひらがな⇄カタカナを行き来した綴りを足す。漢字は変換できないので、呼ぶ側が渡す。"""
     out = {w}
@@ -141,7 +177,11 @@ def main():
             print("使い方: python3 ops/topic_check.py --title \"<記事のタイトル>\"")
             return 2
         return check_title(sys.argv[i + 1])
-    use_kana = "--kana" in sys.argv
+    # ★2026-12-06: **--kana を既定にした。** `甘エビ` を引いて「空き」と出たが、
+    #   既公開は `甘えび`（ひらがな）で、**--kana を付けたときだけ当たった**。
+    #   付け忘れが1回でもあると二度書く。広く当てて人が読むほうが安全なので、既定を反転した。
+    #   どうしても綴りどおりに引きたいときは --strict。
+    use_kana = "--strict" not in sys.argv
     if not args:
         print(__doc__)
         return 1
@@ -154,7 +194,8 @@ def main():
     bodies = glob.glob(os.path.join(ROOT, "CMO/outputs/*note記事*.md"))
 
     for w in args:
-        words = kana_variants(w) if use_kana else [w]
+        words = sorted({v for x in (kana_variants(w) if use_kana else [w])
+                        for v in spell_variants(x)})
         th = [t for t in titles if any(loose(x) in loose(t) for x in words)]
         fh = [f for f in files if any(loose(x) in loose(f) for x in words)]
         nb = 0
