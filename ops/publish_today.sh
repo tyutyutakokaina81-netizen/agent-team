@@ -5,6 +5,7 @@
 #   bash ops/publish_today.sh            # 本日分を公開（ログイン済み前提）
 #   bash ops/publish_today.sh --login    # 先にnoteログインしてから公開
 #   bash ops/publish_today.sh --all      # 本日分に限らずキュー全部
+#   bash ops/publish_today.sh --max 10   # 1回の上限を変える（既定30本）
 #
 # 2026-06-23 作成。今朝の不具合（zshグロブでlock消えない／未来日付誤選択／
 # タイトル欄タイムアウトでクラッシュ）をまとめて回避するための定型スクリプト。
@@ -58,8 +59,31 @@ if [ ${#files[@]} -eq 0 ]; then
   echo "公開対象がありません（drafts/queue 空）。"; exit 0
 fi
 
+# ★★2026-12-07 追加: **1回の実行で公開する本数に上限を付ける。**
+#   12-06 の朝に 45本を続けて流したところ、**37本目から先の15本がすべて読者に見えていない**
+#   （ops/public_status.tsv で GONE）。1〜36本目は全部 PUBLIC で、**切れ目が本数ちょうどにある。**
+#   ・サムネの有無は関係なかった（24本目と26本目はサムネありで PUBLIC、38本目はサムネなしで GONE）。
+#   ・同じ日の夜に 7本流したぶんは全部 PUBLIC ＝**1日の上限ではなく、1回の実行の上限**。
+#   ・publisher は「投稿するを押した」ことを成功として台帳に書くので、**押せたのに公開されていない**
+#     状態を自分では気づけない（repo の「実機検証なき修正済み宣言禁止」と同じ型）。
+#   → **30本で打ち切る。** 残りは次の便に回る（キューに残るので消えない）。
+#   上限を変えるとき: bash ops/publish_today.sh --max 10
+MAXN=30
+prev=""
+for a in "$@"; do
+  case "$prev" in --max) MAXN="$a" ;; esac
+  prev="$a"
+done
+
 ok=0; ng=0
 for f in "${files[@]}"; do
+  if [ $((ok+ng)) -ge "$MAXN" ]; then
+    echo ""
+    echo "== 上限 ${MAXN}本に達したので、ここで止めます =="
+    echo "   残り $(( ${#files[@]} - ok - ng ))本はキューに残っています。次の便で出ます。"
+    echo "   （37本目から先が公開されない事象が 12-06 に起きたための安全弁です）"
+    break
+  fi
   echo ""; echo "========== 公開: $(basename "$f") =========="
   # ★2026-10-21 追加: **同じ記事が3回公開された**のを止める。
   #   八戸せんべい汁が 10-14 `n8f9a9e90ea57` / 10-15 `n26bb822c8847` / 10-21 `n71ca68cce9a8` と3本出た。
@@ -83,6 +107,12 @@ for f in "${files[@]}"; do
 done
 
 echo ""; echo "=== 結果: 公開 ${ok} 件 / 失敗 ${ng} 件 ==="
+if [ $ok -ge 10 ]; then
+  echo ""
+  echo "⚠️  まとめて出したので、**読者に見えているか**を必ず確かめてください:"
+  echo "      bash ops/check_public.sh"
+  echo "   （押せたのに公開されていない、という状態は publisher 側では分かりません）"
+fi
 if [ $ok -gt 0 ]; then
   git add -A
   git -c user.email=noreply@anthropic.com -c user.name=Claude commit -q -m "publish: 本日分 ${ok}件をqueue→publishedへ移動 (${today})" || true
