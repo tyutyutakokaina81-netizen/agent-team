@@ -4009,5 +4009,12 @@
   "license": "CC BY-SA 4.0",
   "query": "Pacific cod",
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Gadus_macrocephalus_Kamo1.jpg/1280px-Gadus_macrocephalus_Kamo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ "2026-12-08_note記事_新湊の鮨_港のそばで値段が高くならない": {
+  "author": "owner",
+  "backend": "owner",
+  "file": "owner photo (2026-12-08)",
+  "license": "owner own work",
+  "note": "オーナーが新湊の鮨屋で撮った盛り合わせ。背景が透明に切り抜かれたPNGだったので、透明部分を濃い灰色で埋めてJPG化・メタデータ除去。クレジット表示は不要"
  }
 }
