@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-08T14:13:02Z UTC / 成功: 3 / 失敗: 66
+# 最終実行: 2026-12-08T14:17:00Z UTC / 成功: 1 / 失敗: 67
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -134,3 +134,4 @@
   ✗ 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む  (tried ['ほうじ茶', '焙じ茶 茶葉', '焙じ茶', 'hojicha']): RuntimeError — 候補なし（query='hojicha'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 3, 'too_tall': 5, 'nonjp': 2, 'jp_first': 0, 'rejected_md5': 1, 'mono': 1}
   ✗ 2026-11-07_note記事_やかん_暖房の上でついでに湯ができている  (tried ['ストーブ やかん', '石油ストーブ', 'やかん', '薬缶']): RuntimeError — 候補なし（query='薬缶'） diag={'pages': 12, 'img': 12, 'nonphoto': 4, 'too_tall': 4, 'nonjp': 1, 'nojp_hint': 2, 'badname': 1, 'badname_why': ['museum←Pahrump, Nevada -
   ✗ 2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる  (tried ['中華そば 生卵', 'ラーメン 卵黄']): RuntimeError — 候補なし（query='ラーメン 卵黄'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
+  ✗ 2026-12-07_note記事_鱈_身が白く煮るとほぐれる  (tried ['たら汁', 'じゃっぱ汁', 'cod soup bowl', '鱈 煮付け']): RuntimeError — 候補なし（query='鱈 煮付け'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
