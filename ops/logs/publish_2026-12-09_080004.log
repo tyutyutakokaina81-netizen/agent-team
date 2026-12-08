@@ -1,0 +1,323 @@
+=== publish run 2026-12-09_080004 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Already up to date.
+--- 公開試行: 2026-12-08_note記事_いかめし_駅で買うものが駅を通らずに届く.md ---
+📝 記事: 2026-12-08_note記事_いかめし_駅で買うものが駅を通らずに届く.md
+🏷️  タイトル: いかめし：駅で買うものが、駅を通らずに届く（お取り寄せ62・北海道）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-08_note記事_いかめし_駅で買うものが駅を通らずに届く.jpg
+🔖 ハッシュタグ: 8 個 (いかめし, お取り寄せ, 駅弁, 北海道, ご当地グルメ…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n12f1ede5b1e5/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-08_note記事_いかめし_駅で買うものが駅を通らずに届く.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n12f1ede5b1e5/publish/
+📒 published_registry.json に追記しました（416件）
+--- 公開試行: 2026-12-08_note記事_柚子湯_湯に浮かべるだけで何も溶かしていない.md ---
+📝 記事: 2026-12-08_note記事_柚子湯_湯に浮かべるだけで何も溶かしていない.md
+🏷️  タイトル: 柚子湯：湯に浮かべるだけで、何も溶かしていない
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-08_note記事_柚子湯_湯に浮かべるだけで何も溶かしていない.jpg
+🔖 ハッシュタグ: 8 個 (柚子湯, 冬至, 柚子, お風呂, 富山…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n2855fdc53ab1/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-08_note記事_柚子湯_湯に浮かべるだけで何も溶かしていない.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n2855fdc53ab1/publish/
+📒 published_registry.json に追記しました（417件）
+--- 公開試行: 2026-12-09_note記事_大根おろし_おろした先から水が出てくる.md ---
+📝 記事: 2026-12-09_note記事_大根おろし_おろした先から水が出てくる.md
+🏷️  タイトル: 大根おろし：おろした先から、水が出てくる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-09_note記事_大根おろし_おろした先から水が出てくる.jpg
+🔖 ハッシュタグ: 8 個 (大根おろし, 大根, 冬の食卓, 富山, 高岡…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n1ece20008351/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-09_note記事_大根おろし_おろした先から水が出てくる.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n1ece20008351/publish/
+📒 published_registry.json に追記しました（418件）
+--- 公開試行: 2026-12-09_note記事_霰_雪より先に白い粒が跳ねる.md ---
+📝 記事: 2026-12-09_note記事_霰_雪より先に白い粒が跳ねる.md
+🏷️  タイトル: 霰：雪より先に、白い粒が跳ねる
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-09_note記事_霰_雪より先に白い粒が跳ねる.jpg
+🔖 ハッシュタグ: 8 個 (霰, あられ, 冬の天気, 北陸, 富山…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/n5c1fd827333b/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-09_note記事_霰_雪より先に白い粒が跳ねる.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 北陸の暮らし
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/n5c1fd827333b/publish/
+📒 published_registry.json に追記しました（419件）
+--- 公開試行: 2026-12-09_note記事_鶏飯_ご飯にあとから汁をかける.md ---
+📝 記事: 2026-12-09_note記事_鶏飯_ご飯にあとから汁をかける.md
+🏷️  タイトル: 鶏飯：ご飯に、あとから汁をかける（お取り寄せ63・鹿児島）
+📸 写真placeholder: 0 個
+🖼️  実写ファイル: 0 枚 (None)
+🖼️  自動サムネ候補: 2026-12-09_note記事_鶏飯_ご飯にあとから汁をかける.jpg
+🔖 ハッシュタグ: 8 個 (鶏飯, お取り寄せ, 奄美, 鹿児島, 郷土料理…)
+📝 text-onlyモード: 写真placeholderを除去してテキストのみ投稿します
+🌐 本物のGoogle Chrome を使用しています
+✅ 重複ゲート通過（note検索でヒットなし）
+🚪 エディタ入口: https://editor.note.com/new → https://editor.note.com/notes/nce677f5a6adf/edit/
+✅ タイトル入力完了
+✅ 本文＆写真の挿入処理が完了
+✅ サムネ(見出し画像)に 2026-12-09_note記事_鶏飯_ご飯にあとから汁をかける.jpg を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+
+🚀 公開フロー：下書き保存→『公開に進む』→ ハッシュタグ →『投稿する』
+✅ 下書き保存で編集状態を確定
+✅ ハッシュタグ 8 個を入力
+📚 マガジンに追加: 高岡の食
+✅ 公開リクエスト送信。最終URL: https://editor.note.com/notes/nce677f5a6adf/publish/
+📒 published_registry.json に追記しました（420件）
+=== summary(無料): published=5 failed=0 thumb_fail=0 ===
+=== summary(有料): published=0 failed=0 ===
+=== コメント収集（新着10本＋backlog15本） ===
+[1/10] 鶏飯：ご飯に、あとから汁をかける（お取り寄せ63・鹿児島
+[2/10] 霰：雪より先に、白い粒が跳ねる
+[3/10] 大根おろし：おろした先から、水が出てくる
+[4/10] 柚子湯：湯に浮かべるだけで、何も溶かしていない
+[5/10] いかめし：駅で買うものが、駅を通らずに届く（お取り寄せ6
+[6/10] 新湊の鮨：港のすぐそばで、握りの値段が高くならない
+[7/10] 明太子：卵が、袋に入ったまま並んでいる（お取り寄せ61・
+[8/10] 鱈：身が白く、煮るとほぐれる
+[9/10] 自転車：雪の季節は、置いたままになる
+[10/10] いちご煮：名前の果物が、どこにも無い（お取り寄せ60・青
+=== 結果: 巡回 10 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 0 / **コメント有りだが本文が取れない 0** ===
+[1/15] ふすま：壁なのに、動かせる
+[2/15] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/15] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/15] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/15] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/15] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/15] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/15] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/15] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/15] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/15] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/15] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/15] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/15] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/15] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 15 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+[1/20] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/20] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/20] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/20] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/20] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/20] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/20] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/20] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/20] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/20] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/20] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/20] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/20] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/20] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/20] するめ：乾いているのに、食べ物だと分かる
+[16/20] 郵便受け：入れる人と、受け取る人が会わない
+[17/20] かぶら寿し：買ったときには、まだ出来上がっていない
+[18/20] 年賀状：紙で届くのは、これだけになった
+[19/20] 畳：床に、草を敷いてある
+[20/20] 部屋干し：冬は、外に干せない
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+[1/10] 鶏飯：ご飯に、あとから汁をかける（お取り寄せ63・鹿児島
+[2/10] 霰：雪より先に、白い粒が跳ねる
+[3/10] 大根おろし：おろした先から、水が出てくる
+[4/10] 柚子湯：湯に浮かべるだけで、何も溶かしていない
+[5/10] いかめし：駅で買うものが、駅を通らずに届く（お取り寄せ6
+[6/10] 新湊の鮨：港のすぐそばで、握りの値段が高くならない
+[7/10] 明太子：卵が、袋に入ったまま並んでいる（お取り寄せ61・
+[8/10] 鱈：身が白く、煮るとほぐれる
+[9/10] 自転車：雪の季節は、置いたままになる
+[10/10] いちご煮：名前の果物が、どこにも無い（お取り寄せ60・青
+=== 結果: 巡回 10 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 0 / **コメント有りだが本文が取れない 0** ===
+[1/15] ふすま：壁なのに、動かせる
+[2/15] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/15] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/15] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/15] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/15] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/15] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/15] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/15] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/15] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/15] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/15] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/15] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/15] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/15] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+=== 結果: 巡回 15 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+[1/20] 鏡餅：食べられるものを、食べずに置いておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[2/20] 紅ズワイガニ：茹でる前から、赤い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[3/20] からし蓮根：どこで切っても、同じ模様が出てくる（お取り寄
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[4/20] 雪吊り：枝を、折れる前に吊っておく
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[5/20] 白菜漬け：樽の中で、かさが半分になる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[6/20] 富士宮やきそば：麺が、最初から水分を持っていない（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[7/20] 雨どい：屋根の水を、一か所に集めてから落とす
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[8/20] 三枚肉が、汁の上に乗っている。— 沖縄・沖縄そば（お取り
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[9/20] 昆布巻き：中身より、外側のほうが多い
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[10/20] ぶり大根：魚は変わらず、大根だけが変わる
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[11/20] 麺とご飯を、同時に炒める。— 兵庫・そばめし（お取り寄せ
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[12/20] 郵便ポスト：入れたら、もう取り出せない
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[13/20] レタスが、熱い皿の上で温まっていく。— 佐賀・シシリアン
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[14/20] ぜんざい：豆が、粒のまま残っている
+    ⚠️ この記事は note 上で **下書き(draft)** ＝公開されていない。published_registry.json は公開済みとしているので食い違う。確認が要る（意図したものなら ops/intentional_drafts.tsv に理由つきで足す）
+[15/20] するめ：乾いているのに、食べ物だと分かる
+[16/20] 郵便受け：入れる人と、受け取る人が会わない
+[17/20] かぶら寿し：買ったときには、まだ出来上がっていない
+[18/20] 年賀状：紙で届くのは、これだけになった
+[19/20] 畳：床に、草を敷いてある
+[20/20] 部屋干し：冬は、外に干せない
+=== 結果: 巡回 20 / 新規コメント 0 / セレクタ外れ 0 / 未描画 0 / **到達不能(404等) 0** / 未公開(draft) 14 / **コメント有りだが本文が取れない 0** ===
+  未公開: https://note.com/safe_canna441/n/nd7e583f5b66c  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n87839ecc4b60  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb50fe9c3c222  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n966233f26da8  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n94adc094870a  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n5021e714b6cb  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n358758c659e3  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/na12011d2ac04  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n4e1ec60883e2  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n8b12f3c0180b  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n89dabe34b555  ← registryは公開済みとしているが note 上は下書き
+  未公開: https://note.com/safe_canna441/n/n184619e8374d  ← registryは公開済みとしているが note 上は下書き
+posted: ops/outbox/2026-12-09_001_cowork_code.yaml  id=2026-12-09_001
