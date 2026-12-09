@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-09T06:14:25Z UTC / 成功: 3 / 失敗: 65
+# 最終実行: 2026-12-09T06:17:41Z UTC / 成功: 0 / 失敗: 65
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -109,7 +109,7 @@
   ✗ 2026-08-10_note記事_うちわ_自分であおぐ風  (tried ['うちわ']): RuntimeError — 候補なし（query='うちわ'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'too_tall': 2, 'nojp_hint': 4, 'too_small': 3, 'badname': 1, 'badname_why': ['ホテル←ホテルぎおん美先（うちわ）.j
   ✗ 2026-08-11_note記事_サンダル_夏はこれ一足  (tried ['ビーチサンダル']): RuntimeError — 候補なし（query='ビーチサンダル'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 8, 'too_tall': 1, 'too_small': 2, 'nonjp': 1, 'jp_first': 0}
   ✗ 2026-08-11_note記事_汗_かいてもかいても  (tried ['扇子', 'folding fan japan', '団扇 無地']): RuntimeError — 候補なし（query='団扇 無地'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
-  ✗ 2026-08-12_note記事_盆踊り_やぐらを囲む輪  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 2, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 4, 'place_in_name': 3, 
+  ✗ 2026-08-12_note記事_盆踊り_やぐらを囲む輪  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 3, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 3, 'place_in_name': 3}
   skip(place): 2026-08-13_note記事_富山の名水_立山からの贈… は「立山」を名乗る記事。土地名を含まないクエリ ['湧水'] は使わない
   ✗ 2026-08-13_note記事_富山の名水_立山からの贈りもの  (「立山」を名乗る記事なのに土地名入りのクエリが無い → JP_QUERY に「立山」入りの語を足すこと)
   ✗ 2026-08-13_note記事_怪談_こわい話で涼む夜  (tried ['蚊帳', 'mosquito net japan', '線香']): RuntimeError — 候補なし（query='線香'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_tall': 3, 'nonjp': 4, 'nojp_hint': 5, 'jp_first': 0}
@@ -119,7 +119,7 @@
   ✗ 2026-08-14_note記事_網戸_風だけを通す夏  (tried ['網戸']): RuntimeError — 候補なし（query='網戸'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 6, 'too_small': 2, 'too_tall': 2, 'jp_first': 1, 'rejected_md5': 1}
   ✗ 2026-08-15_note記事_富山弁_いじくらしい  (tried ['富山 方言', '富山県', '富山 まちなみ']): RuntimeError — 候補なし（query='富山 まちなみ'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 8, 'too_small': 3, 'jp_first': 0}
   ✗ 2026-08-16_note記事_夏バテ_だるさとつきあう  (tried ['麦茶 グラス', '扇風機', 'うちわ', '冷たい 麦茶']): RuntimeError — 候補なし（query='冷たい 麦茶'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
-  ✗ 2026-08-16_note記事_帰省_お盆に実家へ帰る  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 2, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 4, 'place_in_name': 3, 
+  ✗ 2026-08-16_note記事_帰省_お盆に実家へ帰る  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 3, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 3, 'place_in_name': 3}
   ✗ 2026-08-17_note記事_ラジオ体操_夏休みの朝の広場  (tried ['ラジオ体操カード', 'ラジオ体操 スタンプ', 'ラジオ体操', '体操 出席カード']): RuntimeError — 候補なし（query='体操 出席カード'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
   ✗ 2026-08-17_note記事_入道雲と夕立_山の上に立つ白  (tried ['入道雲']): RuntimeError — 候補なし（query='入道雲'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 11, 'too_tall': 1, 'jp_first': 0}
   ✗ 2026-08-30_note記事_二百十日_稲の実る頃に来る風への備え  (tried ['稲穂', '水田 稲穂', '田んぼ 稲', '稲 実り']): RuntimeError — 候補なし（query='稲 実り'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
