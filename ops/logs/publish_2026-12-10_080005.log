@@ -280,3 +280,58 @@ Already up to date.
 対象がありません（すべて処理済みか、条件に合う記事なし）。
 === 結果: 更新 0 / スキップ 0 / 失敗 0（対象なし＝すべて処理済み・正常） ===
 posted: ops/outbox/2026-12-10_002_cowork_code.yaml  id=2026-12-10_002
+[main 97963bdd] cowork: paid-footer insertion pass (2026-12-10_080005)
+ 5 files changed, 96 insertions(+)
+ create mode 100644 ops/logs/sell_2026-12-10_080438.log
+ create mode 100644 ops/outbox/2026-12-10_002_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   4ab23a6b..97963bdd  main -> main
+
+=== コメントに自動返信する ===
+新しく返すものは無い
+出すものが無い（READY が無い／すでに投稿済み）
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+      → 0人
+  - じゃじゃ麺：食べ終わった皿で、次の一杯が始まる（お取り寄: スキ0件か、ボタンが無い
+  ● 鶏飯：ご飯に、あとから汁をかける（お取り寄せ63・鹿児島: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 霰：雪より先に、白い粒が跳ねる: 1スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 大根おろし：おろした先から、水が出てくる: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "light_liger2782",
+  "title": "#氷見フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-10 163フォロワー / 今回フォローできた 12人（試した 14人）
+=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）===
+直し方: note で下書きを開いて公開する（code からはできない＝A1）
+（意図して下書きにしている 2本は数えていない＝ops/intentional_drafts.tsv）
+  - n0443f87ce4df 氷見牛は、地元でもめったに食べられない。 … 氷見牛の重複（3本あるうちの1本）。下書きへ戻した
+  - nc7a3522ade60 氷見牛は、里山で育つ知る人ぞ知る牛だ。 … 氷見牛の重複（3本あるうちの1本）。2026-10-22 に下書きへ戻した
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-10_081556.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-10_081557.log
+  n1bbb920a0ee7	READ_FAIL
+更新できた: 0 / 1  （2026-12-10 08:16）
+ログ: ops/logs/backfill_tags_2026-12-10_081607.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-10_003_cowork_code.yaml  id=2026-12-10_003

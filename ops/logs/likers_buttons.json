@@ -82,8 +82,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -280,6 +280,24 @@
   },
   {
    "tag": "a",
+   "txt": "トップ",
+   "aria": "",
+   "href": "https://note.com"
+  },
+  {
+   "tag": "a",
+   "txt": "料理・グルメ",
+   "aria": "",
+   "href": "https://note.com/topic/cooking_gourmet"
+  },
+  {
+   "tag": "a",
+   "txt": "レシピ・作り方",
+   "aria": "",
+   "href": "https://note.com/topic/cooking_gourmet/recipes_how_to"
+  },
+  {
+   "tag": "a",
    "txt": "",
    "aria": "高岡の食",
    "href": "https://note.com/safe_canna441/m/m264cf69f123b"
@@ -316,8 +334,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -364,8 +382,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -451,6 +469,18 @@
    "txt": "投資情報の免責事項",
    "aria": "",
    "href": "https://note.com/terms/investment_disclaimer"
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "炊かれたい漢・おこん",
+   "href": "https://note.com/oyaizu19741109"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
   },
   {
    "tag": "a",
