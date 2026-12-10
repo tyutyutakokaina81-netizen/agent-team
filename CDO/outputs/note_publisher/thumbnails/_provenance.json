@@ -4106,5 +4106,32 @@
 "license": "CC BY 2.0",
 "query": "shoveling snow driveway",
 "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Shoveling_snow_%288384631912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
+"2026-12-12_note記事_しめ飾り_玄関の扉に藁の飾りを掛ける": {
+"author": "Stéfan Le Dû from Nantes, France",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Shimenawa_-_Meiji_Shrine.jpg",
+"file": "File:Shimenawa - Meiji Shrine.jpg",
+"license": "CC BY-SA 2.0",
+"query": "しめ飾り",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Shimenawa_-_Meiji_Shrine.jpg/1280px-Shimenawa_-_Meiji_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-12_note記事_バイ貝_殻から身を回しながら引き出す": {
+"author": "H. Zell",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Buccinum_undatum_01.JPG",
+"file": "File:Buccinum undatum 01.JPG",
+"license": "CC BY-SA 3.0",
+"query": "Buccinum",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Buccinum_undatum_01.JPG/1280px-Buccinum_undatum_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-12_note記事_治部煮_肉に粉をまぶしてから煮る": {
+"author": "pelican from Tokyo, Japan",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Local_stew_in_Kanazawa_(6265128162).jpg",
+"file": "File:Local stew in Kanazawa (6265128162).jpg",
+"license": "CC BY-SA 2.0",
+"query": "治部煮",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Local_stew_in_Kanazawa_%286265128162%29.jpg/1280px-Local_stew_in_Kanazawa_%286265128162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
