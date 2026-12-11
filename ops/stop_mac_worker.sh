@@ -24,7 +24,7 @@ mkdir -p ops/logs
 {
 if [ "${1:-}" = "--undo" ]; then
   echo "=== 元に戻す ==="
-  for L in com.agentteam.daily com.agentteam.dispatcher; do
+  for L in com.agentteam.daily com.agentteam.dispatcher com.agentteam.daily-workflow com.agentteam.dashboard; do
     if [ -f "$LA/${L}.plist.disabled" ]; then
       mv "$LA/${L}.plist.disabled" "$LA/${L}.plist" && launchctl load "$LA/${L}.plist" 2>/dev/null
       echo "  戻した: $L"
@@ -59,6 +59,17 @@ else
     crontab -l > "$BK/crontab_before_stop2_${TS}.txt"
     crontab -l | grep -v "worker-prompt.txt" | crontab -
     echo "  crontab から claude -p（worker-prompt.txt）の行を外した（控え: $BK/crontab_before_stop2_${TS}.txt）"
+  fi
+  # ★--legacy: 2026-06 の旧構成の残り（リポジトリから scripts/ ごと削除済み・旧クローン ~/agent-team を見ている）
+  #   daily-workflow は本体が無く毎回 127 で失敗、dashboard は旧クローンの古いスクリプトを回している。
+  if [ "${1:-}" = "--legacy" ]; then
+    for L in com.agentteam.daily-workflow com.agentteam.dashboard; do
+      if [ -f "$LA/${L}.plist" ]; then
+        launchctl unload "$LA/${L}.plist" 2>/dev/null
+        mv "$LA/${L}.plist" "$LA/${L}.plist.disabled"
+        echo "  止めた: ${L}（旧構成の残り。.disabled として残した）"
+      fi
+    done
   fi
   # 中身の分からない agentteam の LaunchAgent は止めずに、何を動かしているかだけ出す（判断は code）
   for L in com.agentteam.daily-workflow com.agentteam.dashboard; do
