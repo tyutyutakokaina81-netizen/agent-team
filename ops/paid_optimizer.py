@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""有料テストを、人の判断なしで毎朝自分で調整する（オーナー指示 2026-12-11「最適化できるコード書いて」）。
+
+毎朝 cowork_run.sh が「閲覧数と売上の取得」のあとに `python3 ops/paid_optimizer.py --go` を実行する。
+note には触らない（読むのはリポジトリ内のファイルだけ）。変えるのは次の3つのファイルだけ。
+
+  1. 台帳 CAO/research/2026-12-11_有料記事テスト台帳.tsv
+     → 公開済みの回に note_id・PV・売上・経過日数を書き写す。
+  2. 案内の登録 CDO/outputs/note_footer/paid_footer_manifest.json
+     → 有料記事の案内を、**実際に読まれている無料記事**へ優先して配る。
+        1日の枠（既定10本＝差し込み工程の上限）を、有料記事ごとの『売れやすさ』で配分する
+        （売れた記事に多く、まだ分からない記事にも最低1本＝探索と活用の両立）。
+  3. 次の回の計画 ops/paid_next_plan.json
+     → 題材の型ごとの成績（売上・PV）から次に書く型を選び、よく読まれている無料記事の語から
+        題材の候補とキーワードを出す。毎晩の執筆（自動タスク）はこれに従う。
+  4. 一覧 CAO/outputs/paid_dashboard.md（人が見る用）
+
+使い方:
+  python3 ops/paid_optimizer.py        # 何をするかを表示するだけ
+  python3 ops/paid_optimizer.py --go   # ファイルに書く
+"""
+from __future__ import annotations
+
+import json
+import random
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+LEDGER = ROOT / "CAO" / "research" / "2026-12-11_有料記事テスト台帳.tsv"
+STATS = ROOT / "ops" / "note_stats.tsv"
+PUBLOG = ROOT / "ops" / "paid_published_log.tsv"
+STATUS = ROOT / "ops" / "public_status.tsv"
+MANIFEST = ROOT / "CDO" / "outputs" / "note_footer" / "paid_footer_manifest.json"
+PLAN = ROOT / "ops" / "paid_next_plan.json"
+DASH = ROOT / "CAO" / "outputs" / "paid_dashboard.md"
+OUTDIR = ROOT / "CMO" / "outputs"
+AUTHOR = "safe_canna441"
+
+DAILY_SLOTS = 10          # 差し込み工程の1日の上限（cowork_run.sh の FOOTER_LIMIT と合わせる）
+LIVE_DAYS = 60            # 公開からこの日数までの有料記事に案内を配る
+MAX_PER_PAID = 30         # 1本の有料記事の案内を入れる無料記事の上限（全記事が広告だらけにならないように）
+PAID_HINTS = ("有料", "保存版", "¥")
+# 題材の型（手順書 L5）。台帳の「題材の型」列の先頭語で集計する。
+TYPES = ["時期の決まった事実の一覧", "英語の旅行者向けの実用リスト", "地元の人の決め方", "毎月更新の保存版"]
+GO = "--go" in sys.argv
+random.seed(int(date.today().strftime("%Y%m%d")))   # 同じ日に何度回しても同じ配分
+
+
+# ---------- 読み込み ----------
+def read_tsv(path: Path) -> tuple[list[str], list[list[str]], list[str]]:
+    """(header, rows, comment_lines)。# で始まる行は comment として保持する。"""
+    if not path.exists():
+        return [], [], []
+    head, rows, com = [], [], []
+    for ln in path.read_text(encoding="utf-8").splitlines():
+        if ln.startswith("#"):
+            com.append(ln); continue
+        if not ln.strip():
+            continue
+        p = ln.split("\t")
+        if not head:
+            head = p
+        else:
+            rows.append(p + [""] * (len(head) - len(p)))
+    return head, rows, com
+
+
+def stats() -> dict[str, dict]:
+    head, rows, _ = read_tsv(STATS)
+    out = {}
+    for r in rows:
+        d = dict(zip(head, r))
+        def n(k):
+            v = (d.get(k) or "").replace(",", "")
+            return int(v) if v.isdigit() else None
+        out[d.get("note_id", "")] = {"pv": n("pv"), "imp": n("imp"), "sales": n("sales"),
+                                     "title": d.get("title", "")}
+    return out
+
+
+def published_paid() -> dict[str, str]:
+    """記事ファイル名 → note_id（ops/paid_published_log.tsv は cowork_run.sh が書く）。"""
+    out = {}
+    if PUBLOG.exists():
+        for ln in PUBLOG.read_text(encoding="utf-8").splitlines():
+            p = ln.split("\t")
+            if len(p) >= 3 and p[0] == "PAID_PUBLISHED_RECORD":
+                out[p[2].strip()] = p[1].strip()
+    return out
+
+
+def public_free() -> list[tuple[str, str]]:
+    out = []
+    if STATUS.exists():
+        for ln in STATUS.read_text(encoding="utf-8").splitlines():
+            p = ln.split("\t")
+            if len(p) >= 4 and p[1] == "PUBLIC" and not any(h in p[3] for h in PAID_HINTS):
+                out.append((p[0], p[3]))
+    return out
+
+
+def promo_of(md: Path) -> tuple[str, str, int, list[str], str]:
+    s = md.read_text(encoding="utf-8")
+    t = re.search(r"##\s*タイトル\s*\n```\n(.+?)\n```", s)
+    pr = re.search(r"PAYWALL[^>]*price\s*=\s*(\d+)", s)
+    pm = re.search(r"<!--\s*PROMO\s+keywords=(.+?)\s+pitch=(.+?)\s*-->", s)
+    kws = [k.strip() for k in (pm.group(1) if pm else "").split(",") if k.strip()]
+    return ((t.group(1).strip() if t else md.stem), (pm.group(2) if pm else ""),
+            int(pr.group(1)) if pr else 300, kws, md.name)
+
+
+# ---------- 1. 台帳 ----------
+def update_ledger(st: dict, pub: dict) -> list[dict]:
+    head, rows, com = read_tsv(LEDGER)
+    if not head:
+        return []
+    ix = {h: i for i, h in enumerate(head)}
+    files = {p.name: p for p in OUTDIR.glob("*有料note*.md") if p.name[:10] >= "2026-12-11"}
+    live = []
+    today = date.today()
+    for r in rows:
+        title = r[ix["タイトル"]]
+        md = next((p for p in files.values() if title and title[:12] in p.read_text(encoding="utf-8")), None)
+        nid = pub.get(md.name, "") if md else ""
+        if nid:
+            r[ix["note_id"]] = nid
+            s = st.get(nid, {})
+            try:
+                age = (today - date.fromisoformat(r[ix["公開予定日"]])).days
+            except ValueError:
+                age = 0
+            if age >= 7 and s.get("pv") is not None:
+                r[ix["7日PV"]] = r[ix["7日PV"]] or str(s["pv"])
+                r[ix["7日購入"]] = r[ix["7日購入"]] or str(s.get("sales") or 0)
+            if age >= 30 and s.get("sales") is not None:
+                r[ix["30日購入"]] = r[ix["30日購入"]] or str(s["sales"])
+            if age <= LIVE_DAYS and md:
+                live.append({"nid": nid, "md": md, "type": r[ix["題材の型"]],
+                             "pv": s.get("pv") or 0, "sales": s.get("sales") or 0, "age": age})
+    if GO:
+        LEDGER.write_text("\n".join(com + ["\t".join(head)] + ["\t".join(r) for r in rows]) + "\n",
+                          encoding="utf-8")
+    return live
+
+
+# ---------- 2. 案内の配分 ----------
+def allocate(live: list[dict], st: dict) -> list[str]:
+    log = []
+    if not live:
+        return ["案内: 公開済みの有料テストがまだ無い（公開されたら翌朝から配る）"]
+    free = public_free()
+    items = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else []
+    have = {i.get("key") or i["note_id"] for i in items}
+    # 売れやすさ＝ベータ分布からの1回の引き（購入+1, 購入なしの閲覧+1）。売れた記事が多く引かれる。
+    for x in live:
+        x["score"] = random.betavariate(x["sales"] + 1, max(x["pv"] - x["sales"], 0) + 1)
+    total = sum(x["score"] for x in live) or 1
+    slots_left = DAILY_SLOTS
+    for x in sorted(live, key=lambda y: -y["score"]):
+        n = max(1, round(DAILY_SLOTS * x["score"] / total))
+        already = sum(1 for k in have if k.endswith(f"|{x['nid']}"))
+        n = min(n, slots_left, max(MAX_PER_PAID - already, 0))
+        if n <= 0:
+            break
+        title, pitch, price, kws, _ = promo_of(x["md"])
+        # 候補＝キーワード一致の無料記事。読まれている（PVが多い）順。一致が足りなければ PV 上位の記事で埋める。
+        def pv(nid):
+            return (st.get(nid, {}).get("pv") or 0)
+        matched = sorted([f for f in free if any(k in f[1] for k in kws)], key=lambda f: -pv(f[0]))
+        popular = sorted(free, key=lambda f: -pv(f[0]))[:40]
+        picked = []
+        for nid, t in matched + popular:
+            key = f"{nid}|{x['nid']}"
+            if key in have or nid == x["nid"] or any(p[0] == nid for p in picked):
+                continue
+            picked.append((nid, t, key))
+            if len(picked) >= n:
+                break
+        url = f"https://note.com/{AUTHOR}/n/{x['nid']}"
+        footer = (f"\n---\n\n📘 {pitch or title}を、日付つきでまとめました（有料・¥{price}）。\n"
+                  f"・{title}\n{url}\n\n"
+                  "🌍 For overseas readers: the paid part includes a full English version (PayPal accepted).")
+        for nid, t, key in picked:
+            items.append({"note_id": nid, "key": key, "title": t, "stem": "", "footer": footer})
+            have.add(key)
+        slots_left -= len(picked)
+        log.append(f"案内: {title[:24]}… 売上{x['sales']}・PV{x['pv']}・重み{x['score']:.2f} → {len(picked)}本に登録")
+    if GO:
+        MANIFEST.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+    return log
+
+
+# ---------- 3. 次の回の計画 ----------
+def plan_next(live_all: list[dict], st: dict) -> dict:
+    head, rows, _ = read_tsv(LEDGER)
+    ix = {h: i for i, h in enumerate(head)} if head else {}
+    perf = {t: {"n": 0, "pv": 0, "sales": 0} for t in TYPES}
+    for r in rows:
+        t = next((t for t in TYPES if r[ix["題材の型"]].startswith(t[:6])), None) if ix else None
+        if not t:
+            continue
+        perf[t]["n"] += 1
+        perf[t]["pv"] += int(r[ix["7日PV"]] or 0) if (r[ix["7日PV"]] or "").isdigit() else 0
+        perf[t]["sales"] += int(r[ix["7日購入"]] or 0) if (r[ix["7日購入"]] or "").isdigit() else 0
+    # 型の選び方：売上→PV の順で、ベータ分布の引きが最大の型。まだ2回未満の型は優先して試す。
+    untried = [t for t in TYPES if perf[t]["n"] < 2]
+    if untried:
+        pick = untried[0]
+        why = f"まだ{perf[pick]['n']}回しか試していない型を先に試す（各型2回ずつ）"
+    else:
+        draws = {t: random.betavariate(p["sales"] + 1, max(p["pv"] - p["sales"], 0) + 1) for t, p in perf.items()}
+        pick = max(draws, key=draws.get)
+        why = "各型の売上と閲覧から、売れやすさが最も高く引けた型"
+    # 題材の候補：よく読まれている無料記事のタイトル（PV 上位）＝読者が来ている題材の近くで書く
+    top = sorted(((v.get("pv") or 0, v.get("title", "")) for v in st.values() if v.get("pv")), reverse=True)[:12]
+    plan = {
+        "date": date.today().isoformat(),
+        "type": pick, "why": why, "price": 300,
+        "type_performance": perf,
+        "readers_come_for": [t for _, t in top],
+        "note": "題材は readers_come_for の近く（同じ食材・同じ季節・同じ土地）で、今年・今月の事実を WebSearch で調べて一覧にする。",
+    }
+    if GO:
+        PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    return plan
+
+
+# ---------- 4. 一覧 ----------
+def dashboard(live: list[dict], plan: dict, log: list[str]) -> str:
+    total_sales = sum(x["sales"] for x in live)
+    lines = [f"# 有料テスト ダッシュボード（{date.today().isoformat()}・paid_optimizer.py が毎朝書く）", "",
+             f"- 公開中の有料テスト: {len(live)}本／売上の合計（画面の数字）: {total_sales}",
+             f"- 次に書く型: **{plan['type']}**（{plan['why']}）", "", "## 今朝の配分"]
+    lines += [f"- {l}" for l in log] or ["- なし"]
+    lines += ["", "## 各回", "| 記事 | 経過日数 | PV | 売上 |", "|---|---|---|---|"]
+    lines += [f"| {x['md'].name[:40]} | {x['age']} | {x['pv']} | {x['sales']} |" for x in live] or ["| まだ無い | | | |"]
+    lines += ["", "## 読者が来ている題材（PV上位・次の題材の近く）"]
+    lines += [f"- {t}" for t in plan["readers_come_for"][:8]]
+    txt = "\n".join(lines) + "\n"
+    if GO:
+        DASH.write_text(txt, encoding="utf-8")
+    return txt
+
+
+def main() -> None:
+    st = stats()
+    pub = published_paid()
+    live = update_ledger(st, pub)
+    log = allocate(live, st)
+    plan = plan_next(live, st)
+    print(dashboard(live, plan, log))
+    print("（書き込み済み）" if GO else "（表示だけ。書くには --go）")
+
+
+if __name__ == "__main__":
+    main()
