@@ -11,6 +11,12 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-11(437)（**★オーナー「Macのワーカーは止めて」。止める道具 ops/stop_mac_worker.sh を用意（オーナーの Mac で1回実行）。**
+★ワーカーの入口は3つ＝LaunchAgent com.agentteam.daily（7:17）／com.agentteam.dispatcher（5分ごと・**ops/run_requests/ に push があると起動**＝サムネ再取得の push のたびに死んだワーカーが起きて失敗ログを送っていた）／crontab の worker_dispatcher.sh 行。
+★止めないもの＝com.agentteam.publish（8:00 の cowork_run.sh・claude不使用）と com.agentteam.awake。plist は .disabled で残し crontab は控えを残す（--undo で戻せる）。
+★R33 は停止の記録（ops/logs/stop_mac_worker_*.log）が最新の worker ログより新しければ OK を出す。
+★ops/run_requests/ への push はサムネ再取得（GitHub Actions）のためにこれからも使う。ワーカー停止後は Mac 側では何も起きない。
+
 最終更新: 2026-12-11(436)（**★オーナー「このエージェント構成が最適なのか、深く深く調べて、修正箇所があれば修正」。点検結果＝CDO/outputs/2026-12-11_エージェント構成の点検と修正.md。**
 ★①旧・無料執筆タスク（新セッション）は add_repo を持たずリポジトリが無いまま9秒で終わっていた（強い推定）→ このセッションの 19:43 タスクへ移した。
 ★②Mac の claude ワーカー（07:17）は 2026-11-19 以降1回も成功していない（認証切れ）→ 判断不要の『公開漏れの再公開』『見出し画像の後付け』を毎朝の cowork_run.sh（スクリプトのみ）へ移した。
