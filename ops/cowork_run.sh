@@ -171,6 +171,10 @@ for q in drafts/paid_queue/*.txt; do
     git mv "$q" "drafts/paid_published/$qname" 2>/dev/null || mv "$q" "drafts/paid_published/$qname"
     paid_ok=$((paid_ok+1))
     paid_urls="${paid_urls} https://note.com/safe_canna441/n/${pid}"
+    # ★2026-12-11: 有料記事が出たら、同じ朝のうちに題材の近い無料記事5本へ案内を登録する
+    #   （この後の『有料note導線の差し込み』工程が実際に差し込む）。記事の <!-- PROMO --> 行を読む。
+    python3 ops/paid_promo.py --paid-id "$pid" --article "$art" --go 2>&1 | tail -3 || true
+    echo "PAID_PUBLISHED_RECORD	${pid}	$(basename "$art")" >> ops/paid_published_log.tsv
   else
     paid_ng=$((paid_ng+1))
     preason="$(echo "$pout" | grep -m1 -E '✗|安全のため公開を中止|エラー|Error|ログイン|Timeout|タイムアウト' | sed 's/^[[:space:]]*//' | cut -c1-100)"

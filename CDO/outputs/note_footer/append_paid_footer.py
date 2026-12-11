@@ -154,12 +154,17 @@ def main():
     items = json.loads(MANIFEST.read_text(encoding="utf-8"))
     st = load_state()
 
+    # ★2026-12-11: 済みの記録を「記事ID」から「記事ID＋案内する有料記事」の組に変えた。
+    #   記事IDだけだと、一度案内を入れた無料記事（43本）には、新しい有料記事の案内を二度と入れられなかった。
+    #   新しい項目は "key"（例 "n0123|n4567"）を持つ。古い43本は key が無いので note_id のまま（互換）。
+    def _k(i):
+        return i.get("key") or i["note_id"]
     if args.only:
         items = [i for i in items if i["note_id"] == args.only]
     elif args.retry_failed:
-        items = [i for i in items if i["note_id"] in st["failed"]]
+        items = [i for i in items if _k(i) in st["failed"]]
     else:
-        items = [i for i in items if i["note_id"] not in st["done"]]
+        items = [i for i in items if _k(i) not in st["done"]]
     items = [i for i in items if i["note_id"] not in PAID_NOTE_IDS]
     if args.limit:
         items = items[:args.limit]
@@ -208,19 +213,20 @@ def main():
             except Exception as e:
                 r = f"fail:{type(e).__name__}"
             print(f"    {r}")
+            _key = _k(it)
             if r.startswith("ok"):
                 ok += 1
-                st["done"].append(it["note_id"])
-                st["failed"] = [x for x in st["failed"] if x != it["note_id"]]
+                st["done"].append(_key)
+                st["failed"] = [x for x in st["failed"] if x != _key]
                 save_state(st)
             elif r.startswith("skip"):
                 skip += 1
-                st["done"].append(it["note_id"])
+                st["done"].append(_key)
                 save_state(st)
             elif r.startswith("fail"):
                 fail += 1
-                if it["note_id"] not in st["failed"]:
-                    st["failed"].append(it["note_id"])
+                if _key not in st["failed"]:
+                    st["failed"].append(_key)
                 save_state(st)
             time.sleep(1.5)  # note 側に連続負荷をかけない
         ctx.close()
