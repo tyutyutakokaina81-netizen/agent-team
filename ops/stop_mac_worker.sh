@@ -25,8 +25,8 @@ mkdir -p ops/logs
 if [ "${1:-}" = "--undo" ]; then
   echo "=== 元に戻す ==="
   for L in com.agentteam.daily com.agentteam.dispatcher; do
-    if [ -f "$LA/$L.plist.disabled" ]; then
-      mv "$LA/$L.plist.disabled" "$LA/$L.plist" && launchctl load "$LA/$L.plist" 2>/dev/null
+    if [ -f "$LA/${L}.plist.disabled" ]; then
+      mv "$LA/${L}.plist.disabled" "$LA/${L}.plist" && launchctl load "$LA/${L}.plist" 2>/dev/null
       echo "  戻した: $L"
     fi
   done
@@ -35,12 +35,15 @@ if [ "${1:-}" = "--undo" ]; then
 else
   echo "=== Mac の claude ワーカーを止める ==="
   for L in com.agentteam.daily com.agentteam.dispatcher; do
-    if [ -f "$LA/$L.plist" ]; then
-      launchctl unload "$LA/$L.plist" 2>/dev/null
-      mv "$LA/$L.plist" "$LA/$L.plist.disabled"
-      echo "  止めた: $L（$LA/$L.plist.disabled として残した）"
+    if [ -f "$LA/${L}.plist" ]; then
+      launchctl unload "$LA/${L}.plist" 2>/dev/null
+      mv "$LA/${L}.plist" "$LA/${L}.plist.disabled"
+      echo "  止めた: ${L}（$LA/${L}.plist.disabled として残した）"
+    elif [ -f "$LA/${L}.plist.disabled" ]; then
+      launchctl unload "$LA/${L}.plist.disabled" 2>/dev/null
+      echo "  停止済み: ${L}（前回止めた）"
     else
-      echo "  無し: $L（登録されていない）"
+      echo "  無し: ${L}（登録されていない）"
     fi
   done
   if crontab -l 2>/dev/null | grep -q worker_dispatcher.sh; then
@@ -60,6 +63,7 @@ echo "--- crontab ---"
 crontab -l 2>/dev/null | grep -i "agent" || echo "  （agent 関係の行なし）"
 echo
 echo "※ com.agentteam.publish（毎朝8:00の公開）が上の一覧にあれば、公開はこれまでどおり動きます。"
+echo "STOP_COMPLETED"
 } 2>&1 | tee "$LOG"
 
 git add "$LOG" 2>/dev/null && git commit -q -m "owner: Mac ワーカー停止の結果 ${TS}" 2>/dev/null

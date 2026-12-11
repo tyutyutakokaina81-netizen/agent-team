@@ -352,7 +352,8 @@ except Exception as _e:
 _wlogs = sorted(glob.glob(os.path.join(ROOT, "ops/logs/worker_2*.log")))
 # ★2026-12-11: オーナー指示「Macのワーカーは止めて」。ops/stop_mac_worker.sh を実行した記録が
 #   最新の worker ログより新しければ、止めた状態が正しい＝OK（止めたのに BROKEN を出し続けない）。
-_wstop = sorted(glob.glob(os.path.join(ROOT, "ops/logs/stop_mac_worker_2*.log")))
+_wstop = sorted(f for f in glob.glob(os.path.join(ROOT, "ops/logs/stop_mac_worker_2*.log"))
+                if "STOP_COMPLETED" in open(f, encoding="utf-8", errors="ignore").read())  # 途中で落ちた回は数えない
 _wstop_ok = bool(_wstop) and (not _wlogs or os.path.basename(_wstop[-1])[len("stop_mac_worker_"):] > os.path.basename(_wlogs[-1])[len("worker_"):])
 if _wstop_ok:
     add("R33 ワーカー起動の不発", "OK", f"Mac ワーカーはオーナー指示で停止済み（{os.path.basename(_wstop[-1])}）")
