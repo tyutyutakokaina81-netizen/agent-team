@@ -53,6 +53,21 @@ else
   else
     echo "  crontab に worker_dispatcher.sh の行は無い"
   fi
+  # ★2026-12-11(2回目の実行で判明): crontab に**もう1本、7:17 に claude -p を直接呼ぶ行**が残っていた
+  #   （run_worker.sh を通らない古い登録）。worker-prompt.txt を claude に渡す行も外す。
+  if crontab -l 2>/dev/null | grep -q "worker-prompt.txt"; then
+    crontab -l > "$BK/crontab_before_stop2_${TS}.txt"
+    crontab -l | grep -v "worker-prompt.txt" | crontab -
+    echo "  crontab から claude -p（worker-prompt.txt）の行を外した（控え: $BK/crontab_before_stop2_${TS}.txt）"
+  fi
+  # 中身の分からない agentteam の LaunchAgent は止めずに、何を動かしているかだけ出す（判断は code）
+  for L in com.agentteam.daily-workflow com.agentteam.dashboard; do
+    if [ -f "$LA/${L}.plist" ]; then
+      echo "  --- ${L} が動かしているもの ---"
+      plutil -extract ProgramArguments json -o - "$LA/${L}.plist" 2>/dev/null || grep -A6 ProgramArguments "$LA/${L}.plist"
+      echo
+    fi
+  done
   # 走っている最中のワーカーがあれば止める（run_worker.sh が起動した claude -p だけ）
   pkill -f "docs/run_worker.sh" 2>/dev/null && echo "  実行中の run_worker.sh を止めた" || true
 fi
