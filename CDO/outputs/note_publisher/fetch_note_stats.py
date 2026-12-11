@@ -346,7 +346,7 @@ def main() -> int:
                 "id": r["id"],
                 "title": r["title"],
                 "date": _pubdate(r.get("row") or ""),
-                "imp": imp, "pv": pv, "like": like, "comment": cmt,
+                "imp": imp, "pv": pv, "like": like, "comment": cmt, "sales": sales,
                 "nums": ",".join(str(n) for n in ns),
                 "raw": r["row"],
             })
@@ -379,16 +379,17 @@ def main() -> int:
             f.write("# note 記事ごとの数字（fetch_note_stats.py が書く・読み取りのみ）\n")
             f.write(f"# 取得: {time.strftime('%Y-%m-%d %H:%M')}  元ページ: {opened}\n")
             f.write("# 列: imp=インプレッション(表示された回数) / pv=ページビュー(開かれた回数)\n")
-            f.write("#     like=スキ / comment=コメント\n")
+            f.write("#     like=スキ / comment=コメント / sales=売上（有料記事の売上。無料記事は空欄）\n")
+            f.write("# ★2026-12-11: sales 列を足した（それまで読み取っていたのに書き出していなかった）\n")
             f.write("# ★空欄は 0 ではなく『画面に - と出ていた＝まだ数が出ていない』。0 と混ぜない\n")
             f.write("# ★2026-12-03 以前の版は imp を view と書いていた＝表示回数を閲覧数と誤っていた\n")
             f.write("# ★date=note の画面に出ている公開日。表示回数は公開からの日数でほぼ決まるので、\n")
             f.write("#   日付が無いと記事どうしを比べられない（2026-12-03 まで捨てていた）\n")
-            f.write("note_id\tdate\timp\tpv\tlike\tcomment\tnums\ttitle\n")
+            f.write("note_id\tdate\timp\tpv\tlike\tcomment\tsales\tnums\ttitle\n")
             _e = lambda v: ("" if v is None else str(v))
             for x in sorted(recs, key=lambda y: -(y["imp"] or -1)):
                 f.write(f"{x['id']}\t{x['date']}\t{_e(x['imp'])}\t{_e(x['pv'])}\t{_e(x['like'])}"
-                        f"\t{_e(x['comment'])}\t{x['nums']}\t{x['title']}\n")
+                        f"\t{_e(x['comment'])}\t{_e(x.get('sales'))}\t{x['nums']}\t{x['title']}\n")
         print(f"WROTE: {OUT}（{len(recs)} 行）")
         if len(got) < len(recs):
             _dump(page, f"数が読めない行が {len(recs) - len(got)} 本あった")
