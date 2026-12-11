@@ -11,6 +11,11 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-11(438)（**★Mac の常駐を整理し終えた（オーナーが stop_mac_worker.sh を3回実行・ログ ops/logs/stop_mac_worker_*.log）。**
+★止めた＝com.agentteam.daily（7:17 run_worker.sh）／com.agentteam.dispatcher（5分ごと）／crontab の worker_dispatcher 行／**crontab に残っていた 7:17 の claude -p 直呼びの行**／--legacy で 6月の旧構成の残り com.agentteam.daily-workflow（~/agent-team/scripts/daily_workflow.sh・本体なしで毎回127）と com.agentteam.dashboard（~/agent-team/scripts/update_dashboard.py・リポジトリでは削除済み）。
+★残っている常駐は2つだけ＝**com.agentteam.publish（8:00 cowork_run.sh）と com.agentteam.awake（スリープ防止）**。全部 .disabled で残してあり `bash ops/stop_mac_worker.sh --undo` で戻る。
+★失敗の型：bash 3.2（macOS）で `$L（` の全角括弧が変数名に食われ unbound variable で途中停止した。**日本語の直前の変数は ${} で囲む。**
+
 最終更新: 2026-12-11(437)（**★オーナー「Macのワーカーは止めて」。止める道具 ops/stop_mac_worker.sh を用意（オーナーの Mac で1回実行）。**
 ★ワーカーの入口は3つ＝LaunchAgent com.agentteam.daily（7:17）／com.agentteam.dispatcher（5分ごと・**ops/run_requests/ に push があると起動**＝サムネ再取得の push のたびに死んだワーカーが起きて失敗ログを送っていた）／crontab の worker_dispatcher.sh 行。
 ★止めないもの＝com.agentteam.publish（8:00 の cowork_run.sh・claude不使用）と com.agentteam.awake。plist は .disabled で残し crontab は控えを残す（--undo で戻せる）。
