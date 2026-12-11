@@ -1,0 +1,2 @@
+=== Mac の claude ワーカーを止める ===
+ops/stop_mac_worker.sh: line 41: L�: unbound variable
