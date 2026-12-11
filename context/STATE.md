@@ -11,6 +11,10 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-11(439)（**★オーナー「サムネをつけて、明日公開できるように準備して」。12-12 朝の公開キュー＝無料3本＋有料1本、全部サムネ決定済み。**
+★無料：純生ロールケーキ（高岡・食・2巡目）／歳の大市（南砺・暮らし・3巡目＝顔が写っていたので臼だけにトリミング）／いぶりがっこ（お取り寄せ67・秋田・1巡目・写真に合わせて本文を直した）。有料：この冬の富山（¥300）。
+★型：行事の記事は Commons の在庫が薄い（2巡目は候補ゼロ）。**物（臼・杵）の語に寄せて、顔はトリミングで外す**と当たる。
+
 最終更新: 2026-12-11(438)（**★Mac の常駐を整理し終えた（オーナーが stop_mac_worker.sh を3回実行・ログ ops/logs/stop_mac_worker_*.log）。**
 ★止めた＝com.agentteam.daily（7:17 run_worker.sh）／com.agentteam.dispatcher（5分ごと）／crontab の worker_dispatcher 行／**crontab に残っていた 7:17 の claude -p 直呼びの行**／--legacy で 6月の旧構成の残り com.agentteam.daily-workflow（~/agent-team/scripts/daily_workflow.sh・本体なしで毎回127）と com.agentteam.dashboard（~/agent-team/scripts/update_dashboard.py・リポジトリでは削除済み）。
 ★残っている常駐は2つだけ＝**com.agentteam.publish（8:00 cowork_run.sh）と com.agentteam.awake（スリープ防止）**。全部 .disabled で残してあり `bash ops/stop_mac_worker.sh --undo` で戻る。
