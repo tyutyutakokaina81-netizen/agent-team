@@ -1,0 +1,15 @@
+=== Mac の claude ワーカーを止める ===
+  停止済み: com.agentteam.daily（前回止めた）
+  停止済み: com.agentteam.dispatcher（前回止めた）
+  crontab に worker_dispatcher.sh の行は無い
+  止めた: com.agentteam.daily-workflow（旧構成の残り。.disabled として残した）
+  止めた: com.agentteam.dashboard（旧構成の残り。.disabled として残した）
+
+=== いまの状態 ===
+-	0	com.agentteam.publish
+1084	0	com.agentteam.awake
+--- crontab ---
+  （agent 関係の行なし）
+
+※ com.agentteam.publish（毎朝8:00の公開）が上の一覧にあれば、公開はこれまでどおり動きます。
+STOP_COMPLETED
