@@ -3431,6 +3431,10 @@ JP_QUERY = [
     #   芯＝冬は走らない鉄道が、この冬は少しだけ走る。**峡谷を走るトロッコ電車**（雪なら最良）。
     #   ⚠️乗客の顔（①）。駅名標の文字は施設名なので可。
     ("黒部峡谷鉄道", ["黒部峡谷鉄道", "Kurobe Gorge Railway", "黒部峡谷 トロッコ", "Kurobe Gorge trolley train"]),
+    # ---- 有料テスト第1回：この冬の富山（2026-12-12） ----
+    #   芯＝冬に閉まる場所・冬だけ開く場所。**雪の富山の景色**（雪の立山を海越しに見る・雪の町並み）。
+    #   ⚠️人の顔・店名は①②。英語は状態で書く。
+    ("この冬の富山", ["雨晴海岸 冬 立山", "Tateyama from Amaharashi winter", "富山 雪景色", "snow covered Toyama"]),
 ]
 
 
@@ -4459,6 +4463,10 @@ def main() -> None:
     await_photo = {ln.strip() for ln in (AWAIT_PHOTO_FILE.read_text(encoding='utf-8').splitlines()
                    if AWAIT_PHOTO_FILE.exists() else []) if ln.strip() and not ln.strip().startswith('#')}
     files = sorted(glob.glob(str(ARTICLES_DIR / "*note記事*.md")))
+    # ★2026-12-11: 有料テスト（毎日1本）の有料note にもサムネを付ける。
+    #   古い有料note（〜2026-11）はサムネ無しで扱いが決まっているので、2026-12-11 以降だけ足す。
+    files += sorted(f for f in glob.glob(str(ARTICLES_DIR / "*有料note*.md"))
+                    if Path(f).name[:10] >= "2026-12-11")
     files = [f for f in files if (not args.filter or args.filter in Path(f).name)]
 
     queue = []
