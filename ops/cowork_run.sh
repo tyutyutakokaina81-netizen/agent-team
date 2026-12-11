@@ -440,6 +440,25 @@ _limit_note "$_rc" "#毎日note の追記" 480
 echo "$_tg_out" | tail -3
 _tg_sum="$(echo "$_tg_out" | grep -m1 -E 'まだ足していない|結果' || echo 'タグの行なし')"
 
+# ★2026-12-11: 下の2つは、Mac の claude ワーカー（docs/run_worker.sh・07:17）が【2】で回す前提だった。
+#   ワーカーは 2026-11-19 以降ログイン切れで1回も動いておらず、14本の公開漏れと見出し画像の
+#   後付けが「オーナーが手で打つ」まで溜まり続けた。どちらも判断の要らないスクリプトなので、
+#   claude を使わないこの便で直接回す（ワーカーが生き返っても二重にはならない＝どちらも冪等）。
+echo "=== 公開漏れの下書きを公開／見出し画像の後付け ==="
+_pf_ok=0; _pf_ng=0
+for _nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv 2>/dev/null | cut -f1 | head -5); do
+  _pf_o="$(_limit 240 "$PYBIN" CDO/outputs/note_publisher/_cowork_publish_draft.py "$_nid" --go 2>&1)"
+  echo "$_pf_o" | tail -3
+  if echo "$_pf_o" | grep -qE '投稿するを押した|既に読者に見えている'; then _pf_ok=$((_pf_ok+1)); else _pf_ng=$((_pf_ng+1)); fi
+done
+echo "公開漏れ: 公開/確認 ${_pf_ok} 本・未処理 ${_pf_ng} 本"
+_hi_n="$(grep -v '^#' ops/header_image_todo.tsv 2>/dev/null | grep -v '^DONE' | grep -c '^n' || true)"
+if [ "${_hi_n:-0}" -gt 0 ]; then
+  _hi_out="$(_limit 600 "$PYBIN" CDO/outputs/note_publisher/set_header_image.py 2>&1)"; _rc=$?
+  _limit_note "$_rc" "見出し画像の後付け" 600
+  echo "$_hi_out" | tail -4
+fi
+
 _xq_out="$(_limit 180 python3 ops/build_x_queue.py --go 2>&1)"; _rc=$?
 _limit_note "$_rc" "Xキューの作り直し" 180
 echo "$_xq_out" | tail -3
