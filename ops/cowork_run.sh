@@ -305,6 +305,16 @@ fi
 # append_paid_footer.py は**実機未検証**（A1でcodeはnote.comに繋げない）。
 # 公開中の記事を編集するので、初回は1日2本だけ流して「セレクタが当たるか」を実地で確かめる。
 # 成功が2件以上たまったら1日10本へ上げる＝当たると分かってから量を出す。
+# ★2026-12-11: 有料テストの記事（直近30日に公開したもの）について、その後に公開された無料記事へも
+#   毎朝2本ずつ案内を足し続ける（公開した朝だけで終わらせない）。paid_promo.py は登録済みの組を飛ばす。
+if [ -f ops/paid_published_log.tsv ]; then
+  _cut="$(date -v-30d +%Y-%m-%d 2>/dev/null || date -d '30 days ago' +%Y-%m-%d)"
+  while IFS=$'\t' read -r _tag _pid _name; do
+    [ "$_tag" = "PAID_PUBLISHED_RECORD" ] || continue
+    [ "${_name:0:10}" \< "$_cut" ] && continue
+    [ -f "CMO/outputs/${_name}" ] && python3 ops/paid_promo.py --paid-id "$_pid" --article "CMO/outputs/${_name}" --n 2 --go 2>&1 | tail -1 || true
+  done < ops/paid_published_log.tsv
+fi
 FOOTER_SCRIPT="CDO/outputs/note_footer/append_paid_footer.py"
 FOOTER_STATE="CDO/outputs/note_footer/.append_state.json"
 if [ -f "$FOOTER_SCRIPT" ] && [ -f "CDO/outputs/note_footer/paid_footer_manifest.json" ]; then
