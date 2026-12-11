@@ -17033,3 +17033,85 @@ Already up to date.
 
 === 結果: 更新 10 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-12_002_cowork_code.yaml  id=2026-12-12_002
+[main 909ff83e] cowork: paid-footer insertion pass (2026-12-12_080003)
+ 9 files changed, 298 insertions(+), 1 deletion(-)
+ create mode 100644 CAO/outputs/paid_dashboard.md
+ create mode 100644 ops/logs/sell_2026-12-12_080725.log
+ create mode 100644 ops/outbox/2026-12-12_002_cowork_code.yaml
+ create mode 100644 ops/paid_next_plan.json
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   9d13057a..909ff83e  main -> main
+
+=== コメントに自動返信する ===
+新しく返すものは無い
+出すものが無い（READY が無い／すでに投稿済み）
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 富山高山すし空港：空港の名前に、隣の県の町と寿司が入った: 6スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 黒部峡谷鉄道：冬は走らない鉄道が、この冬は少しだけ走る: 1スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 麻辣湯：金沢、富山と来て、この冬は高岡に店ができる: 24スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "madam8001",
+  "title": "#富山フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-12 175フォロワー / 今回フォローできた 13人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      409     26   24  昆布で締める、富山の夏の一皿 — Kobujime, Toyama's Kombu-
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）===
+直し方: note で下書きを開いて公開する（code からはできない＝A1）
+（意図して下書きにしている 2本は数えていない＝ops/intentional_drafts.tsv）
+  - n0443f87ce4df 氷見牛は、地元でもめったに食べられない。 … 氷見牛の重複（3本あるうちの1本）。下書きへ戻した
+  - nc7a3522ade60 氷見牛は、里山で育つ知る人ぞ知る牛だ。 … 氷見牛の重複（3本あるうちの1本）。2026-10-22 に下書きへ戻した
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-12_082209.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-12_082209.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-12 08:22）
+ログ: ops/logs/backfill_tags_2026-12-12_082217.log
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+🌐 本物のGoogle Chrome を使用しています
+  編集画面: 「」 本文 1字
+✗ タイトルが一覧と一致しない。押さない
+  投稿するを押した。最終URL: https://editor.note.com/notes/n184619e8374d/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n184619e8374d
+  投稿するを押した。最終URL: https://editor.note.com/notes/n89dabe34b555/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n89dabe34b555
+  投稿するを押した。最終URL: https://editor.note.com/notes/n8b12f3c0180b/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n8b12f3c0180b
+  投稿するを押した。最終URL: https://editor.note.com/notes/n4e1ec60883e2/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n4e1ec60883e2
+公開漏れ: 公開/確認 4 本・未処理 1 本
+
+================ 結果 ================
+  n0d7f17843c1b	UPDATED:更新する
+更新できた: 1 / 1  （2026-12-12 08:24）
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-12_003_cowork_code.yaml  id=2026-12-12_003

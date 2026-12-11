@@ -1,6 +1,6 @@
 {
  "why": "一覧は開いたが handle が増えなかった",
- "url": "https://note.com/safe_canna441/n/nbf42c8ed80e8",
+ "url": "https://note.com/safe_canna441/n/neff9050b4c2e",
  "buttons": [
   {
    "tag": "a",
@@ -72,7 +72,7 @@
    "tag": "a",
    "txt": "",
    "aria": "見出し画像を拡大",
-   "href": "https://assets.st-note.com/production/uploads/images/347473912/rectangle_large_type_2_ea8af7779ffb41f60cba44e6a63e8c58.jpeg?width=1200"
+   "href": "https://assets.st-note.com/production/uploads/images/347482939/rectangle_large_type_2_6e8eb170441d94cd9a11915d5e56e321.jpeg?width=1200"
   },
   {
    "tag": "button",
@@ -82,8 +82,14 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "24",
+   "aria": "24スキ この記事にスキをつけたユーザーを見る",
+   "href": ""
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "この記事を別の言語で読む",
    "href": ""
   },
   {
@@ -108,19 +114,19 @@
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n243de4f07b29"
+   "href": "https://note.com/safe_canna441/n/ne89f334462b4"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n88c12c3cedae"
+   "href": "https://note.com/safe_canna441/n/na889c3862499"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n56f284ca4fbf"
+   "href": "https://note.com/safe_canna441/n/n09933b286612"
   },
   {
    "tag": "a",
@@ -142,9 +148,21 @@
   },
   {
    "tag": "a",
-   "txt": "#氷見",
+   "txt": "#麻辣湯",
    "aria": "",
-   "href": "https://note.com/hashtag/%E6%B0%B7%E8%A6%8B"
+   "href": "https://note.com/hashtag/%E9%BA%BB%E8%BE%A3%E6%B9%AF"
+  },
+  {
+   "tag": "a",
+   "txt": "#高岡",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1"
+  },
+  {
+   "tag": "a",
+   "txt": "#マーラータン",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E3%83%9E%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BF%E3%83%B3"
   },
   {
    "tag": "a",
@@ -154,21 +172,9 @@
   },
   {
    "tag": "a",
-   "txt": "#富山湾",
+   "txt": "#高岡グルメ",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%AF%8C%E5%B1%B1%E6%B9%BE"
-  },
-  {
-   "tag": "a",
-   "txt": "#煮付け",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E7%85%AE%E4%BB%98%E3%81%91"
-  },
-  {
-   "tag": "a",
-   "txt": "#バイ貝",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%83%90%E3%82%A4%E8%B2%9D"
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1%E3%82%B0%E3%83%AB%E3%83%A1"
   },
   {
    "tag": "a",
@@ -190,9 +196,21 @@
   },
   {
    "tag": "a",
-   "txt": "#氷見",
+   "txt": "#麻辣湯",
    "aria": "",
-   "href": "https://note.com/hashtag/%E6%B0%B7%E8%A6%8B"
+   "href": "https://note.com/hashtag/%E9%BA%BB%E8%BE%A3%E6%B9%AF"
+  },
+  {
+   "tag": "a",
+   "txt": "#高岡",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1"
+  },
+  {
+   "tag": "a",
+   "txt": "#マーラータン",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E3%83%9E%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BF%E3%83%B3"
   },
   {
    "tag": "a",
@@ -202,21 +220,9 @@
   },
   {
    "tag": "a",
-   "txt": "#富山湾",
+   "txt": "#高岡グルメ",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%AF%8C%E5%B1%B1%E6%B9%BE"
-  },
-  {
-   "tag": "a",
-   "txt": "#煮付け",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E7%85%AE%E4%BB%98%E3%81%91"
-  },
-  {
-   "tag": "a",
-   "txt": "#バイ貝",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%83%90%E3%82%A4%E8%B2%9D"
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1%E3%82%B0%E3%83%AB%E3%83%A1"
   },
   {
    "tag": "button",
@@ -226,8 +232,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "24",
+   "aria": "24スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -292,15 +298,21 @@
   },
   {
    "tag": "a",
-   "txt": "レシピ・作り方",
+   "txt": "レストラン",
    "aria": "",
-   "href": "https://note.com/topic/cooking_gourmet/recipes_how_to"
+   "href": "https://note.com/topic/cooking_gourmet/restaurants"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "高岡の食",
    "href": "https://note.com/safe_canna441/m/m264cf69f123b"
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "気になった記事",
+   "href": "https://note.com/0m_kn1/m/m7b8d0562a2af"
   },
   {
    "tag": "button",
@@ -334,8 +346,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "24",
+   "aria": "24スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -382,8 +394,8 @@
   },
   {
    "tag": "button",
-   "txt": "1",
-   "aria": "1スキ この記事にスキをつけたユーザーを見る",
+   "txt": "24",
+   "aria": "24スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -473,8 +485,8 @@
   {
    "tag": "a",
    "txt": "",
-   "aria": "pull",
-   "href": "https://note.com/famous_llama5914"
+   "aria": "せーた| note奮闘記",
+   "href": "https://note.com/seitaisfamous11"
   },
   {
    "tag": "button",
@@ -483,9 +495,111 @@
    "href": ""
   },
   {
-   "tag": "button",
+   "tag": "a",
    "txt": "",
-   "aria": "閉じる",
+   "aria": "石川・野々市の人",
+   "href": "https://note.com/limber_hippo69"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "かずぽん｜「在り方」から始めるじぶんビジネス設計",
+   "href": "https://note.com/kazupon_1"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "👑オサムB級グルメ王👑",
+   "href": "https://note.com/e199083e"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー中",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "インディ中西　【人生デザインガイド】 心の仕組み活用し可能性の扉を開きます！ ",
+   "href": "https://note.com/indy123"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "静かな設計者",
+   "href": "https://note.com/bright_eagle7288"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー中",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "ヒコリバ｜Hikkone・Revalue｜ヒッコネー・リバリュー",
+   "href": "https://note.com/re_value360"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "大薮 俊一 🎈 70代現役コンサルタント",
+   "href": "https://note.com/shunichi_ohyabu"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "えり｜元看護師｜育児しながら起業準備中",
+   "href": "https://note.com/aipjby"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "エクスカリバー｜テストステロン実践家🔥",
+   "href": "https://note.com/excalibur2025"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
    "href": ""
   }
  ]

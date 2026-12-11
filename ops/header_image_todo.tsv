@@ -185,4 +185,4 @@ DONE	n578b86d1850c	CDO/outputs/note_publisher/thumbnails/2026-11-09_note記事_�
 #   `_verified.txt` の行だけが push され、画像が無いまま公開された＝note 既定サムネ。
 #   画像は `git add -f` で入れたので、この行で後付けできる。R54 を新設して再発を止めた。
 DONE	n95346e814311	CDO/outputs/note_publisher/thumbnails/2026-11-26_note記事_白子の昆布焼き_昆布が焼く面と皿を兼ねている.jpg
-n0d7f17843c1b	CDO/outputs/note_publisher/thumbnails/2026-07-30_note記事_早期退職_今日で会社を辞めた.jpg
+DONE	n0d7f17843c1b	CDO/outputs/note_publisher/thumbnails/2026-07-30_note記事_早期退職_今日で会社を辞めた.jpg
