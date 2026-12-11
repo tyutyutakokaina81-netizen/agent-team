@@ -3439,7 +3439,7 @@ JP_QUERY = [
     # ---- マルチグリドル（12-16 暮らし・道具／オーナー指定） ----
     #   芯＝丸くて浅い黒い板。**丸い浅いグリドル／鉄板で肉や野菜を焼いている**。
     #   却下注意：商品ロゴ・ブランド名が読める／人の顔／四角いホットプレート。
-    ("マルチグリドル", ["grilled vegetables pan", "skillet cooking meat", "griddle cooking", "teppanyaki at home"]),  # 1巡目はタイの菓子の焼き型、2巡目は古代の青銅の蓋で却下
+    ("マルチグリドル", ["Korean barbecue pan", "Korean BBQ grill plate", "cast iron griddle", "griddle"]),  # 1巡目タイの菓子の焼き型・2巡目古代の青銅の蓋・3巡目皿の鶏肉（道具なし）で却下
     ("富山湾の魚いつからいつまで", ["Toyama crab", "富山 ズワイガニ", "Toyama fish market", "富山 寒ブリ", "富山湾 魚"]),
     ("歳の大市", ["Usu and kine", "餅つき 臼", "Japanese morning market vegetables", "shimekazari"]),  # 1巡目は漆の箱（美術品）で却下／2巡目は候補ゼロ
     # ---- いぶりがっこ（12-15 お取り寄せ67・秋田） ----
