@@ -203,6 +203,28 @@ def main() -> int:
         except Exception as e:
             print(f"PERIOD_RANGE_FAILED: {type(e).__name__}")
 
+        # ★2026-12-11: 流入元（検索／SNS／note内など）を**そのまま写す**（解釈はしない）。
+        #   CAO 調査＝2026-09-08 の改修で流入元が画面に出るようになったが、一度も記録していなかった。
+        #   画面の形を確かめていないので、まず「流入元」の見出しの後ろの文字を生のまま残し、
+        #   形が分かってから数字に分解する（0件を「流入なし」と読まない＝見出しが無ければ NOT_FOUND）。
+        try:
+            _bd = page.inner_text("body") or ""
+            _i = -1
+            for _kw in ("流入元", "アクセス元", "参照元"):
+                _i = _bd.find(_kw)
+                if _i >= 0:
+                    break
+            _snip = _bd[_i:_i + 800] if _i >= 0 else ""
+            print("REFERRER: " + ("見出しあり・生の文字を保存" if _snip else "NOT_FOUND（画面に流入元の見出しが無い）"))
+            if GO:
+                import datetime as _dt2
+                _rf = ROOT / "ops" / "note_referrer_raw.tsv"
+                with _rf.open("a", encoding="utf-8") as _f:
+                    _f.write(f"{_dt2.date.today()}\t{'FOUND' if _snip else 'NOT_FOUND'}\t"
+                             + _snip.replace("\t", " ").replace("\n", " | ") + "\n")
+        except Exception as e:
+            print(f"REFERRER_FAILED: {type(e).__name__}")
+
         # ★2026-12-03: **記事の表が一度も取れていなかった原因に手を入れる。**
         #   保存した画面（ops/logs/note_stats_dump.json・11-13）を読むと、
         #   ①概要の数字が全部「-」のまま ②「記事／メンバーシップ／マガジン」の見出しと
