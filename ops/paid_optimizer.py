@@ -50,6 +50,8 @@ random.seed(int(date.today().strftime("%Y%m%d")))   # 同じ日に何度回し�
 
 
 # ---------- 読み込み ----------
+PRICE_YEN = 300   # 有料テストの価格（固定）。売上(円)→購入数の換算に使う
+
 def read_tsv(path: Path) -> tuple[list[str], list[list[str]], list[str]]:
     """(header, rows, comment_lines)。# で始まる行は comment として保持する。"""
     if not path.exists():
@@ -76,7 +78,11 @@ def stats() -> dict[str, dict]:
         def n(k):
             v = (d.get(k) or "").replace(",", "")
             return int(v) if v.isdigit() else None
-        out[d.get("note_id", "")] = {"pv": n("pv"), "imp": n("imp"), "sales": n("sales"),
+        # ★2026-12-12: ダッシュボードの『売上』は**円**。購入数に直す（¥300固定＝300円で1冊）。
+        #   円のまま使うと、1冊売れただけで『300冊』として配分が壊れる。
+        yen = n("sales")
+        cnt = (yen // PRICE_YEN) if yen is not None else None
+        out[d.get("note_id", "")] = {"pv": n("pv"), "imp": n("imp"), "sales": cnt, "sales_yen": yen,
                                      "title": d.get("title", "")}
     return out
 

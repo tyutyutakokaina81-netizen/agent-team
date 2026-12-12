@@ -203,6 +203,27 @@ def main() -> int:
         except Exception as e:
             print(f"PERIOD_RANGE_FAILED: {type(e).__name__}")
 
+        # ★2026-12-12: **アカウント全体の売上（画面上部の合計）を毎朝残す。**
+        #   記事ごとの売上の列は数のセルが欠けると読めない（12-12 に題名の数字を売上として読んだ）。
+        #   上部の合計は『売上 / - / 円』『売上 / 300 / 円』の形で確実に出ている（dump で確認）。
+        #   『-』は 0 円（まだ売上が無い）。期間は PERIOD_RANGE と同じ画面の期間。
+        try:
+            _bd2 = page.inner_text("body") or ""
+            _ms = re.search(r"売上\s*\n\s*([\d,]+|-)\s*\n\s*円", _bd2)
+            _mr = re.search(r"(20\d{2}/\d{1,2}/\d{1,2})\s*[〜~-]\s*(20\d{2}/\d{1,2}/\d{1,2})", _bd2[:800])
+            _yen = None if not _ms else (0 if _ms.group(1) == "-" else int(_ms.group(1).replace(",", "")))
+            print(f"SALES_TOTAL: {_yen if _yen is not None else '読めない'} 円（{_mr.group(1) + '〜' + _mr.group(2) if _mr else '期間不明'}）")
+            if GO and _yen is not None:
+                import datetime as _dt3
+                _sf = ROOT / "ops" / "note_sales_total.tsv"
+                _new = not _sf.exists()
+                with _sf.open("a", encoding="utf-8") as _f:
+                    if _new:
+                        _f.write("date\tperiod\tsales_yen\n")
+                    _f.write(f"{_dt3.date.today()}\t{_mr.group(1) + '〜' + _mr.group(2) if _mr else ''}\t{_yen}\n")
+        except Exception as e:
+            print(f"SALES_TOTAL_FAILED: {type(e).__name__}")
+
         # ★2026-12-11: 流入元（検索／SNS／note内など）を**そのまま写す**（解釈はしない）。
         #   CAO 調査＝2026-09-08 の改修で流入元が画面に出るようになったが、一度も記録していなかった。
         #   画面の形を確かめていないので、まず「流入元」の見出しの後ろの文字を生のまま残し、
@@ -345,20 +366,25 @@ def main() -> int:
                 return ""
             return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
 
-        def _cols(raw: str):
+        # ★2026-12-12: **題名の中の数字を、売上として読んでいた。**
+        #   12-12 朝の表＝『標高…3000mの避暑地図』の売上が 3000、『¥100 saved guide』が 100、
+        #   『3泊4日』の記事が 4。行の文字に題名が含まれていて、数のセルが欠けた行では
+        #   末尾5つに題名の数字が混ざる。→ ①題名を行から消してから数える
+        #   ②数のセルが5つ揃わない行は**全部 None**（推測で埋めない＝0 とも書かない）。
+        def _cols(raw: str, title: str = ""):
+            raw = (raw or "").replace(title or "\0", " ") if title else (raw or "")
             t = re.sub(r"\d{4}\s*[/年-]\s*\d{1,2}\s*[/月-]\s*\d{1,2}\s*日?", " ", raw or "")
             t = re.sub(r"\b20\d{2}\b", " ", t)
             toks = re.findall(r"(?:\d[\d,]*(?:\.\d+)?万?|[-—–ー])", t)
             # 末尾から5つが インプレ/PV/スキ/コメント/売上。足りなければ None で埋める
-            tail = toks[-5:] if len(toks) >= 5 else toks
-            vals = [_num(x) for x in tail]
-            while len(vals) < 5:
-                vals.insert(0, None)
+            if len(toks) < 5:
+                return [None] * 5
+            vals = [_num(x) for x in toks[-5:]]
             return vals  # [imp, pv, like, comment, sales]
 
         recs = []
         for r in rows:
-            imp, pv, like, cmt, sales = _cols(r.get("row") or "")
+            imp, pv, like, cmt, sales = _cols(r.get("row") or "", r.get("title") or "")
             ns = [_num(x) for x in r["nums"]]
             ns = [n for n in ns if n is not None]
             # note のダッシュボードは「ビュー / コメント / スキ」の順で並ぶことが多いが、
