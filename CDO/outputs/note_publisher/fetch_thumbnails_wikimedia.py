@@ -3454,7 +3454,7 @@ JP_QUERY = [
     # ---- 棚田に泊まる（12-17 暮らし・氷見の棚田の協定） ----
     #   芯＝山あいの段々の田んぼ。**棚田の景色（できれば氷見・富山）**。富富富の記事と同じ写真（Nagasaka-rice-terrace(２)）は避ける。
     #   却下注意：人の顔／看板の地区名が主題／他県の有名な棚田が主題（白米千枚田など）。
-    ("棚田に泊まる", ["Himi rice terraces", "氷見 棚田", "rice terraces Toyama", "棚田 富山", "terraced rice fields Japan"]),
+    ("棚田に泊まる", ["terraced rice fields Japan", "rice terraces Japan", "棚田 稲", "terraced paddy fields"]),  # 1巡目は地区名の石碑で却下（A4）
     ("喜多方ラーメン", ["Kitakata ramen", "喜多方ラーメン", "Kitakata", "喜多方 ラーメン"]),
     ("香箱がに", ["Kobako crab", "香箱ガニ", "female snow crab", "セイコガニ", "snow crab Japan"]),
     ("高岡と氷見を電車とICOCAで回る", ["Himi Line", "氷見線", "Manyosen", "万葉線", "JR Himi Line train"]),
