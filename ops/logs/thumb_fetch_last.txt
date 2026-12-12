@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-12T13:49:58Z UTC / 成功: 1 / 失敗: 65
+# 最終実行: 2026-12-12T13:52:26Z UTC / 成功: 0 / 失敗: 65
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-07-12_note記事_砺波のチューリップ… は写真待ち。自動取得しない
   skip(await_photo): 2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ… は写真待ち。自動取得しない
@@ -102,7 +102,7 @@
   ✗ 2026-08-05_note記事_蚊帳_緑の中で眠る夜  (tried ['蚊帳']): RuntimeError — 候補なし（query='蚊帳'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'badname': 1, 'badname_why': ['museum←Beauty Coming Out from Mosquito Net-by S'], 
   ✗ 2026-08-06_note記事_夏休みの宿題_最終日の攻防  (tried ['朝顔', 'morning glory flower', 'ドリル 学習']): RuntimeError — 候補なし（query='ドリル 学習'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
   ✗ 2026-08-07_note記事_夏のプール_塩素の匂いと唇の紫  (tried ['プール']): RuntimeError — 候補なし（query='プール'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 9, 'too_small': 2, 'nonjp': 1, 'jp_first': 0}
-  ✗ 2026-08-08_note記事_夏の昼寝_畳の上のうたた寝  (tried ['昼寝', 'うたた寝']): RuntimeError — 候補なし（query='うたた寝'） diag={'pages': 11, 'img': 4, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.
+  ✗ 2026-08-08_note記事_夏の昼寝_畳の上のうたた寝  (tried ['昼寝', 'うたた寝']): RuntimeError — 候補なし（query='うたた寝'） diag={'pages': 4, 'img': 4, 'nonphoto': 1, 'too_tall': 2, 'rejected': 1, 'jp_first': 0}
   ✗ 2026-08-08_note記事_夏の草むしり_抜いても抜いても  (tried ['雑草', '軍手', '草取り鎌']): RuntimeError — 候補なし（query='草取り鎌'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
   ✗ 2026-08-08_note記事_田んぼの夏_緑の波とカエルの声  (tried ['田んぼ']): RuntimeError — 候補なし（query='田んぼ'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 1, 'nonjp': 11, 'jp_first': 0}
   ✗ 2026-08-09_note記事_日焼け_跡がくっきり残る夏  (tried ['夏 日差し', '強い日差し', '真夏 太陽']): RuntimeError — 候補なし（query='真夏 太陽'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/ogg': 1}, 'jp_first': 0}
@@ -123,12 +123,12 @@
   ✗ 2026-08-16_note記事_帰省_お盆に実家へ帰る  (tried ['夏祭り']): RuntimeError — 候補なし（query='夏祭り'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 3, 'too_small': 1, 'rejected': 3, 'too_tall': 2, 'jp_first': 3, 'place_in_name': 3}
   ✗ 2026-08-17_note記事_ラジオ体操_夏休みの朝の広場  (tried ['ラジオ体操カード', 'ラジオ体操 スタンプ', 'ラジオ体操', '体操 出席カード']): RuntimeError — 候補なし（query='体操 出席カード'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
   ✗ 2026-08-17_note記事_入道雲と夕立_山の上に立つ白  (tried ['入道雲']): RuntimeError — 候補なし（query='入道雲'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nojp_hint': 11, 'too_tall': 1, 'jp_first': 0}
-  ✗ 2026-08-30_note記事_二百十日_稲の実る頃に来る風への備え  (tried ['稲穂', '水田 稲穂', '田んぼ 稲', '稲 実り']): RuntimeError — 候補なし（query='稲 実り'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
+  ✗ 2026-08-30_note記事_二百十日_稲の実る頃に来る風への備え  (tried ['稲穂', '水田 稲穂', '田んぼ 稲', '稲 実り']): RuntimeError — 候補なし（query='稲 実り'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.'
   ✗ 2026-08-30_note記事_富山の新米_秋いちばんの一杯  (tried ['白米']): RuntimeError — 候補なし（query='白米'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'nonjp': 1, 'nojp_hint': 4, 'too_small': 4, 'too_tall': 2, 'jp_first': 0, 'rejected_md5': 1}
   skip(place): 2026-09-05_note記事_共働き_富山で共働きが多… は「富山」を名乗る記事。土地名を含まないクエリ ['日本 住宅地', '郊外 住宅 日本', 'detached house japan', '一戸建て 住宅'] は使わない
   ✗ 2026-09-05_note記事_共働き_富山で共働きが多いわけ  (「富山」を名乗る記事なのに土地名入りのクエリが無い → JP_QUERY に「富山」入りの語を足すこと)
-  ✗ 2026-09-06_note記事_獅子舞_富山の秋は笛と太鼓で始まる  (tried ['富山 獅子舞', '百足獅子', '越中 獅子舞', '獅子舞 富山県']): RuntimeError — 候補なし（query='獅子舞 富山県'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
-  ✗ 2026-09-07_note記事_栗ご飯_甘くしない栗の食べ方  (tried ['栗ご飯', '栗飯', 'むき栗', 'いがぐり']): RuntimeError — 候補なし（query='いがぐり'） diag={'pages': 1, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'application/pdf': 1}, 'jp_first': 0}
+  ✗ 2026-09-06_note記事_獅子舞_富山の秋は笛と太鼓で始まる  (tried ['富山 獅子舞', '百足獅子', '越中 獅子舞', '獅子舞 富山県']): RuntimeError — 候補なし（query='獅子舞 富山県'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again late
+  ✗ 2026-09-07_note記事_栗ご飯_甘くしない栗の食べ方  (tried ['栗ご飯', '栗飯', 'むき栗', 'いがぐり']): RuntimeError — 候補なし（query='いがぐり'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.'
   ✗ 2026-09-21_note記事_ざくろ_実が生っているのに誰も採らない木  (tried ['ザクロ 木', 'ザクロ 実 枝', 'ザクロ 果実', '柘榴']): RuntimeError — 候補なし（query='柘榴'） diag={'pages': 12, 'img': 12, 'nonphoto': 1, 'nojp_hint': 11, 'jp_first': 0}
   ✗ 2026-09-27_note記事_渡り鳥_いなくなったほうに先に気づく  (tried ['田んぼ 鳥', '水田 鳥', '刈田 鳥', '渡り鳥']): RuntimeError — 候補なし（query='渡り鳥'） diag={'pages': 12, 'img': 12, 'nonphoto': 0, 'too_small': 2, 'nojp_hint': 8, 'too_tall': 2, 'jp_first': 0}
   ✗ 2026-10-16_note記事_灯油を買う_燃料を自分で運ぶ暖房  (tried ['灯油', 'ポリタンク', '灯油 ポリタンク', '灯油 容器']): RuntimeError — 候補なし（query='灯油 容器'） diag={'pages': 1, 'img': 1, 'nonphoto': 0, 'nojp_hint': 1, 'jp_first': 0}
