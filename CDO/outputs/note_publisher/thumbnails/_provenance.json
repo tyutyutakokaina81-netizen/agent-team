@@ -4250,5 +4250,14 @@
 "file": "owner photo (2026-12-12)",
 "license": "owner own work",
 "note": "オーナーが庭で撮った写真。七輪（炭火）の上にマルチグリドルを載せ、鶏もも肉を焼いている。顔・ロゴなし。1600px に縮小・メタデータ（位置情報含む）除去。クレジット表示は不要"
+},
+"2026-12-16_note記事_香箱がに_メスのカニは年が明ける前に漁が終わる": {
+"author": "pelican from Tokyo, Japan",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Kobako_Crab_(23789370165).jpg",
+"file": "File:Kobako Crab (23789370165).jpg",
+"license": "CC BY-SA 2.0",
+"query": "Kobako crab",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kobako_Crab_%2823789370165%29.jpg/1280px-Kobako_Crab_%2823789370165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
