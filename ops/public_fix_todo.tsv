@@ -4,7 +4,8 @@
 note_id	url	title
 DONE	n951e3262b23c	https://note.com/safe_canna441/n/n951e3262b23c	ひまわり — 太陽を、追う夏の花
 DONE	n0a3125a83e82	https://note.com/safe_canna441/n/n0a3125a83e82	富山では「きのどくな」がありがとうになる。
-n1bbb920a0ee7	https://note.com/safe_canna441/n/n1bbb920a0ee7	冷やしトマト — 丸ごと冷やして、切るだけの夏
+DONE	n1bbb920a0ee7	https://note.com/safe_canna441/n/n1bbb920a0ee7	冷やしトマト — 丸ごと冷やして、切るだけの夏
+# ↑ 2026-12-12: 旧ID。冷やしトマトは新ID n2ae9e8adcb9e で PUBLIC（public_status.tsv）。旧IDの編集画面は空＝再公開の対象外として DONE にした
 
 # ★★2026-12-07 追加 — 12-06 朝の便で 37本目から先が公開されなかった分（14本）
 # 原因: 1回の実行で45本を続けて流したところ、**37本目以降がすべて読者に見えていない**。
