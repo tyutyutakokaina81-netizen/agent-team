@@ -17274,3 +17274,65 @@ Call log:
   未公開: https://note.com/safe_canna441/n/nb6ce721c9988  ← registryは公開済みとしているが note 上は下書き
   未公開: https://note.com/safe_canna441/n/n53bf1693299b  ← registryは公開済みとしているが note 上は下書き
 posted: ops/outbox/2026-12-13_004_cowork_code.yaml  id=2026-12-13_004
+[main 8dc016bf] cowork auto: publish 0/0 paid=0/0 thumb_fail=0 (2026-12-13_080004)
+ 5 files changed, 460 insertions(+)
+ create mode 100644 ops/logs/publish_2026-12-13_080004.log
+ create mode 100644 ops/outbox/2026-12-13_004_cowork_code.yaml
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+done. published=0 failed=0 paid=0/0 thumb_fail=0  log=ops/logs/publish_2026-12-13_080004.log
+
+=== 売る導線(sell_flow)が未完のため続けて実行します ===
+=== sell_flow 2026-12-13_080407 (branch=main) ===
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+⚠️ pull失敗→origin/mainへ強制同期
+fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team.git/': Could not resolve host: github.com
+
+※ 8/19の事故で本文7文字の有料note3本が¥300で公開されたままなら、先に下げてください:
+    bash ops/finish_pending.sh --go
+
+=== ① 有料note(¥500)を公開 ===
+✅ 入口記事のURLは差し込み済みです。①②をとばします。
+   差し込み済みURL: （見つかりません・手で確認してください）
+
+✗ 有料noteのURLが取れませんでした。**入口記事は公開しません**（行き先の無いリンクを出さないため）。
+  noteの管理画面で公開されているか見て、URLが分かったら:
+    bash ops/sell_flow.sh --go --paid-url <そのURL>
+⚠️ sell_flow が途中で止まりました（上のログに理由）
+- 公開中の有料テスト: 2本／売上の合計（画面の数字）: 0
+- 次に書く型: **英語の旅行者向けの実用リスト**（まだ1回しか試していない型を先に試す（各型2回ずつ））
+
+## 今朝の配分
+- 案内: 富山湾の魚、いつからいつまで：冬から春の解禁日と… 売上0・PV0・重み0.29 → 8本に登録
+- 案内: この冬の富山・高岡・氷見：冬に閉まる場所、冬だけ… 売上0・PV4・重み0.08 → 2本に登録
+
+=== 有料note導線の差し込み（済 63 本／今回 10 本まで）===
+🚦 モード: 本番（保存する） ／ 対象 10 本
+🌐 本物のGoogle Chrome を使用しています
+--- [1/10] 富山の台所の、いちばん安い贅沢。— 魚の「アラ」の手に入れ方
+    ok:更新した
+--- [2/10] 丸のままの魚が、氷の上に並んでいる
+    ok:更新した
+--- [3/10] 切らずに、引いて細くする。— 氷見の手延べうどん
+    ok:更新した
+--- [4/10] 氷見：港町の朝5時から始まる海のリズム
+    ok:更新した
+--- [5/10] 秋刀魚：日本の秋の魚。ただし富山では、少し事情が違う
+    ok:更新した
+--- [6/10] 麻辣湯：金沢、富山と来て、この冬は高岡に店ができる
+    ok:更新した
+--- [7/10] 除雪車：朝には、道が片付いている
+    ok:更新した
+--- [8/10] 冬囲い：降る前に、縄で縛る
+    ok:更新した
+--- [9/10] 霰：雪より先に、白い粒が跳ねる
+    ok:更新した
+--- [10/10] 高岡城の許可状：将軍の手紙が、京都の古美術店から出てきた
+    ok:更新した
+
+=== 結果: 更新 10 / スキップ 0 / 失敗 0 ===
+posted: ops/outbox/2026-12-13_005_cowork_code.yaml  id=2026-12-13_005
