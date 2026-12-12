@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/madam8001/n/n159692b98634",
+ "url": "https://note.com/jolly_gecko5151/n/n6adf08f9caf6",
  "buttons": [
   {
    "tag": "button",
@@ -58,8 +58,8 @@
   },
   {
    "tag": "button",
-   "txt": "29",
-   "aria": "29スキ この記事にスキをつけたユーザーを見る",
+   "txt": "21",
+   "aria": "21スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -76,14 +76,26 @@
   },
   {
    "tag": "button",
+   "txt": "チップで応援する",
+   "aria": "",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
+   "txt": "タグを もっとみる",
+   "aria": "",
+   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
+  },
+  {
+   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
-   "txt": "29",
-   "aria": "29スキ この記事にスキをつけたユーザーを見る",
+   "txt": "21",
+   "aria": "21スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -148,8 +160,8 @@
   },
   {
    "tag": "button",
-   "txt": "29",
-   "aria": "29スキ この記事にスキをつけたユーザーを見る",
+   "txt": "21",
+   "aria": "21スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -196,8 +208,8 @@
   },
   {
    "tag": "button",
-   "txt": "29",
-   "aria": "29スキ この記事にスキをつけたユーザーを見る",
+   "txt": "21",
+   "aria": "21スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
