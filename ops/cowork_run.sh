@@ -425,6 +425,9 @@ _pf_ok=0; _pf_ng=0
 for _nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv 2>/dev/null | cut -f1 | head -5); do
   _pf_o="$(_limit 240 "$PYBIN" CDO/outputs/note_publisher/_cowork_publish_draft.py "$_nid" --go 2>&1)"
   echo "$_pf_o" | tail -3
+  # ★2026-12-12: 既に読者に見えている記事は DONE にする（残すと毎朝5枠を食い続ける）。
+  #   『投稿するを押した』だけの記事は、翌朝の確認で『既に読者に見えている』と出てから DONE になる。
+  if echo "$_pf_o" | grep -q '既に読者に見えている'; then sed -i.bak "s/^${_nid}	/DONE	${_nid}	/" ops/public_fix_todo.tsv && rm -f ops/public_fix_todo.tsv.bak; fi
   if echo "$_pf_o" | grep -qE '投稿するを押した|既に読者に見えている'; then _pf_ok=$((_pf_ok+1)); else _pf_ng=$((_pf_ng+1)); fi
 done
 echo "公開漏れ: 公開/確認 ${_pf_ok} 本・未処理 ${_pf_ng} 本"
