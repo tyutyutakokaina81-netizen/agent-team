@@ -3439,6 +3439,10 @@ JP_QUERY = [
     # ---- マルチグリドル（12-16 暮らし・道具／オーナー指定） ----
     #   芯＝丸くて浅い黒い板。**丸い浅いグリドル／鉄板で肉や野菜を焼いている**。
     #   却下注意：商品ロゴ・ブランド名が読める／人の顔／四角いホットプレート。
+    # ---- 富富富（12-15 食・富山の米の品種） ----
+    #   芯＝暑さに強い米・田んぼが増えた。**炊いた白いご飯／実った稲穂／黄金色の田んぼ**。
+    #   却下注意：米袋のラベル（商品名・産地表示が読める）／人の顔／他の品種名が主題の看板。
+    ("富富富", ["cooked white rice bowl", "rice ears ripening", "Japanese rice paddy autumn", "炊きたて ご飯"]),
     ("マルチグリドル", ["Korean barbecue pan", "Korean BBQ grill plate", "cast iron griddle", "griddle"]),  # 1巡目タイの菓子の焼き型・2巡目古代の青銅の蓋・3巡目皿の鶏肉（道具なし）で却下
     ("富山湾の魚いつからいつまで", ["Toyama crab", "富山 ズワイガニ", "Toyama fish market", "富山 寒ブリ", "富山湾 魚"]),
     ("歳の大市", ["Usu and kine", "餅つき 臼", "Japanese morning market vegetables", "shimekazari"]),  # 1巡目は漆の箱（美術品）で却下／2巡目は候補ゼロ
