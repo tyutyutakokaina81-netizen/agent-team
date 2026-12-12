@@ -48,7 +48,7 @@ Every item in the paid list is written at this level of detail.
 
 Payment: note accepts PayPal; credit cards issued outside Japan sometimes fail, so PayPal is the safer choice from overseas.
 
-［写真1］
+（見出し画像：Himi Line (15081182195).jpg ／ 撮影 foooomio ／ CC BY 2.0（https://creativecommons.org/licenses/by/2.0/） ／ 出典 https://commons.wikimedia.org/wiki/File:Himi_Line_(15081182195).jpg）
 
 ■ The full list starts here
 
@@ -197,7 +197,7 @@ I will correct this list as I learn more.
 - ✅ 移管計画＝2029年4月ごろめど・新型車両（24両置換＋10両増備）・高岡駅で直通・約60本/日（現行 城端42・氷見36）・昼30分間隔（https://trafficnews.jp/post/130004 ほか）。
 - ✅ 富山空港の愛称＝2026-07-08（既公開記事『富山高山すし空港』と同じ出典）。
 - A4: 住所・個人名なし。駅名は乗り継げる区間の境目を示すためだけに使った。A5: 誇張なし・星印なし。
-- 見出し画像：（取得後に記入）
+- 見出し画像：1巡目採用＝`File:Himi Line (15081182195).jpg`／撮影 foooomio／CC BY 2.0／語 `Himi Line`。防潮堤沿いを走る氷見線の線路と勾配標（10）。列車は写っていない。顔・広告・文字（勾配の数字以外）なし。本文の『海沿いの線』と合う。
 
 ## 販売設定メモ（公開前）
 ```
