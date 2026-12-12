@@ -17336,3 +17336,80 @@ fatal: unable to access 'https://github.com/tyutyutakokaina81-netizen/agent-team
 
 === 結果: 更新 10 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-13_005_cowork_code.yaml  id=2026-12-13_005
+[main ac5a04aa] cowork: paid-footer insertion pass (2026-12-13_080004)
+ 8 files changed, 239 insertions(+), 13 deletions(-)
+ create mode 100644 ops/logs/sell_2026-12-13_080407.log
+ create mode 100644 ops/outbox/2026-12-13_005_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   7f9774e0..ac5a04aa  main -> main
+
+=== コメントに自動返信する ===
+新しく返すものは無い
+  ✗ 返信先のコメントが API で見つからない（消された／別記事）。飛ばす
+
+== 投稿 0件（2026-12-13）==
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+🌐 本物のGoogle Chrome を使用しています
+  ● 棚田に泊まる：氷見の山あいで、電気と水を自分でまかなう宿: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  - 新聞紙を広げて、カニを食べる：スーパーで二杯買った夜: スキ0件か、ボタンが無い
+  - 冬のカニ：オスは三月まで、メスは年が明ける前に漁が終わる: スキ0件か、ボタンが無い
+  - 喜多方ラーメン：発祥の店が、去年の秋に百一年で閉じた（お: スキ0件か、ボタンが無い
+  - マルチグリドル：フライパンと鉄板のあいだの、丸くて浅い板: スキ0件か、ボタンが無い
+  ● 富富富：富山の米の品種に、今年、田んぼが五百七十ヘクター: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "fit_pony7497",
+  "title": "#高岡フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-13 182フォロワー / 今回フォローできた 9人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      293     12    5  塩鮭：切り身で買って、一切れずつ焼く
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+■ na12011d2ac04 「ぶり大根：魚は変わらず、大根だけが変わる」 ログアウトで 200
+  既に読者に見えている。何もしない
+  投稿するを押した。最終URL: https://editor.note.com/notes/n53bf1693299b/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n53bf1693299b
+  投稿するを押した。最終URL: https://editor.note.com/notes/nb6ce721c9988/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/nb6ce721c9988
+  投稿するを押した。最終URL: https://editor.note.com/notes/n358758c659e3/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n358758c659e3
+  投稿するを押した。最終URL: https://editor.note.com/notes/n5021e714b6cb/publish/
+結果: ログアウトで 200 → PUBLISHED
+  https://note.com/safe_canna441/n/n5021e714b6cb
+公開漏れ: 公開/確認 5 本・未処理 0 本
+=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）===
+直し方: note で下書きを開いて公開する（code からはできない＝A1）
+（意図して下書きにしている 2本は数えていない＝ops/intentional_drafts.tsv）
+  - n0443f87ce4df 氷見牛は、地元でもめったに食べられない。 … 氷見牛の重複（3本あるうちの1本）。下書きへ戻した
+  - nc7a3522ade60 氷見牛は、里山で育つ知る人ぞ知る牛だ。 … 氷見牛の重複（3本あるうちの1本）。2026-10-22 に下書きへ戻した
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-13_081817.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-13_081817.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-13 08:18）
+ログ: ops/logs/backfill_tags_2026-12-13_081826.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-13_006_cowork_code.yaml  id=2026-12-13_006
