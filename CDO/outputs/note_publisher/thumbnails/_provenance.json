@@ -1221,15 +1221,6 @@
   "query": "傘立て",
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/%E5%82%98%E7%AB%8B%E3%81%A6_%286338604238%29.jpg/1280px-%E5%82%98%E7%AB%8B%E3%81%A6_%286338604238%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
- "2026-07-28_note記事_富山弁きときと_言葉でわかる富山": {
-  "author": "kiwa dokokano",
-  "backend": "wikimedia",
-  "descpage": "https://commons.wikimedia.org/wiki/File:Yatsuomachi_Matsubara,_Toyama,_Toyama_Prefecture_939-2367,_Japan_-_panoramio.jpg",
-  "file": "File:Yatsuomachi Matsubara, Toyama, Toyama Prefecture 939-2367, Japan - panoramio.jpg",
-  "license": "CC BY-SA 3.0",
-  "query": "富山県",
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Yatsuomachi_Matsubara%2C_Toyama%2C_Toyama_Prefecture_939-2367%2C_Japan_-_panoramio.jpg/1280px-Yatsuomachi_Matsubara%2C_Toyama%2C_Toyama_Prefecture_939-2367%2C_Japan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
- },
  "2026-07-29_note記事_じゃがいも料理_常備のいちばん": {
   "backend": "unknown",
   "match": "failed",
@@ -1364,15 +1355,6 @@
    "japanese sushi"
   ],
   "tried": 3
- },
- "2026-07-31_note記事_お盆_家族が帰ってくる夏": {
-  "author": "蛇使いの工藤",
-  "backend": "wikimedia",
-  "descpage": "https://commons.wikimedia.org/wiki/File:%E6%BB%9D%E9%87%8E%E5%A4%8F%E7%A5%AD%E3%82%8AP8280228.jpg",
-  "file": "File:滝野夏祭りP8280228.jpg",
-  "license": "CC BY-SA 3.0",
-  "query": "夏祭り",
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E6%BB%9D%E9%87%8E%E5%A4%8F%E7%A5%AD%E3%82%8AP8280228.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "2026-07-31_note記事_ところてん_夏のするりと涼しいおやつ": {
   "backend": "unknown",

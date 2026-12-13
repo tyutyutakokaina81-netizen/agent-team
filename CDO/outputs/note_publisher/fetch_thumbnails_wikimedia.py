@@ -3503,6 +3503,16 @@ def jp_query_for(title: str, stem: str):
     Commonsが0件を返し、Actionを3回回す羽目になった。code は A1 でクエリを事前検証できないので、
     **候補を複数持たせて外れたら次を試す**のが唯一の構造的な解。
     """
+    # ★2026-12-13 総点検（オーナー「見出し画像の無い記事も直して」）: 記事ごとの検索語を別ファイルで持つ。
+    #   JP_QUERY は題材名のキーで引くので、同じ題材名の記事（富山弁が3本など）を別々の語で引けなかった。
+    #   ここに stem があれば、それを最優先する（キーの長さ比べより強い）。
+    try:
+        _sq = json.loads((Path(__file__).resolve().parent / "thumbnails" / "_stem_queries.json")
+                         .read_text(encoding="utf-8"))
+        if stem in _sq and _sq[stem].get("queries"):
+            return _sq[stem]["queries"]
+    except (OSError, ValueError):
+        pass
     hay = title + " " + stem
     # ★2026-10-02: 従来は **リストの先頭から順に見て最初に当たったキー**を使っていた。
     #   「そば屋のカレーが箱で届く」という記事で、先に並んでいた「そば」が当たり、
@@ -4520,6 +4530,10 @@ def main() -> None:
                if NO_AUTO_FILE.exists() else []) if ln.strip() and not ln.strip().startswith('#')}
     await_photo = {ln.strip() for ln in (AWAIT_PHOTO_FILE.read_text(encoding='utf-8').splitlines()
                    if AWAIT_PHOTO_FILE.exists() else []) if ln.strip() and not ln.strip().startswith('#')}
+    try:
+        _STEM_RETRY = set(json.loads((THUMB_DIR / "_stem_queries.json").read_text(encoding="utf-8")))
+    except (OSError, ValueError):
+        _STEM_RETRY = set()
     files = sorted(glob.glob(str(ARTICLES_DIR / "*note記事*.md")))
     # ★2026-12-11: 有料テスト（毎日1本）の有料note にもサムネを付ける。
     #   古い有料note（〜2026-11）はサムネ無しで扱いが決まっているので、2026-12-11 以降だけ足す。
@@ -4547,7 +4561,8 @@ def main() -> None:
                     print(f"  removed rejected thumbnail: {p.stem}")
             except OSError:
                 pass
-        if p.stem in await_photo:   # オーナーの写真待ち＝自動では当たらないと分かった題材
+        # ★2026-12-13: 写真待ちでも、記事ごとの新しい検索語（_stem_queries.json）があれば、もう一度だけ探す。
+        if p.stem in await_photo and p.stem not in _STEM_RETRY:   # オーナーの写真待ち＝自動では当たらないと分かった題材
             print(f"  skip(await_photo): {p.stem[:40]}… は写真待ち。自動取得しない")
             stray = THUMB_DIR / f"{p.stem}.jpg"
             if stray.exists():
