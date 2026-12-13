@@ -54,7 +54,7 @@ _before="$(_selfhash)"
 find .git -name '*.lock' -delete 2>/dev/null || true
 git merge --abort  2>/dev/null || true
 git rebase --abort 2>/dev/null || true
-git pull --rebase origin "$BR" || git pull origin "$BR" || { echo "⚠️ pull失敗→origin/${BR}へ強制同期(Macはミラー)"; git fetch origin "$BR" && git reset --hard "origin/${BR}"; }
+git pull --rebase --autostash origin "$BR" || git pull --no-rebase --autostash origin "$BR" || { echo "⚠️ pull失敗→origin/${BR}へ強制同期(Macはミラー)"; git fetch origin "$BR" && git reset --hard "origin/${BR}"; }
 
 if [ "${COWORK_RUN_REEXEC:-0}" != "1" ] && [ "$(_selfhash)" != "$_before" ]; then
   echo "== このスクリプト自身が pull で更新された → 安全のため再実行します =="
@@ -423,6 +423,16 @@ git add ops/note_stats.tsv 2>/dev/null || true
 # ★2026-12-13 オーナー「過去の記事の価格も変えた方がいいなら修正して」「やり方がわからないので、そっちで実行して」。
 #   ① 公開中の有料記事の価格を paid_next_plan.json の price（初売上まで ¥100）にそろえる（冪等＝そろっていれば何もしない）
 #   ② チップ（旧サポート）の設定の置き場所と状態を読む（読み取りのみ・1日1回）。結果＝ops/logs/tip_probe.txt
+# ★2026-12-13 総点検: R47（反映したはずの編集がライブに無い）の実測が30日止まっていた。
+#   english_live_recheck.tsv を作り直す道具（読み取りのみ・ログアウトAPI）はあるのに、どこからも呼ばれていなかった。
+#   週1回（日曜）だけ回す。
+if [ "$(date +%u)" = "7" ]; then
+  echo "=== 英語要約がライブ本文に入っているかの実測（週1・読み取りのみ）==="
+  _limit 900 python3 ops/check_english_live.py --recheck 2>&1 | tail -5
+  _limit_note "${PIPESTATUS[0]}" "英語のライブ実測" 900
+  git add ops/english_live_recheck.tsv 2>/dev/null || true
+fi
+
 echo "=== 有料記事の価格をそろえる ==="
 _rp_price="$("$PYBIN" -c "import json;print(json.load(open('ops/paid_next_plan.json')).get('price',100))" 2>/dev/null || echo 100)"
 _limit 600 "$PYBIN" CDO/outputs/note_publisher/_cowork_reprice_paid.py --price "${_rp_price}" --go 2>&1 | tee ops/logs/reprice_paid_last.txt
@@ -442,7 +452,7 @@ for _nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv 2>/dev/n
   echo "$_pf_o" | tail -3
   # ★2026-12-12: 既に読者に見えている記事は DONE にする（残すと毎朝5枠を食い続ける）。
   #   『投稿するを押した』だけの記事は、翌朝の確認で『既に読者に見えている』と出てから DONE になる。
-  if echo "$_pf_o" | grep -q '既に読者に見えている'; then sed -i.bak "s/^${_nid}	/DONE	${_nid}	/" ops/public_fix_todo.tsv && rm -f ops/public_fix_todo.tsv.bak; fi
+  if echo "$_pf_o" | grep -qE '既に読者に見えている|→ PUBLISHED'; then sed -i.bak "s/^${_nid}	/DONE	${_nid}	/" ops/public_fix_todo.tsv && rm -f ops/public_fix_todo.tsv.bak; fi
   if echo "$_pf_o" | grep -qE '投稿するを押した|既に読者に見えている'; then _pf_ok=$((_pf_ok+1)); else _pf_ng=$((_pf_ng+1)); fi
 done
 echo "公開漏れ: 公開/確認 ${_pf_ok} 本・未処理 ${_pf_ng} 本"

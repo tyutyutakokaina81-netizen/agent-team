@@ -52,7 +52,7 @@ echo "=== sell_flow ${TS} (branch=${BR}) ==="
 find .git -name '*.lock' -delete 2>/dev/null || true
 git merge --abort 2>/dev/null || true
 git rebase --abort 2>/dev/null || true
-git pull --rebase origin "$BR" || git pull origin "$BR" || \
+git pull --rebase --autostash origin "$BR" || git pull --no-rebase --autostash origin "$BR" || \
   { echo "⚠️ pull失敗→origin/${BR}へ強制同期"; git fetch origin "$BR" && git reset --hard "origin/${BR}"; }
 
 # 記事が手元にあるか（main を reset すると消えるので、ここで必ず確かめる）

@@ -18,7 +18,7 @@ ok=0; ng=0
 for nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv | cut -f1); do
   out="$("$PYBIN" CDO/outputs/note_publisher/_cowork_publish_draft.py "$nid" --go 2>&1)"
   echo "$out" | tail -4
-  if echo "$out" | grep -q '既に読者に見えている'; then
+  if echo "$out" | grep -qE '既に読者に見えている|→ PUBLISHED'; then
     sed -i.bak "s/^${nid}	/DONE	${nid}	/" ops/public_fix_todo.tsv && rm -f ops/public_fix_todo.tsv.bak
   fi
   if echo "$out" | grep -qE '投稿するを押した|既に読者に見えている'; then ok=$((ok+1)); else ng=$((ng+1)); fi
