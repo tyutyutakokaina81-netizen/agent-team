@@ -1,9 +1,9 @@
-# 有料note：Getting around Takaoka and Himi by train and IC card, winter 2026-27｜高岡と氷見を電車とICOCAで回る実用リスト
-<!-- PAYWALL price=300 -->
+# 有料note：高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+<!-- PAYWALL price=100 -->
 <!-- PROMO keywords=電車,鉄道,駅,新幹線,氷見線,城端線,万葉線,路面電車,ICOCA,空港,Takaoka,Himi,train pitch=高岡・氷見を電車とICOCAで回る、この冬の実用リスト（英語と日本語） -->
 
 - **日付**: 2026-12-14（有料テスト 第3回・前倒しで用意＝drafts/paid_hold/ に保留）
-- **価格**: **¥300**（固定）
+- **価格**: **¥100**（2026-12-13 に¥300から変更＝初売上まで¥100。paid_optimizer.py の plan）
 - **題材の型**: 英語の旅行者向けの実用リスト（paid_optimizer.py の plan＝まだ0回の型）
 - **有料ラインの位置**: 無料部分の最終行「■ The full list starts here」の**直後**
 - **選んだ理由**: 北極星（海外読者）に直結する型。WebSearch で、この冬の旅行者に効く新しい事実（2026-03 の ICOCA 導入、2026-08 の大雨運休、これから3年の昼間運休＝代行バスなし）が見つかった。
@@ -13,7 +13,7 @@
 
 ## タイトル
 ```
-Getting around Takaoka and Himi by train and IC card, winter 2026-27｜高岡と氷見を電車とICOCAで回る実用リスト
+高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
 ```
 
 ## 無料部分
@@ -52,7 +52,7 @@ Payment: note accepts PayPal; credit cards issued outside Japan sometimes fail, 
 
 ■ The full list starts here
 
-◆◆ここに有料ライン（¥300）を設定◆◆
+◆◆ここに有料ライン（¥100）を設定◆◆
 ```
 
 ## 有料部分
@@ -201,7 +201,7 @@ I will correct this list as I learn more.
 
 ## 販売設定メモ（公開前）
 ```
-- 有料テスト 第3回（¥300）。台帳＝CAO/research/2026-12-11_有料記事テスト台帳.tsv
+- 有料テスト 第3回（¥100・題名を日本語先頭に変更＝表示から開かれる率を上げるため）。台帳＝CAO/research/2026-12-11_有料記事テスト台帳.tsv
 - **drafts/paid_hold/ に保留**（12-13 夜の有料タスクが paid_queue へ移す＝12-14 朝に公開）。
 - 無料部分 2,339字／有料部分 7,615字（英語全文＋日本語全訳）。
 ```

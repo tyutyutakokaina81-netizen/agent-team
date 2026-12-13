@@ -50,7 +50,7 @@ random.seed(int(date.today().strftime("%Y%m%d")))   # 同じ日に何度回し�
 
 
 # ---------- 読み込み ----------
-PRICE_YEN = 300   # 有料テストの価格（固定）。売上(円)→購入数の換算に使う
+PRICE_YEN = 100   # 売上(円)→購入数の換算（¥100 基準。¥300 混在後は sales_yen を見る）
 
 def read_tsv(path: Path) -> tuple[list[str], list[list[str]], list[str]]:
     """(header, rows, comment_lines)。# で始まる行は comment として保持する。"""
@@ -199,13 +199,13 @@ def allocate(live: list[dict], st: dict) -> list[str]:
     return log
 
 
-# ---------- 2b. 価格の腕（2026-12-13 オーナー「有料記事で収益化したい」） ----------
-# ¥300 の2本が合わせて171PVで売上0円だった。**題材の型を回すだけでは、価格が原因かどうかが分からない**。
-# そこで価格を2本の腕（¥300 / ¥100）にして、片方が十分読まれて0円なら、もう片方を試す。
-# 記事ごとの売上はダッシュボードから取れない（合計だけ＝ops/note_sales_total.tsv）ので、
-# 「どちらの価格で売れたか」は、売れた日の前後にどちらの価格の記事が出ていたかで人が見る。
-PRICES = [300, 100]
-ENOUGH_PV = 150          # この閲覧数を超えて0円なら「その価格では売れていない」とみなす
+# ---------- 2b. 価格（2026-12-13 オーナー「深く分析して適正化」） ----------
+# 実測（ダッシュボード 11/16〜12/13）：有料2本は表示171回・開かれた5回・売上0円。
+# 無料記事も新しいものは1本あたり平均4.2回しか開かれていない（表示→開封 3.7%）。
+# **有料記事が開かれる回数は無料と大差なく、桁が足りない**＝5回開かれて0円は、価格の良し悪しを語れない。
+# 目標は「初売上」（CLAUDE.md）。開かれる回数が少ないうちは、1回あたり買われる確率を上げる側に振る＝¥100。
+# 売れ始めたら ¥300 の回を混ぜて比べる（売上が出るまでは比べる材料が無い）。
+PRICES = [100, 300]
 SALES_TOTAL = ROOT / "ops" / "note_sales_total.tsv"
 
 
@@ -220,26 +220,20 @@ def latest_sales_yen():
 
 
 def plan_price(live: list[dict]) -> tuple[int, str, dict]:
-    pv = {p: 0 for p in PRICES}
-    n = {p: 0 for p in PRICES}
+    pv = {}
     for x in live:
         pr = promo_of(x["md"])[2]
-        pr = pr if pr in pv else min(PRICES, key=lambda q: abs(q - pr))
-        pv[pr] += x["pv"] or 0
-        n[pr] += 1
+        pv.setdefault(pr, {"本数": 0, "PV": 0})
+        pv[pr]["本数"] += 1
+        pv[pr]["PV"] += x["pv"] or 0
     yen = latest_sales_yen()
-    arms = {p: {"本数": n[p], "PV": pv[p]} for p in PRICES}
     if yen:
-        last = promo_of(sorted(live, key=lambda x: x["age"])[0]["md"])[2] if live else 300
-        return last, f"売上が出た（直近28日 {yen}円）。いまの価格 ¥{last} を続け、どの記事が売れたかを note の画面で確かめる", arms
-    for p in PRICES:            # 高い順に、まだ十分読まれていない腕があればそれを続ける
-        if pv[p] < ENOUGH_PV:
-            if p == PRICES[0]:
-                return p, f"¥{p} の閲覧がまだ {pv[p]}PV（{ENOUGH_PV}PV まで続ける）", arms
-            return p, (f"¥{PRICES[0]} は {pv[PRICES[0]]}PV 読まれて売上0円 → ¥{p} を試す"
-                       f"（¥{p} はいま {pv[p]}PV）"), arms
-    return PRICES[-1], (f"どちらの価格も {ENOUGH_PV}PV を超えて売上0円＝**価格では動いていない**。"
-                        "題材（誰が買うか）と、記事にたどり着く経路を見直す番（¥100 のまま続ける）"), arms
+        n100 = pv.get(100, {}).get("本数", 0)
+        n300 = pv.get(300, {}).get("本数", 0)
+        pick = 300 if n300 < n100 else 100
+        return pick, f"売上が出た（直近28日 {yen}円）。¥100 と ¥300 を交互に出して比べる（いま ¥100={n100}本・¥300={n300}本）", pv
+    return 100, ("まだ売上0円。有料記事は1本あたり数回しか開かれない＝開いた人が買う確率を上げる側に振る"
+                 "（初売上が先。売れ始めたら ¥300 と比べる）"), pv
 
 
 # ---------- 3. 次の回の計画 ----------
