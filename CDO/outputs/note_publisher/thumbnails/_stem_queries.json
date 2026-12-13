@@ -598,5 +598,605 @@
    "富山城址公園"
   ],
   "reject": "他の城（高岡城・金沢城など）、人物の顔が主題のものは不可"
+ },
+ "2026-07-28_note記事_富山弁きときと_言葉でわかる富山": {
+  "queries": [
+   "Toyama fish market",
+   "富山 鮮魚",
+   "Toyama Bay fresh fish",
+   "toyama kitokito",
+   "富山湾 魚 朝どれ"
+  ],
+  "reject": "人物の顔・店名看板が主役のもの、干物や加工品は不可"
+ },
+ "2026-08-14_note記事_富山弁_きのどくながありがとう": {
+  "queries": [
+   "Tateyama mountains from Toyama city",
+   "富山 田園 立山連峰",
+   "Toyama Prefecture countryside",
+   "Toyama plain rice field",
+   "富山 散居村"
+  ],
+  "reject": "人物の顔・施設名が主題のもの・富山以外の風景は不可"
+ },
+ "2026-11-22_note記事_長芋_芋なのに生のまま食べる": {
+  "queries": [
+   "Dioscorea polystachya tuber",
+   "nagaimo yam Japan",
+   "Chinese yam root",
+   "長いも",
+   "tororo grated yam Japan"
+  ],
+  "reject": "じゃがいも・里芋・さつまいもなど別の芋は不可"
+ },
+ "2026-11-06_note記事_盛岡冷麺_辛さをあとから足す": {
+  "queries": [
+   "Morioka reimen",
+   "Morioka cold noodles",
+   "盛岡冷麺",
+   "reimen Japan kimchi",
+   "冷麺 キムチ"
+  ],
+  "reject": "店の外観・品書き・商品パッケージ、汁のないビビン麺は不可"
+ },
+ "2026-09-05_note記事_共働き_富山で共働きが多いわけ": {
+  "queries": [
+   "Toyama house",
+   "富山 住宅",
+   "Toyama residential area",
+   "Toyama detached houses rice field",
+   "富山 家並み"
+  ],
+  "reject": "人物の顔・表札・ナンバープレートが読めるものは不可"
+ },
+ "2026-11-26_note記事_山賊焼き_鶏もも肉を一枚のまま揚げる": {
+  "queries": [
+   "Matsumoto sanzokuyaki",
+   "fried chicken thigh whole Japan",
+   "鶏もも 唐揚げ 一枚",
+   "karaage large chicken thigh",
+   "Shinshu fried chicken"
+  ],
+  "reject": "一口大の唐揚げの山盛り・居酒屋の品書きや値札が写るものは不可"
+ },
+ "2026-10-18_note記事_ゴミ出し_曜日で出せるものが決まっている": {
+  "queries": [
+   "garbage collection point Japan",
+   "trash bags street Japan",
+   "ゴミステーション",
+   "ごみ集積所",
+   "garbage sorting bins Japan"
+  ],
+  "reject": "自治体名・町名の入った袋や看板、人物・清掃車の社名が読めるものは不可"
+ },
+ "2026-09-22_note記事_墓参り_年に何度行くかは家によって違う": {
+  "queries": [
+   "Japanese graveyard Obon",
+   "ohaka mairi",
+   "墓地 日本",
+   "Japanese tombstones hillside cemetery",
+   "grave flowers incense Japan"
+  ],
+  "reject": "墓石の家名・寺院名が読めるもの・人物・彼岸花・透かし入りは不可"
+ },
+ "2026-07-30_note記事_夏のトマト_丸かじりの贅沢": {
+  "queries": [
+   "ripe tomatoes on vine",
+   "tomatoes cooling in water",
+   "冷やしトマト",
+   "tomatoes in a basket",
+   "fresh red tomato sliced"
+  ],
+  "reject": "トマトソース料理・缶詰など加工品は不可"
+ },
+ "2026-11-14_note記事_冬囲い_降る前に縄で縛る": {
+  "queries": [
+   "yukigakoi Japan",
+   "yukitsuri Japan",
+   "雪吊り",
+   "straw rope winter protection shrub Japan",
+   "tree wrapped straw winter Japan"
+  ],
+  "reject": "兼六園など特定施設が主題のもの・人物は不可"
+ },
+ "2026-11-06_note記事_ガードレール_向こうが見えるのに通れない": {
+  "queries": [
+   "guardrail road Japan",
+   "guard rail snowy road Japan",
+   "道路 防護柵",
+   "ガードパイプ",
+   "roadside guardrail countryside Japan"
+  ],
+  "reject": "事故現場・地名標識が主役のもの・特定の橋や峠が主題のものは不可"
+ },
+ "2026-10-29_note記事_踏切_道が線路で切れている": {
+  "queries": [
+   "railroad crossing Japan",
+   "level crossing Japan",
+   "Japanese railway crossing gate",
+   "踏切 田舎",
+   "railway crossing barrier rural Japan"
+  ],
+  "reject": "人物の顔・駅名や路線名が主題のもの・ファイル名に町名が入るものは不可"
+ },
+ "2026-09-27_note記事_渡り鳥_いなくなったほうに先に気づく": {
+  "queries": [
+   "swans in rice field Japan",
+   "migratory geese Japan",
+   "白鳥 田んぼ",
+   "greater white-fronted goose Japan",
+   "ハクチョウ 飛来"
+  ],
+  "reject": "人物・動物園や飼育下の鳥は不可"
+ },
+ "2026-08-30_note記事_二百十日_稲の実る頃に来る風への備え": {
+  "queries": [
+   "ripening rice field Japan",
+   "golden rice paddy Japan",
+   "typhoon clouds over rice field",
+   "黄金色 田んぼ",
+   "Oryza sativa ears Japan"
+  ],
+  "reject": "田植え直後の青い田・人物は不可"
+ },
+ "2026-08-17_note記事_入道雲と夕立_山の上に立つ白": {
+  "queries": [
+   "cumulonimbus cloud Japan",
+   "cumulonimbus over mountains",
+   "積乱雲",
+   "summer thunderhead clouds Japan",
+   "夏の雲 山"
+  ],
+  "reject": "雲が主題でない風景・都市の夜景は不可"
+ },
+ "2026-07-10_note記事_福井三国_新保屋のおろしそば": {
+  "queries": [
+   "oroshi soba",
+   "Echizen oroshi soba",
+   "越前おろしそば",
+   "grated daikon soba Fukui",
+   "おろしそば"
+  ],
+  "reject": "大根おろしの乗っていない蕎麦・乾麺・店の外観は不可"
+ },
+ "2026-11-07_note記事_いきなり団子_名前が作る速さを言っている": {
+  "queries": [
+   "ikinari dango",
+   "Kumamoto ikinari dango",
+   "sweet potato bean paste dumpling Japan",
+   "いきなりだご",
+   "熊本 いきなり団子"
+  ],
+  "reject": "商品パッケージ・土産箱・店の外観は不可"
+ },
+ "2026-09-06_note記事_獅子舞_富山の秋は笛と太鼓で始まる": {
+  "queries": [
+   "Japanese lion dance shishimai",
+   "shishimai Japan festival",
+   "獅子頭 祭り",
+   "shishi mask Japan",
+   "Toyama shishimai"
+  ],
+  "reject": "中国の舞獅・人物（特に子ども）の顔が分かるものは不可"
+ },
+ "2026-08-16_note記事_帰省_お盆に実家へ帰る": {
+  "queries": [
+   "rural Japanese house summer",
+   "Japanese countryside house rice field",
+   "田舎の家 夏",
+   "butsudan Japanese home altar",
+   "Obon lantern house Japan"
+  ],
+  "reject": "人物の顔・駅名が主題のもの・祭り会場は不可"
+ },
+ "2026-08-13_note記事_怪談_こわい話で涼む夜": {
+  "queries": [
+   "candle in dark Japanese room",
+   "Japanese house veranda summer night",
+   "mosquito coil Japan",
+   "蚊取り線香",
+   "ロウソク 和室"
+  ],
+  "reject": "流血・幽霊のイラストや絵画・過度に怖い画像・人物は不可"
+ },
+ "2026-07-31_note記事_打ち水_夕方のささやかな涼": {
+  "queries": [
+   "uchimizu",
+   "uchimizu Japan water sprinkling",
+   "wet stone pavement Japan summer",
+   "柄杓 水 打ち水",
+   "hishaku water ladle bucket"
+  ],
+  "reject": "人物の顔・イベント会場の大人数は不可"
+ },
+ "2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ": {
+  "queries": [
+   "temple bell Japan bonsho",
+   "Japanese bronze temple bell",
+   "Takaoka bronze casting",
+   "Takaoka copperware",
+   "鐘つき堂"
+  ],
+  "reject": "他県の有名寺院名が主題のもの・人物は不可"
+ },
+ "2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる": {
+  "queries": [
+   "vertical traffic light Japan",
+   "vertical traffic signal snow Japan",
+   "Japanese traffic signal snow",
+   "縦型信号 雪",
+   "traffic light snowy road Japan"
+  ],
+  "reject": "横に並んだ信号機は不可"
+ },
+ "2026-11-18_note記事_手ぬぐい_端が縫われていない": {
+  "queries": [
+   "tenugui towel",
+   "Japanese cotton hand towel tenugui",
+   "手ぬぐい 染め",
+   "tenugui drying",
+   "日本手ぬぐい"
+  ],
+  "reject": "商品タグ・店名入り・人が巻いていて顔が写るものは不可"
+ },
+ "2026-11-13_note記事_物干し竿_使わない季節のほうが長い": {
+  "queries": [
+   "clothes drying pole Japan",
+   "laundry pole balcony Japan",
+   "monohoshi-zao",
+   "laundry hanging Japanese house",
+   "物干し台"
+  ],
+  "reject": "人物・洗濯機や洗剤の商品・特定の団地が主題のものは不可"
+ },
+ "2026-11-12_note記事_ふすま_壁なのに動かせる": {
+  "queries": [
+   "fusuma Japanese room",
+   "Japanese sliding doors washitsu",
+   "襖",
+   "ふすま 和室",
+   "sliding paper doors Japanese house interior"
+  ],
+  "reject": "寺社・城の襖絵が主題のもの・人物・施設名が読めるものは不可"
+ },
+ "2026-10-31_note記事_芋煮_一人分が無い": {
+  "queries": [
+   "imoni Yamagata",
+   "imoni soup taro",
+   "taro and beef soup Japan",
+   "里芋 牛肉 汁",
+   "imoni pot"
+  ],
+  "reject": "芋煮会の会場写真・人物・のぼりや店の外観は不可"
+ },
+ "2026-10-27_note記事_カーブミラー_角ごとに鏡が立っている": {
+  "queries": [
+   "convex traffic mirror Japan",
+   "road mirror Japan",
+   "traffic mirror intersection Japan",
+   "道路反射鏡",
+   "curve mirror snow Japan"
+  ],
+  "reject": "鏡に人が映るもの・ファイル名に住所が入るもの・店名看板は不可"
+ },
+ "2026-10-19_note記事_部屋干し_冬は外に干せない": {
+  "queries": [
+   "indoor laundry drying Japan",
+   "laundry drying rack indoor",
+   "部屋干し",
+   "室内干し",
+   "clothes hanger clips laundry"
+  ],
+  "reject": "人物・商品パッケージ・個人が特定できる室内は不可"
+ },
+ "2026-08-14_note記事_網戸_風だけを通す夏": {
+  "queries": [
+   "window screen Japan",
+   "insect screen window",
+   "screen door Japanese house",
+   "網戸 窓",
+   "mesh window screen summer"
+  ],
+  "reject": "人物・虫のアップが主題のものは不可"
+ },
+ "2026-08-13_note記事_日傘_持ち歩く日陰": {
+  "queries": [
+   "parasol sun umbrella Japan",
+   "higasa",
+   "日傘 晴れ",
+   "lace parasol",
+   "sun umbrella summer street Japan"
+  ],
+  "reject": "顔が写っているもの・商品タグは不可"
+ },
+ "2026-08-10_note記事_行水_たらいの水を浴びる": {
+  "queries": [
+   "tarai washtub Japan",
+   "Japanese washtub",
+   "metal washtub water",
+   "たらい 水",
+   "wooden wash tub Japan"
+  ],
+  "reject": "人物（特に子ども・裸）が写るものは不可"
+ },
+ "2026-08-09_note記事_麦わら帽子_かぶると夏になる": {
+  "queries": [
+   "straw hat summer",
+   "wide-brimmed straw hat",
+   "mugiwara boshi",
+   "麦藁帽子",
+   "straw hat on bench"
+  ],
+  "reject": "人がかぶっていて顔が写るもの・商品タグは不可"
+ },
+ "2026-08-06_note記事_夏休みの宿題_最終日の攻防": {
+  "queries": [
+   "morning glory potted Japan",
+   "asagao pot school Japan",
+   "summer homework Japan",
+   "絵日記",
+   "朝顔 鉢"
+  ],
+  "reject": "人物・学校名や名前が読めるものは不可"
+ },
+ "2026-08-04_note記事_夏の高校野球_テレビの前の夏": {
+  "queries": [
+   "baseball field summer Japan",
+   "high school baseball field Japan",
+   "baseball diamond Japan",
+   "野球場 夏",
+   "baseball glove and ball"
+  ],
+  "reject": "選手の顔・校名や球場名が主題のものは不可"
+ },
+ "2026-08-02_note記事_FIRE報告_本日FIREしました": {
+  "queries": [
+   "sunrise window Japan",
+   "coffee cup desk morning",
+   "朝 窓辺",
+   "quiet morning room window light",
+   "notebook desk morning"
+  ],
+  "reject": "お金・札束・人物は不可"
+ },
+ "2026-07-31_note記事_お盆_家族が帰ってくる夏": {
+  "queries": [
+   "bon odori yagura lanterns",
+   "Obon lanterns Japan",
+   "盆踊り やぐら",
+   "chochin lanterns summer festival night Japan",
+   "盆提灯"
+  ],
+  "reject": "人物の顔が分かるもの・団体名ののぼりは不可"
+ },
+ "2026-07-12_note記事_黒部峡谷トロッコ": {
+  "queries": [
+   "Kurobe Gorge Railway",
+   "Kurobe Gorge train",
+   "黒部峡谷鉄道",
+   "Kurobe Gorge bridge trolley train",
+   "黒部峡谷 トロッコ電車"
+  ],
+  "reject": "人物の顔・黒部峡谷以外の路線は不可"
+ },
+ "2026-07-11_note記事_みりん干し_氷見の干物": {
+  "queries": [
+   "mirin-boshi",
+   "mirin dried fish Japan",
+   "dried fish himono Japan",
+   "干物 焼き",
+   "焼き魚 みりん干し"
+  ],
+  "reject": "生魚・鮮魚・商品パッケージは不可"
+ },
+ "2026-11-24_note記事_はんこ_署名ではなく押した跡で本人だとする": {
+  "queries": [
+   "hanko seal Japan",
+   "inkan stamp",
+   "Japanese seal stamp red ink",
+   "印章 押印",
+   "seal impression red Japan"
+  ],
+  "reject": "個人名が読める印影・商品パッケージ・値札は不可"
+ },
+ "2026-11-21_note記事_煮しめ_一つの鍋で煮たのに味が別々になる": {
+  "queries": [
+   "nishime",
+   "nishime Japanese simmered vegetables",
+   "osechi nishime",
+   "煮しめ",
+   "simmered root vegetables Japan"
+  ],
+  "reject": "汁物・肉中心の煮込みは不可"
+ },
+ "2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている": {
+  "queries": [
+   "onigiri cross section",
+   "onigiri kombu",
+   "rice ball cut in half Japan",
+   "おにぎり 断面",
+   "昆布 おむすび"
+  ],
+  "reject": "コンビニ包装・人が持っているもの・具の見えないものは不可"
+ },
+ "2026-10-31_note記事_ブロック塀_灰色の壁が道を区切っている": {
+  "queries": [
+   "concrete block wall Japan",
+   "cinder block wall street Japan",
+   "ブロック塀 道",
+   "concrete block fence residential Japan",
+   "コンクリートブロック塀"
+  ],
+  "reject": "表札・住所・ナンバープレート・店名が読めるものは不可"
+ },
+ "2026-10-27_note記事_大学芋_なぜ大学なのかは誰も説明しない": {
+  "queries": [
+   "daigaku imo",
+   "daigaku-imo candied sweet potato",
+   "candied sweet potato Japan",
+   "大学いも",
+   "glazed sweet potato sesame Japan"
+  ],
+  "reject": "商品カップ・パッケージ・売り場や値札は不可"
+ },
+ "2026-10-25_note記事_焼きラーメン_売る場所が料理の形を決めた": {
+  "queries": [
+   "yaki ramen",
+   "yaki ramen Fukuoka",
+   "Hakata yaki ramen",
+   "焼ラーメン",
+   "stir-fried ramen noodles Japan"
+  ],
+  "reject": "汁ありラーメン・うどん・屋台の屋号や客の顔は不可"
+ },
+ "2026-10-21_note記事_畳_床に草を敷いてある": {
+  "queries": [
+   "tatami room Japanese house",
+   "tatami mats",
+   "畳 和室",
+   "tatami floor texture",
+   "igusa tatami Japan"
+  ],
+  "reject": "寺社・旅館・城の大広間が主題のもの・人物・店名は不可"
+ },
+ "2026-10-09_note記事_肉ケーキ_形だけを借りている": {
+  "queries": [
+   "sliced meatloaf",
+   "meatloaf cross section",
+   "meat cake",
+   "ミートローフ",
+   "meatloaf slice plate"
+  ],
+  "reject": "切っていない肉の塊・ハンバーグ弁当は不可"
+ },
+ "2026-08-11_note記事_サンダル_夏はこれ一足": {
+  "queries": [
+   "flip-flops",
+   "beach sandals on sand",
+   "zori sandals summer Japan",
+   "ビーサン",
+   "flip flops pair"
+  ],
+  "reject": "人の顔が写るもの・商品タグは不可"
+ },
+ "2026-08-08_note記事_夏の草むしり_抜いても抜いても": {
+  "queries": [
+   "weeding garden Japan",
+   "pulled weeds pile",
+   "hand weeding tool",
+   "草むしり",
+   "雑草 庭 夏"
+  ],
+  "reject": "人物の顔・除草剤の商品は不可"
+ },
+ "2026-08-07_note記事_夏のプール_塩素の匂いと唇の紫": {
+  "queries": [
+   "empty swimming pool lanes",
+   "outdoor school swimming pool Japan",
+   "プールサイド",
+   "swimming pool water lanes summer",
+   "学校 プール"
+  ],
+  "reject": "水着の人物が写るものは不可"
+ },
+ "2026-08-05_note記事_桃_したたる夏の果物": {
+  "queries": [
+   "peach fruit",
+   "Prunus persica fruit Japan",
+   "white peach Japan",
+   "桃 果実",
+   "peach cut half"
+  ],
+  "reject": "桃の花・缶詰・パッケージは不可"
+ },
+ "2026-08-04_note記事_鮎の塩焼き_夏の川の魚": {
+  "queries": [
+   "grilled ayu salt",
+   "ayu shioyaki",
+   "鮎の塩焼き",
+   "sweetfish grilled skewer",
+   "Plecoglossus altivelis grilled"
+  ],
+  "reject": "生きた鮎・鮎以外の焼き魚は不可"
+ },
+ "2026-07-30_note記事_夏の枝豆と一杯_縁側の晩酌": {
+  "queries": [
+   "edamame beer",
+   "edamame bowl",
+   "boiled edamame",
+   "枝豆 ビール",
+   "green soybean pods salted"
+  ],
+  "reject": "枝豆が写っていないもの・商品パッケージは不可"
+ },
+ "2026-07-29_note記事_夏のきゅうり料理_冷やして食べ切る": {
+  "queries": [
+   "morokyu",
+   "tataki kyuri",
+   "cucumber miso Japan",
+   "もろきゅう",
+   "pickled cucumber Japan asazuke"
+  ],
+  "reject": "瓶詰め・袋入りの商品・人物は不可"
+ },
+ "2026-07-12_note記事_立山雪の大谷": {
+  "queries": [
+   "Tateyama Snow Wall",
+   "Tateyama Kurobe Alpine Route snow wall",
+   "立山 雪の大谷",
+   "Tateyama Murodo snow corridor",
+   "立山 雪の壁"
+  ],
+  "reject": "人物の顔が大きく写るもの・雪のない夏山は不可"
+ },
+ "2026-07-11_note記事_キスとメゴチの天ぷら_夏の富山湾": {
+  "queries": [
+   "富山湾 釣り",
+   "Toyama Bay fishing pier",
+   "Toyama Bay seafood tempura",
+   "富山湾 キス",
+   "Toyama Bay"
+  ],
+  "reject": "海老天中心の天ぷら・人物・店名が読めるものは不可"
+ },
+ "2026-06-01_note記事_細工かまぼこ_結婚式に鯛がついてくる富山": {
+  "queries": [
+   "Toyama kamaboko",
+   "富山 細工かまぼこ",
+   "Toyama decorative kamaboko sea bream",
+   "富山 かまぼこ 鯛",
+   "toyama saiku kamaboko"
+  ],
+  "reject": "商品パッケージ・店頭の値札は不可"
+ },
+ "2026-11-20_note記事_室蘭やきとり_豚肉がやきとりという名前で売られている": {
+  "queries": [
+   "Muroran yakitori",
+   "pork yakitori onion",
+   "室蘭焼き鳥",
+   "pork skewers onion mustard Japan",
+   "豚串 玉ねぎ"
+  ],
+  "reject": "鶏肉とねぎのやきとり・店の外観は不可"
+ },
+ "2026-10-22_note記事_甲府鳥もつ煮_そば屋のもう一皿": {
+  "queries": [
+   "Kofu torimotsu-ni",
+   "torimotsu ni",
+   "鳥もつ煮 甲府",
+   "chicken giblets simmered Japan",
+   "鶏もつ 甘辛煮"
+  ],
+  "reject": "汁に浸かったもつ煮込み・もつ鍋・店ののれんは不可"
+ },
+ "2026-06-19_note記事_海王丸パーク_新湊の帆船": {
+  "queries": [
+   "Kaiwo Maru",
+   "Kaiwo Maru sails",
+   "海王丸",
+   "Kaiwo Maru Imizu",
+   "海王丸 総帆展帆"
+  ],
+  "reject": "日本丸など別の帆船・人物の顔は不可"
  }
 }

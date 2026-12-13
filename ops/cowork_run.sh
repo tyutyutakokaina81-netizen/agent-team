@@ -458,8 +458,10 @@ done
 echo "公開漏れ: 公開/確認 ${_pf_ok} 本・未処理 ${_pf_ng} 本"
 _hi_n="$(grep -v '^#' ops/header_image_todo.tsv 2>/dev/null | grep -v '^DONE' | grep -c '^n' || true)"
 if [ "${_hi_n:-0}" -gt 0 ]; then
-  _hi_out="$(_limit 600 "$PYBIN" CDO/outputs/note_publisher/set_header_image.py 2>&1)"; _rc=$?
-  _limit_note "$_rc" "見出し画像の後付け" 600
+  # ★2026-12-13: 見出し画像の無い公開記事をまとめて直す日がある（100本規模）。1本30秒として上限を伸ばす。
+  _hi_sec=$((600 + _hi_n * 30))
+  _hi_out="$(_limit "$_hi_sec" "$PYBIN" CDO/outputs/note_publisher/set_header_image.py 2>&1)"; _rc=$?
+  _limit_note "$_rc" "見出し画像の後付け" "$_hi_sec"
   echo "$_hi_out" | tail -4
 fi
 
