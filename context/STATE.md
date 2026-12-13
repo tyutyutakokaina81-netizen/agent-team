@@ -11,6 +11,15 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-13(460)（**★オーナー『全般的に修正箇所が必要なところも総点検して』。直したもの：**
+①cowork_run.sh / sell_flow.sh の pull に --autostash（Mac の未コミットのログで毎朝 rebase が失敗していた）。
+②sell_flow（8/20 の¥500導線）が**109日間毎朝『有料noteのURLが取れない』で失敗**していた＝入口記事の placeholder が外れたまま URL が無い。.sell_flow_state に free_published=retired を足して止めた（入口記事は未公開のまま＝オーナー判断待ち）。
+③publish_drafts_now（12-13 12:47）で公開した9本が台帳で GONE のまま＝ログから public_fix_todo を DONE・public_status を PUBLIC に。DONE の判定に『→ PUBLISHED』を足した（cowork_run.sh・publish_drafts_now.sh）。R40 OK。
+④R47 の実測（check_english_live.py --recheck）がどこからも呼ばれていなかった＝毎週日曜に回す。
+⑤クレジット行の note 反映（fix_credits_on_note.sh）は止めた Mac ワーカーが回していた＝毎朝の便で1日3本。
+⑥28日で一番読まれている『家で作る富山ブラック』（66回）と『富山弁』に見出し画像が無かった＝取得して採用（富山ブラックはカレーを切り落としてトリミング）。header_image_todo に積んだ＝明朝の便で後付け。徳島ラーメンは2巡とも却下（卵なし／店名）。
+★残り：見出し画像の無い公開記事 約118本（毎日の取得で約64本が『候補なし』）。古い記事の検索語を作り直す作業が要る（PV の高い順に）。X 自動投稿はキー未投入のまま（R25）。
+
 最終更新: 2026-12-13(459)（**★オーナー『やり方がわからないので、そっちで実行して／過去の記事の価格も変えた方がいいなら修正して』。**
 ★`CDO/outputs/note_publisher/_cowork_reprice_paid.py` を新設し cowork_run.sh（毎朝8時）に接続＝公開中の有料記事を全部数え、paid_next_plan.json の price（¥100）と違うものを /publish/ で価格変更→画面で確認できたときだけ『更新する』→v3 で price と can_read=False を確認（REPRICED／REPRICE_SKIP／REPRICE_ALERT をログに出す＝ops/logs/reprice_paid_last.txt）。対象の見込み＝有料テスト1・2本目（¥300）と 8/20 の『AIに会社を運営させた3か月』（¥500）、ほかに8月の有料があれば。
 ★`_cowork_tip_probe.py` を新設＝チップ（旧サポート）の設定の置き場所と状態を読む（読み取りのみ・ops/logs/tip_probe.txt）。**オンにする処理は、置き場所が分かってから足す**（画面を見ずに押すと別の設定を変える恐れ）。
