@@ -96,6 +96,7 @@ def comment_text_by_id(note_key: str, comment_id: str):
     except Exception as e:
         print(f"  ✗ コメントAPIが引けない: {type(e).__name__} {e}")
         return None
+    comment_id = comment_id[4:] if comment_id.startswith("api_") else comment_id  # ★2026-12-13
     for c in (data.get("data") or []):
         if c.get("key") == comment_id:
             return (_m._rich_text(c.get("comment")) or "").strip() or None
@@ -111,6 +112,7 @@ def creator_replied(note_key: str, comment_id: str):
             data = json.loads(r.read().decode("utf-8"))
     except Exception:
         return None
+    comment_id = comment_id[4:] if comment_id.startswith("api_") else comment_id  # ★2026-12-13
     for c in (data.get("data") or []):
         if c.get("key") == comment_id:
             return bool(c.get("is_creator_replied"))

@@ -28,12 +28,15 @@ echo "=== ③ 写真のクレジット行を末尾に足す（本文は差し替
 python3 ops/build_credit_manifest.py --go
 "$PYBIN" CDO/outputs/note_footer/append_paid_footer.py --apply 2>&1 | grep -E "^---|ok:|skip:|fail:|結果" | tail -200
 
+echo "=== ⑤ コメントへの返信を出す（同じ記事には1日1件まで）==="
+"$PYBIN" CDO/outputs/note_publisher/post_comment_replies.py --go 2>&1 | tail -12
+
 echo "=== ④ チップ設定の読み取り ==="
 "$PYBIN" CDO/outputs/note_publisher/_cowork_tip_probe.py 2>&1 | tail -30
 
 echo "=== 記録を push ==="
 git add -f "$LOG" ops/logs/reprice_paid_last.txt ops/logs/tip_probe.txt 2>/dev/null
-git add ops/header_image_todo.tsv CDO/outputs/note_footer/paid_footer_manifest.json CDO/outputs/note_footer/.append_state.json 2>/dev/null
+git add ops/comments/replies.tsv ops/header_image_todo.tsv CDO/outputs/note_footer/paid_footer_manifest.json CDO/outputs/note_footer/.append_state.json 2>/dev/null
 git commit -q -m "fix_now: 価格・見出し画像・クレジット・チップ設定 (${TS})" 2>/dev/null
 git pull --rebase --autostash -q origin main || true
 git push -q origin HEAD:main && echo "（結果を code に送りました）"

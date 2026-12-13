@@ -177,7 +177,18 @@ def build(lang: str, phrase: str, subject: str, seed: int, own_place: bool) -> s
         pool = EN_OWNPLACE if own_place else EN_THANKS
     else:
         pool = JA_OWNPLACE if own_place else JA_THANKS
-    return pool[seed % len(pool)]
+    s = pool[seed % len(pool)]
+    # ★2026-12-13: 同じ便で同じ文を2件に付けていた（もやしの記事の2件が同文）。使った文は飛ばす。
+    for k in range(len(pool)):
+        cand = pool[(seed + k) % len(pool)]
+        if cand not in _USED:
+            s = cand
+            break
+    _USED.add(s)
+    return s
+
+
+_USED: set = set()
 
 
 def canonical_comment_id(cid: str, article_url: str = "") -> str:
@@ -191,6 +202,10 @@ def canonical_comment_id(cid: str, article_url: str = "") -> str:
       通知側の URL には `?...&c=<コメントのkey>` が付いているので、そこから戻せる。
     """
     cid = (cid or "").strip()
+    # ★2026-12-13: 記事巡回の API 経由だと `api_<key>` で入る。返信先の照合（post_comment_replies）は
+    #   key そのもので探すので、`api_` が付いたままだと**毎回『見つからない』で投稿されなかった**。
+    if cid.startswith("api_"):
+        cid = cid[4:]
     if cid.startswith("ntf_") or not re.fullmatch(r"n[0-9a-f]{12,}", cid):
         m = re.search(r"[?&]c=(n[0-9a-f]{12,})", article_url or "")
         if m:

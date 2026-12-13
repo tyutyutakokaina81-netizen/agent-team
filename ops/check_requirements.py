@@ -1047,7 +1047,23 @@ sw = os.path.join(ROOT, "ops/comments/_sweep.tsv")
 sweep_actual = (sum(1 for _ in open(sw, encoding="utf-8")) - 1) if os.path.exists(sw) else 0
 sweep_note = (f"／過去記事棚卸し {sweep_done}/{sweep_total}" if sweep_total else "") + \
              f"／実巡回 {sweep_actual}本"
-if posted > 0:
+# ★2026-12-13 オーナー「コメントあった記事に返信してますか？」: 投稿済みが1件でもあると OK になり、
+#   **12-13 の2件が READY のまま出ていない**ことに気づけなかった（id の頭の api_ で照合に失敗していた）。
+#   READY のまま2日以上たった返信／照合できない id の形が残っていれば BROKEN にする。
+_r6_stuck = []
+try:
+    import csv as _c6, datetime as _d6
+    for _r in _c6.DictReader(open(os.path.join(ROOT, "ops/comments/replies.tsv"), encoding="utf-8"), delimiter="\t"):
+        if _r.get("status") == "READY":
+            _age = (_d6.date.today() - _d6.date.fromisoformat((_r.get("updated_at") or "")[:10] or "2000-01-01")).days
+            if _age >= 2 or (_r.get("comment_id") or "").startswith(("api_", "ntf_")):
+                _r6_stuck.append(f"{_r.get('comment_id')}（{_age}日）")
+except Exception:
+    pass
+if _r6_stuck:
+    add("R6 コメント返信", "BROKEN", f"**返信が出ていないコメント {len(_r6_stuck)}件**: {' / '.join(_r6_stuck[:4])}"
+        " → post_comment_replies.py のログを見る（id の形・同じ記事は1日1件の制限）")
+elif posted > 0:
     add("R6 コメント返信", "OK", f"投稿済 {posted}件{sweep_note}")
 elif pend_rows > 0:
     add("R6 コメント返信", "BROKEN", f"pending {pend_rows}件あるのに投稿0{sweep_note}")
