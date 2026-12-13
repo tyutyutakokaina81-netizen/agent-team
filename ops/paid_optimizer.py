@@ -199,6 +199,49 @@ def allocate(live: list[dict], st: dict) -> list[str]:
     return log
 
 
+# ---------- 2b. 価格の腕（2026-12-13 オーナー「有料記事で収益化したい」） ----------
+# ¥300 の2本が合わせて171PVで売上0円だった。**題材の型を回すだけでは、価格が原因かどうかが分からない**。
+# そこで価格を2本の腕（¥300 / ¥100）にして、片方が十分読まれて0円なら、もう片方を試す。
+# 記事ごとの売上はダッシュボードから取れない（合計だけ＝ops/note_sales_total.tsv）ので、
+# 「どちらの価格で売れたか」は、売れた日の前後にどちらの価格の記事が出ていたかで人が見る。
+PRICES = [300, 100]
+ENOUGH_PV = 150          # この閲覧数を超えて0円なら「その価格では売れていない」とみなす
+SALES_TOTAL = ROOT / "ops" / "note_sales_total.tsv"
+
+
+def latest_sales_yen():
+    if not SALES_TOTAL.exists():
+        return None
+    rows = [l.split("\t") for l in SALES_TOTAL.read_text(encoding="utf-8").splitlines()[1:] if l.strip()]
+    try:
+        return int(rows[-1][2].replace(",", "")) if rows else None
+    except (ValueError, IndexError):
+        return None
+
+
+def plan_price(live: list[dict]) -> tuple[int, str, dict]:
+    pv = {p: 0 for p in PRICES}
+    n = {p: 0 for p in PRICES}
+    for x in live:
+        pr = promo_of(x["md"])[2]
+        pr = pr if pr in pv else min(PRICES, key=lambda q: abs(q - pr))
+        pv[pr] += x["pv"] or 0
+        n[pr] += 1
+    yen = latest_sales_yen()
+    arms = {p: {"本数": n[p], "PV": pv[p]} for p in PRICES}
+    if yen:
+        last = promo_of(sorted(live, key=lambda x: x["age"])[0]["md"])[2] if live else 300
+        return last, f"売上が出た（直近28日 {yen}円）。いまの価格 ¥{last} を続け、どの記事が売れたかを note の画面で確かめる", arms
+    for p in PRICES:            # 高い順に、まだ十分読まれていない腕があればそれを続ける
+        if pv[p] < ENOUGH_PV:
+            if p == PRICES[0]:
+                return p, f"¥{p} の閲覧がまだ {pv[p]}PV（{ENOUGH_PV}PV まで続ける）", arms
+            return p, (f"¥{PRICES[0]} は {pv[PRICES[0]]}PV 読まれて売上0円 → ¥{p} を試す"
+                       f"（¥{p} はいま {pv[p]}PV）"), arms
+    return PRICES[-1], (f"どちらの価格も {ENOUGH_PV}PV を超えて売上0円＝**価格では動いていない**。"
+                        "題材（誰が買うか）と、記事にたどり着く経路を見直す番（¥100 のまま続ける）"), arms
+
+
 # ---------- 3. 次の回の計画 ----------
 def plan_next(live_all: list[dict], st: dict) -> dict:
     head, rows, _ = read_tsv(LEDGER)
@@ -222,9 +265,10 @@ def plan_next(live_all: list[dict], st: dict) -> dict:
         why = "各型の売上と閲覧から、売れやすさが最も高く引けた型"
     # 題材の候補：よく読まれている無料記事のタイトル（PV 上位）＝読者が来ている題材の近くで書く
     top = sorted(((v.get("pv") or 0, v.get("title", "")) for v in st.values() if v.get("pv")), reverse=True)[:12]
+    price, price_why, arms = plan_price(live_all)
     plan = {
         "date": date.today().isoformat(),
-        "type": pick, "why": why, "price": 300,
+        "type": pick, "why": why, "price": price, "price_why": price_why, "price_arms": arms,
         "type_performance": perf,
         "readers_come_for": [t for _, t in top],
         "note": "題材は readers_come_for の近く（同じ食材・同じ季節・同じ土地）で、今年・今月の事実を WebSearch で調べて一覧にする。",
@@ -239,7 +283,8 @@ def dashboard(live: list[dict], plan: dict, log: list[str]) -> str:
     total_sales = sum(x["sales"] for x in live)
     lines = [f"# 有料テスト ダッシュボード（{date.today().isoformat()}・paid_optimizer.py が毎朝書く）", "",
              f"- 公開中の有料テスト: {len(live)}本／売上の合計（画面の数字）: {total_sales}",
-             f"- 次に書く型: **{plan['type']}**（{plan['why']}）", "", "## 今朝の配分"]
+             f"- 次に書く型: **{plan['type']}**（{plan['why']}）",
+             f"- 次の価格: **¥{plan['price']}**（{plan['price_why']}）", "", "## 今朝の配分"]
     lines += [f"- {l}" for l in log] or ["- なし"]
     lines += ["", "## 各回", "| 記事 | 経過日数 | PV | 売上 |", "|---|---|---|---|"]
     lines += [f"| {x['md'].name[:40]} | {x['age']} | {x['pv']} | {x['sales']} |" for x in live] or ["| まだ無い | | | |"]
