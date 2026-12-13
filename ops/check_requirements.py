@@ -2378,6 +2378,14 @@ try:
             if _l and not _l.startswith("#"):
                 _intentional46.add(_l.split("\t")[0].strip())
     _known46 |= _intentional46
+    # ★2026-12-13: **有料記事は無料の registry に載らない**（有料の記録＝ログの PAID_PUBLISHED 行と
+    #   drafts/paid_published/）。有料テスト1本目 ncfef8e9c0d90 がここで「台帳に無い」と誤報された。
+    for _lf in sorted(_g46.glob(os.path.join(ROOT, "ops/logs/publish_*.log")))[-30:]:
+        try:
+            _known46 |= set(re.findall(r"^PAID_PUBLISHED\t(n[0-9a-f]{12})\t",
+                                       open(_lf, encoding="utf-8", errors="replace").read(), re.M))
+        except Exception:
+            continue
     if not _known46:
         raise RuntimeError("公開台帳からURLが1本も読めない")
     _lost46 = [(k, v) for k, v in _ids46.items() if k not in _known46]
