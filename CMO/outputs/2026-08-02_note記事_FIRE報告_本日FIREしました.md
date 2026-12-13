@@ -47,6 +47,8 @@ FIREというのは、Financial Independence, Retire Early（経済的自立と�
 
 （※本文は「私の場合」の個人的な報告と心情です。FIRE（早期リタイア）の可否・方法・必要資金・経済的な影響は人によって大きく異なり、本稿は一般的な助言でも、退職やFIREを勧めるものでもありません。資産額・会社名・職種・勤続年数・年齢など特定の情報は書いていません。投資や退職の判断は、各自の責任でご検討ください。）
 
+（見出し画像：Working at a desk with a laptop coffee cup and a plant on a white surface.jpg ／ 撮影 Shixart1985 ／ CC BY 2.0（https://creativecommons.org/licenses/by/2.0/） ／ 出典 https://commons.wikimedia.org/wiki/File:Working_at_a_desk_with_a_laptop_coffee_cup_and_a_plant_on_a_white_surface.jpg）
+
 ――――――――――
 【English】An announcement: as of today, I have "FIREd."
 
@@ -79,3 +81,4 @@ An announcement: as of today, I have "FIREd" — Financial Independence, Retire 
 - ★サムネ：抽象テーマ＝無サムネが安全（owner実写があれば最優先）。
 - ★公開方針：個人的・外向き＝自動公開しない下書き。owner確認の上で公開判断。事実・トーンはowner側で調整前提。
 ```
+- 2026-12-13 見出し画像の後付け（オーナー『見出し画像の無い記事も直して』）: Commons『Working at a desk with a laptop coffee cup and a plant on a white surface.jpg』を採用。
