@@ -463,6 +463,16 @@ if [ "${_hi_n:-0}" -gt 0 ]; then
   echo "$_hi_out" | tail -4
 fi
 
+# ★2026-12-13 総点検: クレジット行の note 側への反映（fix_credits_on_note.sh）は Mac の claude ワーカーが
+#   回していた。ワーカーを止めた（12-11）ので、ここで1日3本まで回す（済みは credit_update_done.tsv で飛ばす）。
+_cr_left="$(grep -v '^#\|^note_id\|^$' ops/credit_update_todo.tsv 2>/dev/null | cut -f1 | while read -r _c; do grep -q "^${_c}" ops/credit_update_done.tsv 2>/dev/null || echo "$_c"; done | wc -l | tr -d ' ')"
+if [ "${_cr_left:-0}" -gt 0 ]; then
+  echo "=== クレジット行を note に反映（残り ${_cr_left} 本・1日3本まで）==="
+  _limit 600 bash ops/fix_credits_on_note.sh 3 2>&1 | tail -6
+  _limit_note "${PIPESTATUS[0]}" "クレジット行の反映" 600
+  git add ops/credit_update_done.tsv 2>/dev/null || true
+fi
+
 echo "=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）==="
 # 2026-10-06: 公開済みのはずの3本が note 上では下書きのままだった（読者に1文字も見えていない）。
 # 氷見牛でも同じことが起きていて、単発の事故ではなかった。
