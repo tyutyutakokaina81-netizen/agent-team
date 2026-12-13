@@ -11,6 +11,12 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-13(461)（**★オーナー『見出し画像の無い記事も直して』『明日でなく今修正して／修正後すぐ総点検』。見出し画像のある公開記事 295→387本（全413本）。**
+★記事ごとの検索語ファイル `thumbnails/_stem_queries.json`（fetch_thumbnails_wikimedia.py が最優先で読む・写真待ちの記事も語があれば再取得）。5巡で採用92本（トリミング9本）・却下約110本（理由つきで _rejected_hashes）。残り26本＝Commons に使える写真が無い題材（栗ご飯・山賊焼き・郵便受け・換気扇・報恩講・押し入れ・盆踊り・打ち水・入善西瓜・縦型信号機・手ぬぐい・物置・カーブミラー・ほうじ茶・行水・うちわ・日焼け・夏休みの宿題・高校野球・お盆・みりん干し・落とし蓋・年賀状・灯油を買う・肉ケーキ・甲府鳥もつ煮）。
+★⚠️**クレジット行は本文の丸ごと差し替え（fix_credits_on_note.sh→update_article.py）で足さない**＝あとから足した有料案内が消える。`ops/build_credit_manifest.py` が paid_footer_manifest.json に key=credit|<id> で積み、append_paid_footer.py が末尾に1行足す（出典URLが本文にあれば飛ばす）。いま73本を積んだ。
+★`ops/fix_now.sh`＝毎朝の『直す』工程をいま1回＝①有料の価格を¥100に ②見出し画像の後付け（96本・1本30秒） ③クレジット行の追記（73本） ④チップ設定の読み取り。オーナーが Mac で1回打つ（code は Mac を操作できない）。結果は ops/logs/fix_now_*.log で push される。
+★総点検（直後）: シェル5本 bash -n OK・Python 7本 compile OK・要件チェック BROKEN は R24（Mac で後付けすれば消える）と R35（残り26本）のみ。
+
 最終更新: 2026-12-13(460)（**★オーナー『全般的に修正箇所が必要なところも総点検して』。直したもの：**
 ①cowork_run.sh / sell_flow.sh の pull に --autostash（Mac の未コミットのログで毎朝 rebase が失敗していた）。
 ②sell_flow（8/20 の¥500導線）が**109日間毎朝『有料noteのURLが取れない』で失敗**していた＝入口記事の placeholder が外れたまま URL が無い。.sell_flow_state に free_published=retired を足して止めた（入口記事は未公開のまま＝オーナー判断待ち）。
