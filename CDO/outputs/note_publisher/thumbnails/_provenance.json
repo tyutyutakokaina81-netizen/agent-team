@@ -398,13 +398,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Fried_Tofu_%28%E7%82%B8%E8%B1%86%E8%85%90%29.jpg/1280px-Fried_Tofu_%28%E7%82%B8%E8%B1%86%E8%85%90%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-06-10_note記事_家庭の富山ブラック": {
-"author": "Shisma",
+"author": "Kyu3a",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Ramen_Bowl_2.jpg",
-"file": "File:Ramen Bowl 2.jpg",
-"license": "CC BY 4.0",
-"query": "ramen bowl",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ramen_Bowl_2.jpg/1280px-Ramen_Bowl_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E5%B1%B1%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E3%83%8F%E3%83%BC%E3%83%95%EF%BC%89.jpg",
+"file": "File:富山ブラックカレー（ハーフ）.jpg",
+"license": "CC BY-SA 4.0",
+"query": "富山ブラック",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E5%AF%8C%E5%B1%B1%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E3%83%8F%E3%83%BC%E3%83%95%EF%BC%89.jpg/1280px-%E5%AF%8C%E5%B1%B1%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E3%83%8F%E3%83%BC%E3%83%95%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-06-10_note記事_新湊内川": {
 "author": "漱石の猫",
@@ -1929,13 +1929,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%E9%A2%A8%E5%9C%9F%E8%A8%98%E3%81%AE%E4%B8%98%E3%81%AE%E5%8F%A4%E3%81%84%E5%AE%B6%EF%BD%A4%E7%B8%81%E5%81%B4_-_panoramio.jpg/1280px-%E9%A2%A8%E5%9C%9F%E8%A8%98%E3%81%AE%E4%B8%98%E3%81%AE%E5%8F%A4%E3%81%84%E5%AE%B6%EF%BD%A4%E7%B8%81%E5%81%B4_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-15_note記事_富山弁_いじくらしい": {
-"author": "港湾協会第九回通常総会富山準備委員会",
+"author": "経済特区",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:The_model_factory_of_Toyama_prefecture_textile.jpg",
-"file": "File:The model factory of Toyama prefecture textile.jpg",
-"license": "Public domain",
-"query": "富山県",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_model_factory_of_Toyama_prefecture_textile.jpg/1280px-The_model_factory_of_Toyama_prefecture_textile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97(%E5%AF%8C%E5%B1%B1)IMG_20221008_150951_HDR_01.jpg",
+"file": "File:中央通り商店街(富山)IMG 20221008 150951 HDR 01.jpg",
+"license": "CC0",
+"query": "富山 商店街",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97%28%E5%AF%8C%E5%B1%B1%29IMG_20221008_150951_HDR_01.jpg/1280px-%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97%28%E5%AF%8C%E5%B1%B1%29IMG_20221008_150951_HDR_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-15_note記事_花火の帰り_遠くの音を背に": {
 "backend": "unknown",
@@ -3501,6 +3501,15 @@
 "license": "CC BY-SA 3.0",
 "query": "五平餅",
 "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%A6%BB%E7%B1%A0%E3%81%AE%E4%BA%94%E5%B9%B3%E9%A4%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
+"2026-11-11_note記事_徳島ラーメン_麺がおかずの側にいる": {
+"author": "Asturio Cantabrio",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Tokushima_Ramen_Men-Oh_ac.jpg",
+"file": "File:Tokushima Ramen Men-Oh ac.jpg",
+"license": "CC BY-SA 4.0",
+"query": "Tokushima ramen",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokushima_Ramen_Men-Oh_ac.jpg/1280px-Tokushima_Ramen_Men-Oh_ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-11-11_note記事_風呂敷_形が決まっていない入れもの": {
 "author": "Culture Japon",
