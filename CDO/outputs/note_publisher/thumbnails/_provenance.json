@@ -56,13 +56,13 @@
 },
 "2026-05-30_note記事_富山湾の岩ガキ_夏の海のごちそう": "owner",
 "2026-05-30_note記事_岩瀬の町並み_北前船の廻船問屋": {
-"author": "T. Enami",
+"author": "Suikotei\n\n This photo was taken with Google Pixel 7a‎",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Old_Japanese_military_paraphernalia.jpg",
-"file": "File:Old Japanese military paraphernalia.jpg",
-"license": "Public domain",
-"query": "japanese old merchant town",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Old_Japanese_military_paraphernalia.jpg/1280px-Old_Japanese_military_paraphernalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:Toyama_Chiho_Railway_0600_0604_at_Higashi-Iwase_Station.jpg",
+"file": "File:Toyama Chiho Railway 0600 0604 at Higashi-Iwase Station.jpg",
+"license": "CC BY 4.0",
+"query": "Higashi-Iwase Toyama street",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Toyama_Chiho_Railway_0600_0604_at_Higashi-Iwase_Station.jpg/1280px-Toyama_Chiho_Railway_0600_0604_at_Higashi-Iwase_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-05-30_note記事_雨晴駅_海と山が並ぶ場所": {
 "author": "Fumihiko Ueno",
@@ -1279,6 +1279,15 @@
 "query": "富山 商店街",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97%28%E5%AF%8C%E5%B1%B1%29IMG_20221008_150951_HDR_03.jpg/1280px-%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A%E5%95%86%E5%BA%97%E8%A1%97%28%E5%AF%8C%E5%B1%B1%29IMG_20221008_150951_HDR_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-07-28_note記事_高岡の梵鐘_日本の鐘の音の出どころ": {
+"author": "Tomo123Ace",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E9%95%B7%E5%BF%B5%E5%AF%BA_%E6%A2%B5%E9%90%98.jpg",
+"file": "File:長念寺 梵鐘.jpg",
+"license": "CC0",
+"query": "梵鐘 寺",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%E9%95%B7%E5%BF%B5%E5%AF%BA_%E6%A2%B5%E9%90%98.jpg/1280px-%E9%95%B7%E5%BF%B5%E5%AF%BA_%E6%A2%B5%E9%90%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-07-29_note記事_じゃがいも料理_常備のいちばん": {
 "backend": "unknown",
 "match": "failed",
@@ -1394,6 +1403,15 @@
 "license": "CC BY 2.0",
 "query": "edamame bowl",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Edamame_bowl_by_habitatgirl.jpg/1280px-Edamame_bowl_by_habitatgirl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-07-30_note記事_夏野菜の無人販売所_顔の見えない信用": {
+"author": "Yuya Tamai",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E7%84%A1%E4%BA%BA%E8%B2%A9%E5%A3%B2_%E3%82%AB%E3%82%A8%E3%83%ABBOX_(4499018873).jpg",
+"file": "File:無人販売 カエルBOX (4499018873).jpg",
+"license": "CC BY 2.0",
+"query": "無人販売",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%E7%84%A1%E4%BA%BA%E8%B2%A9%E5%A3%B2_%E3%82%AB%E3%82%A8%E3%83%ABBOX_%284499018873%29.jpg/1280px-%E7%84%A1%E4%BA%BA%E8%B2%A9%E5%A3%B2_%E3%82%AB%E3%82%A8%E3%83%ABBOX_%284499018873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-07-30_note記事_川遊び_立山からの冷たい川": "wikimedia",
 "2026-07-30_note記事_日帰り温泉_富山の湯の暮らし": {
@@ -1639,6 +1657,15 @@
 "query": "baseball glove and ball",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Wilson_baseball_bag.jpg/1280px-Wilson_baseball_bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-08-04_note記事_扇風機_首を振る夏の音": {
+"author": "Curpharar",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Battery-powered_electric_fan_on_a_white_background_at_home.jpg",
+"file": "File:Battery-powered electric fan on a white background at home.jpg",
+"license": "CC BY-SA 4.0",
+"query": "electric fan",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Battery-powered_electric_fan_on_a_white_background_at_home.jpg/1280px-Battery-powered_electric_fan_on_a_white_background_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-08-04_note記事_線香花火_夏を終わらせる小さな火": {
 "author": "Norio NAKAYAMA",
 "backend": "wikimedia",
@@ -1665,6 +1692,15 @@
 "license": "CC BY-SA 2.0",
 "query": "zaru soba",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Soba_and_tempura_combo_%2826498960080%29.jpg/1280px-Soba_and_tempura_combo_%2826498960080%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-08-05_note記事_夏の星空_庭に寝ころんで": {
+"author": "Alpsdake",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Milky_Way_and_Sagittarius.JPG",
+"file": "File:Milky Way and Sagittarius.JPG",
+"license": "CC BY-SA 4.0",
+"query": "Milky Way Toyama",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Milky_Way_and_Sagittarius.JPG/1280px-Milky_Way_and_Sagittarius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-05_note記事_桃_したたる夏の果物": {
 "author": "Jack Dykinga, USDA",
@@ -1720,13 +1756,13 @@
 "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/12_2%E5%A4%95%E9%A3%9F%EF%BC%88%E5%86%B7%E3%82%84%E6%B1%81%E5%AE%9A%E9%A3%9F%EF%BC%89_%282097833934%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
 },
 "2026-08-06_note記事_夏休みの宿題_最終日の攻防": {
-"author": "Suzuki Kiitsu",
+"author": "Eastman Johnson",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%A1%94%E5%9B%B3%E5%B1%8F%E9%A2%A8-Morning_Glories_MET_DT1588.jpg",
-"file": "File:朝顔図屏風-Morning Glories MET DT1588.jpg",
-"license": "CC0",
-"query": "朝顔",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%E6%9C%9D%E9%A1%94%E5%9B%B3%E5%B1%8F%E9%A2%A8-Morning_Glories_MET_DT1588.jpg/1280px-%E6%9C%9D%E9%A1%94%E5%9B%B3%E5%B1%8F%E9%A2%A8-Morning_Glories_MET_DT1588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_The_Nantucket_School_of_Philosophy_-_Walters_37311.jpg",
+"file": "File:Eastman Johnson - The Nantucket School of Philosophy - Walters 37311.jpg",
+"license": "Public domain",
+"query": "summer school notebook pencil desk",
+"src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Eastman_Johnson_-_The_Nantucket_School_of_Philosophy_-_Walters_37311.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
 },
 "2026-08-06_note記事_朝顔_朝だけ咲く夏の花": {
 "backend": "unknown",
@@ -1844,6 +1880,15 @@
 "query": "蒲焼",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/%E3%81%86%E3%81%AA%E3%81%8E%E8%92%B2%E7%84%BC%E5%BC%81%E5%BD%93%EF%BC%88%E6%9D%B1%E8%8F%AF%E8%BB%92%EF%BC%8920250713-P1070343.jpg/1280px-%E3%81%86%E3%81%AA%E3%81%8E%E8%92%B2%E7%84%BC%E5%BC%81%E5%BD%93%EF%BC%88%E6%9D%B1%E8%8F%AF%E8%BB%92%EF%BC%8920250713-P1070343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-08-09_note記事_日焼け_跡がくっきり残る夏": {
+"author": "RFNirmala",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Trillion_Peso_March_(Straw_Hat_Pirates_Flag).jpg",
+"file": "File:Trillion Peso March (Straw Hat Pirates Flag).jpg",
+"license": "CC BY 4.0",
+"query": "mugiwara straw hat",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Trillion_Peso_March_%28Straw_Hat_Pirates_Flag%29.jpg/1280px-Trillion_Peso_March_%28Straw_Hat_Pirates_Flag%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-08-09_note記事_麦わら帽子_かぶると夏になる": {
 "author": "PattayaPatrol",
 "backend": "wikimedia",
@@ -1880,6 +1925,15 @@
 "license": "CC BY 4.0",
 "query": "焼きそば",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/%E7%89%B9%E8%A3%BD%E7%84%BC%E3%81%8D%E3%81%9D%E3%81%B0%EF%BC%88%E3%81%93%E3%81%86%E3%82%84%E9%A3%9F%E5%A0%82%EF%BC%8920230503-P1025987.jpg/1280px-%E7%89%B9%E8%A3%BD%E7%84%BC%E3%81%8D%E3%81%9D%E3%81%B0%EF%BC%88%E3%81%93%E3%81%86%E3%82%84%E9%A3%9F%E5%A0%82%EF%BC%8920230503-P1025987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-08-10_note記事_行水_たらいの水を浴びる": {
+"author": "Scan by NYPL",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Porcelain-Lined_and_Galvanized_Iron_Wash_Tubs_(NYPL_b15260162-487530).jpg",
+"file": "File:Porcelain-Lined and Galvanized Iron Wash Tubs (NYPL b15260162-487530).jpg",
+"license": "Public domain",
+"query": "galvanized wash tub water",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Porcelain-Lined_and_Galvanized_Iron_Wash_Tubs_%28NYPL_b15260162-487530%29.jpg/1280px-Porcelain-Lined_and_Galvanized_Iron_Wash_Tubs_%28NYPL_b15260162-487530%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-11_note記事_おにぎり_塩をきかせて握る": {
 "author": "くろふね",
@@ -1985,13 +2039,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Higasa_hikone.jpg/1280px-Higasa_hikone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-14_note記事_いちじく_夏の終わりのやさしい甘さ": {
-"author": "松岡明芳",
+"author": "Garitzko",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Japanese_pampas_grass_%E3%82%B9%E3%82%B9%E3%82%AD%E3%81%AE%E7%A9%82%E6%B3%A2PB080105.jpg",
-"file": "File:Japanese pampas grass ススキの穂波PB080105.jpg",
-"license": "CC BY 3.0",
-"query": "ススキ",
-"src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Japanese_pampas_grass_%E3%82%B9%E3%82%B9%E3%82%AD%E3%81%AE%E7%A9%82%E6%B3%A2PB080105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+"descpage": "https://commons.wikimedia.org/wiki/File:Ficus_carica_whole_fruits_and_fruit_cut_open.jpg",
+"file": "File:Ficus carica whole fruits and fruit cut open.jpg",
+"license": "Public domain",
+"query": "Ficus carica cut fruit",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Ficus_carica_whole_fruits_and_fruit_cut_open.jpg/1280px-Ficus_carica_whole_fruits_and_fruit_cut_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-08-14_note記事_ひまわり_太陽を追う夏の花": "wikimedia",
 "2026-08-14_note記事_富山弁_きのどくながありがとう": {
@@ -2580,13 +2634,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%E9%B3%B4%E9%96%80%E5%B8%82%E3%81%AE%E8%93%AE%E6%A0%B9%E7%95%91_202307.jpg/1280px-%E9%B3%B4%E9%96%80%E5%B8%82%E3%81%AE%E8%93%AE%E6%A0%B9%E7%95%91_202307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-09-22_note記事_墓参り_年に何度行くかは家によって違う": {
-"author": "Mcampany",
+"author": "Laitche",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Mo%27ili%27ili_Japanese_Cemetery.jpg",
-"file": "File:Mo'ili'ili Japanese Cemetery.jpg",
-"license": "CC BY-SA 4.0",
-"query": "japanese cemetery",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mo%27ili%27ili_Japanese_Cemetery.jpg/1280px-Mo%27ili%27ili_Japanese_Cemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:Red_spider_lily_October_2007_Osaka_Japan.jpg",
+"file": "File:Red spider lily October 2007 Osaka Japan.jpg",
+"license": "Public domain",
+"query": "red spider lily rice terrace Japan",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Red_spider_lily_October_2007_Osaka_Japan.jpg/1280px-Red_spider_lily_October_2007_Osaka_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-09-23_note記事_ぶどう_種を出す手間がいつのまにか無くなった": {
 "author": "Unknown authorUnknown author",
@@ -2668,6 +2722,15 @@
 "license": "CC BY-SA 3.0",
 "query": "柿 果実",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Fuyu_Persimmon_%28Diospyros_Kaki%29.jpg/1280px-Fuyu_Persimmon_%28Diospyros_Kaki%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-09-27_note記事_渡り鳥_いなくなったほうに先に気づく": {
+"author": "Frank Schulenburg",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Anser_albifrons_in_flight_at_Llano_Seco.jpg",
+"file": "File:Anser albifrons in flight at Llano Seco.jpg",
+"license": "CC BY-SA 4.0",
+"query": "Anser albifrons flock paddy field",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Anser_albifrons_in_flight_at_Llano_Seco.jpg/1280px-Anser_albifrons_in_flight_at_Llano_Seco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-09-28_note記事_石油ストーブ_出す日を自分で決めないといけない": {
 "author": "Douglas P Perkins (Douglaspperkins (talk))",
@@ -3040,6 +3103,15 @@
 "query": "石油ストーブ",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Japanese_kerosene_heater_with_tank.jpg/1280px-Japanese_kerosene_heater_with_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む": {
+"author": "Sannidhishetty",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Raw_Banana_Mixture.jpg",
+"file": "File:Raw Banana Mixture.jpg",
+"license": "CC BY-SA 4.0",
+"query": "roasted green tea leaves hojicha",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Raw_Banana_Mixture.jpg/1280px-Raw_Banana_Mixture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-10-17_note記事_四日市とんてき_工場の町の昼飯": {
 "author": "漱石の猫",
 "backend": "wikimedia",
@@ -3238,6 +3310,15 @@
 "query": "霜柱",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Needle_ice%2C_Toyama.jpg/1280px-Needle_ice%2C_Toyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-10-25_note記事_報恩講_秋になると家で法要をする": {
+"author": "Gpwitteveen",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Traditional_tombstone_in_Japan_to_gather_the_generations_of_one_family_together.jpg",
+"file": "File:Traditional tombstone in Japan to gather the generations of one family together.jpg",
+"license": "CC BY-SA 4.0",
+"query": "Japanese Buddhist family altar candles flowers incense",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Traditional_tombstone_in_Japan_to_gather_the_generations_of_one_family_together.jpg/1280px-Traditional_tombstone_in_Japan_to_gather_the_generations_of_one_family_together.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-10-25_note記事_焼きラーメン_売る場所が料理の形を決めた": {
 "author": "Ocdp",
 "backend": "wikimedia",
@@ -3284,13 +3365,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Swan_with_train%EF%BC%8F_%E7%99%BD%E9%B3%A5%E9%A3%9B%E6%9D%A5%E3%81%A8%E5%AD%A6%E5%9C%92%E9%83%BD%E5%B8%82%E7%B7%9A_-_panoramio.jpg/1280px-Swan_with_train%EF%BC%8F_%E7%99%BD%E9%B3%A5%E9%A3%9B%E6%9D%A5%E3%81%A8%E5%AD%A6%E5%9C%92%E9%83%BD%E5%B8%82%E7%B7%9A_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-10-27_note記事_カーブミラー_角ごとに鏡が立っている": {
-"author": "R96340",
+"author": "Miyuki Meinaka",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:%E9%81%93%E8%B7%AF%E5%AE%89%E5%85%A8%E5%8F%8D%E5%B0%84%E9%8F%A1.JPG",
-"file": "File:道路安全反射鏡.JPG",
+"descpage": "https://commons.wikimedia.org/wiki/File:Kadoya,_Niken_Chaya_Mochi.jpg",
+"file": "File:Kadoya, Niken Chaya Mochi.jpg",
 "license": "CC BY-SA 4.0",
-"query": "道路反射鏡",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%E9%81%93%E8%B7%AF%E5%AE%89%E5%85%A8%E5%8F%8D%E5%B0%84%E9%8F%A1.JPG/1280px-%E9%81%93%E8%B7%AF%E5%AE%89%E5%85%A8%E5%8F%8D%E5%B0%84%E9%8F%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"query": "traffic mirror rice field Japan",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kadoya%2C_Niken_Chaya_Mochi.jpg/1280px-Kadoya%2C_Niken_Chaya_Mochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-10-27_note記事_大学芋_なぜ大学なのかは誰も説明しない": {
 "author": "Ocdp",
@@ -3318,6 +3399,15 @@
 "license": "CC BY 2.0",
 "query": "瓦そば",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E3%81%8B%E3%82%8F%E3%82%89%E3%81%9D%E3%81%B0_%E7%93%A6%E6%96%99%E7%90%86_2014_%2815778785025%29.jpg/1280px-%E3%81%8B%E3%82%8F%E3%82%89%E3%81%9D%E3%81%B0_%E7%93%A6%E6%96%99%E7%90%86_2014_%2815778785025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-10-28_note記事_電柱_空に線が何本も渡してある": {
+"author": "小石川人晃",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Japan_National_Route_352_(Ginzandaira,_Uonuma_City,_Nigata_prefecture).jpg",
+"file": "File:Japan National Route 352 (Ginzandaira, Uonuma City, Nigata prefecture).jpg",
+"license": "CC BY-SA 4.0",
+"query": "utility poles overhead wires street Japan",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Japan_National_Route_352_%28Ginzandaira%2C_Uonuma_City%2C_Nigata_prefecture%29.jpg/1280px-Japan_National_Route_352_%28Ginzandaira%2C_Uonuma_City%2C_Nigata_prefecture%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-10-28_note記事_高野豆腐_凍らせて乾かした豆腐が棚に置いてある": {
 "author": "RuinDig/Yuki Uchida",
@@ -3373,6 +3463,15 @@
 "query": "もやし 炒め",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/%E7%82%92%E3%82%81%E7%89%A9---2024-07-09.jpg/1280px-%E7%82%92%E3%82%81%E7%89%A9---2024-07-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-10-30_note記事_物置_庭に金属の箱が置いてある": {
+"author": "Hwangdamch",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:HK_Mongkok_Soy_Street_%E8%81%96%E5%85%AC%E6%9C%83%E8%AB%B8%E8%81%96%E4%B8%AD%E5%AD%B8_Evening_metal_gate_door.JPG",
+"file": "File:HK Mongkok Soy Street 聖公會諸聖中學 Evening metal gate door.JPG",
+"license": "CC BY-SA 3.0",
+"query": "sliding door metal shed yard",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/HK_Mongkok_Soy_Street_%E8%81%96%E5%85%AC%E6%9C%83%E8%AB%B8%E8%81%96%E4%B8%AD%E5%AD%B8_Evening_metal_gate_door.JPG/1280px-HK_Mongkok_Soy_Street_%E8%81%96%E5%85%AC%E6%9C%83%E8%AB%B8%E8%81%96%E4%B8%AD%E5%AD%B8_Evening_metal_gate_door.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-10-31_note記事_ひじき_黒いまま戻ってくる乾物": {
 "author": "avlxyz from Japanese restaurant Asatsuki in Malvern East, Victoria",
 "backend": "wikimedia",
@@ -3381,6 +3480,15 @@
 "license": "CC BY-SA 2.0",
 "query": "hijiki seaweed",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Japanese_breakfast_in_Malvern_East%2C_Victoria_by_avlxyz.jpg/1280px-Japanese_breakfast_in_Malvern_East%2C_Victoria_by_avlxyz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-10-31_note記事_ブロック塀_灰色の壁が道を区切っている": {
+"author": "Junyu-K",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:202509_%E5%9B%9B%E8%91%89%E7%8B%80%E8%8A%B1%E8%BE%AE%E5%9E%8B%E7%A9%BA%E5%BF%83%E7%A3%9A.jpg",
+"file": "File:202509 四葉狀花辮型空心磚.jpg",
+"license": "CC BY-SA 4.0",
+"query": "hollow concrete block wall",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/202509_%E5%9B%9B%E8%91%89%E7%8B%80%E8%8A%B1%E8%BE%AE%E5%9E%8B%E7%A9%BA%E5%BF%83%E7%A3%9A.jpg/1280px-202509_%E5%9B%9B%E8%91%89%E7%8B%80%E8%8A%B1%E8%BE%AE%E5%9E%8B%E7%A9%BA%E5%BF%83%E7%A3%9A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-10-31_note記事_芋煮_一人分が無い": {
 "author": "クリオネサラダ",
@@ -3401,13 +3509,13 @@
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Wild_Shiitake-Mushroom_Japan.JPG/1280px-Wild_Shiitake-Mushroom_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-11-01_note記事_押し入れ_閉めてあるもうひとつの部屋": {
-"author": "Javier Biedma Ruiz",
+"author": "daveynin from United States",
 "backend": "wikimedia",
-"descpage": "https://commons.wikimedia.org/wiki/File:Tokonoma_(%E5%BA%8A%E3%81%AE%E9%96%93).jpg",
-"file": "File:Tokonoma (床の間).jpg",
-"license": "CC BY-SA 3.0",
-"query": "床の間",
-"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tokonoma_%28%E5%BA%8A%E3%81%AE%E9%96%93%29.jpg/1280px-Tokonoma_%28%E5%BA%8A%E3%81%AE%E9%96%93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"descpage": "https://commons.wikimedia.org/wiki/File:The_Japanese_Room_(14032314505).jpg",
+"file": "File:The Japanese Room (14032314505).jpg",
+"license": "CC BY 2.0",
+"query": "Japanese room open closet futon stacked",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Japanese_Room_%2814032314505%29.jpg/1280px-The_Japanese_Room_%2814032314505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-11-01_note記事_牛たん_端のほうが名前を持った": {
 "author": "ノボホショコロトソ",
@@ -3661,6 +3769,15 @@
 "query": "五平餅",
 "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%A6%BB%E7%B1%A0%E3%81%AE%E4%BA%94%E5%B9%B3%E9%A4%85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
 },
+"2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない": {
+"author": "contri from Yonezawa, Yamagata, Japan",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Japanese_POST_BOX_(16152863770).jpg",
+"file": "File:Japanese POST BOX (16152863770).jpg",
+"license": "CC BY-SA 2.0",
+"query": "Japanese post box on house gate",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Japanese_POST_BOX_%2816152863770%29.jpg/1280px-Japanese_POST_BOX_%2816152863770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-11-11_note記事_するめ_乾いているのに食べ物だと分かる": {
 "author": "Takanobu Shuji from Fujisawa, Kanagawa, Japan",
 "backend": "wikimedia",
@@ -3757,6 +3874,15 @@
 "license": "CC BY-SA 3.0",
 "query": "yukitsuri Japan",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Yukizuri_in_the_garden_of_Tenno-ji_temple_-_panoramio.jpg/1280px-Yukizuri_in_the_garden_of_Tenno-ji_temple_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-11-14_note記事_昆布おにぎり_具が真ん中に一点だけ入っている": {
+"author": "nesnad",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Store_bought_rice_ball_-_Japan_-_Nov_8_2017.jpg",
+"file": "File:Store bought rice ball - Japan - Nov 8 2017.jpg",
+"license": "CC0",
+"query": "rice ball with filling center Japan",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Store_bought_rice_ball_-_Japan_-_Nov_8_2017.jpg/1280px-Store_bought_rice_ball_-_Japan_-_Nov_8_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-11-15_note記事_かぶ_抜くまでどれだけ太ったか分からない": {
 "author": "owner",
@@ -3962,6 +4088,15 @@
 "license": "CC BY 2.0",
 "query": "トルコライス",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%9B%E3%81%84%E3%81%98%E3%81%AE%E3%83%88%E3%83%AB%E3%82%B3%E3%83%A9%E3%82%A4%E3%82%B9_Aug_26%2C_2013.jpg/1280px-%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%81%9B%E3%81%84%E3%81%98%E3%81%AE%E3%83%88%E3%83%AB%E3%82%B3%E3%83%A9%E3%82%A4%E3%82%B9_Aug_26%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる": {
+"author": "sorarin",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E7%9C%8C%E9%81%93271%E5%8F%B7_%E4%B8%AD%E5%A4%AE%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9_-_panoramio.jpg",
+"file": "File:県道271号 中央町交差点 - panoramio.jpg",
+"license": "CC BY 3.0",
+"query": "vertical traffic lights Niigata snow",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%E7%9C%8C%E9%81%93271%E5%8F%B7_%E4%B8%AD%E5%A4%AE%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9_-_panoramio.jpg/1280px-%E7%9C%8C%E9%81%93271%E5%8F%B7_%E4%B8%AD%E5%A4%AE%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 "2026-11-23_note記事_大判焼き_同じものが土地ごとに別の名前で売られている": {
 "author": "James Gochenouer",
