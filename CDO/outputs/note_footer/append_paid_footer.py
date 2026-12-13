@@ -97,6 +97,17 @@ def append_footer(page, note_id: str, footer: str, apply: bool) -> str:
         except Exception:
             pass  # 読めなくても追記自体は安全（末尾に足すだけ）
 
+    # ★2026-12-13: 写真のクレジット行（build_credit_manifest.py が積む）も同じ口で足す。
+    #   二重に足さないよう、出典URLが本文に既にあれば飛ばす。
+    _cr = next((ln for ln in footer.splitlines() if ln.startswith("（見出し画像：")), "")
+    if _cr:
+        _src = _cr.split("出典 ", 1)[-1].split(" ")[0] if "出典 " in _cr else _cr[:40]
+        try:
+            if _src and _src in body.inner_text(timeout=5000):
+                return "skip:既にクレジットあり"
+        except Exception:
+            pass
+
     if not apply:
         return "dry-run:ここで追記して更新する"
 

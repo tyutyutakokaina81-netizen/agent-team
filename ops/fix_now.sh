@@ -24,17 +24,16 @@ _p="$("$PYBIN" -c "import json;print(json.load(open('ops/paid_next_plan.json')).
 echo "=== ② 見出し画像の後付け ==="
 "$PYBIN" CDO/outputs/note_publisher/set_header_image.py 2>&1 | tail -60
 
-echo "=== ③ クレジット行の反映 ==="
-_n="$(grep -v '^#\|^note_id\|^$' ops/credit_update_todo.tsv | cut -f1 | while read -r c; do grep -q "^${c}" ops/credit_update_done.tsv 2>/dev/null || echo "$c"; done | wc -l | tr -d ' ')"
-echo "未反映 ${_n} 本"
-[ "${_n:-0}" -gt 0 ] && bash ops/fix_credits_on_note.sh "${_n}" 2>&1 | tail -40
+echo "=== ③ 写真のクレジット行を末尾に足す（本文は差し替えない）==="
+python3 ops/build_credit_manifest.py --go
+"$PYBIN" CDO/outputs/note_footer/append_paid_footer.py --apply 2>&1 | grep -E "^---|ok:|skip:|fail:|結果" | tail -200
 
 echo "=== ④ チップ設定の読み取り ==="
 "$PYBIN" CDO/outputs/note_publisher/_cowork_tip_probe.py 2>&1 | tail -30
 
 echo "=== 記録を push ==="
 git add -f "$LOG" ops/logs/reprice_paid_last.txt ops/logs/tip_probe.txt 2>/dev/null
-git add ops/header_image_todo.tsv ops/credit_update_done.tsv 2>/dev/null
+git add ops/header_image_todo.tsv CDO/outputs/note_footer/paid_footer_manifest.json CDO/outputs/note_footer/.append_state.json 2>/dev/null
 git commit -q -m "fix_now: 価格・見出し画像・クレジット・チップ設定 (${TS})" 2>/dev/null
 git pull --rebase --autostash -q origin main || true
 git push -q origin HEAD:main && echo "（結果を code に送りました）"

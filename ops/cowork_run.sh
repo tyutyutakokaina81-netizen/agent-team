@@ -465,15 +465,11 @@ if [ "${_hi_n:-0}" -gt 0 ]; then
   echo "$_hi_out" | tail -4
 fi
 
-# ★2026-12-13 総点検: クレジット行の note 側への反映（fix_credits_on_note.sh）は Mac の claude ワーカーが
-#   回していた。ワーカーを止めた（12-11）ので、ここで1日3本まで回す（済みは credit_update_done.tsv で飛ばす）。
-_cr_left="$(grep -v '^#\|^note_id\|^$' ops/credit_update_todo.tsv 2>/dev/null | cut -f1 | while read -r _c; do grep -q "^${_c}" ops/credit_update_done.tsv 2>/dev/null || echo "$_c"; done | wc -l | tr -d ' ')"
-if [ "${_cr_left:-0}" -gt 0 ]; then
-  echo "=== クレジット行を note に反映（残り ${_cr_left} 本・1日3本まで）==="
-  _limit 600 bash ops/fix_credits_on_note.sh 3 2>&1 | tail -6
-  _limit_note "${PIPESTATUS[0]}" "クレジット行の反映" 600
-  git add ops/credit_update_done.tsv 2>/dev/null || true
-fi
+# ★2026-12-13: クレジット行は「本文の丸ごと差し替え」（fix_credits_on_note.sh）では足さない。
+#   差し替えると、あとから足した有料記事の案内が消える。末尾に1行足す口（append_paid_footer.py）に積む。
+#   ここでは積むだけ。実際に足すのは翌朝の「有料note導線の差し込み」工程（1日10本）か ops/fix_now.sh。
+python3 ops/build_credit_manifest.py --go 2>&1 | tail -2
+git add CDO/outputs/note_footer/paid_footer_manifest.json 2>/dev/null || true
 
 echo "=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）==="
 # 2026-10-06: 公開済みのはずの3本が note 上では下書きのままだった（読者に1文字も見えていない）。
