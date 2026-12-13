@@ -3463,8 +3463,8 @@ JP_QUERY = [
     # ---- 郊外のロフト（12-18 暮らし・高岡の新しいショッピングセンター） ----
     #   芯＝郊外の道沿いの店と駐車場。**郊外型ショッピングセンターの外観と駐車場（看板の店名が主題でないもの）／雑貨店の棚**。
     #   却下注意：店名・ロゴが大きく読める看板が主題（②）／人の顔／他県の特定の施設が主題。
-    ("郊外のロフト", ["shopping center parking lot Japan", "suburban shopping center", "郊外 ショッピングセンター 駐車場", "stationery shelves store"]),
-    ("富山湾の宝石", ["Pasiphaea japonica", "シロエビ", "白えび", "白エビ 刺身", "glass shrimp Toyama"]),
+    ("郊外のロフト", ["shopping cart parking lot", "shopping cart", "stationery pens notebooks", "雑貨 文房具"]),  # 1巡目は新宿のバッティングセンター（看板・料金）で却下
+    ("富山湾の宝石", ["富山 白えび", "Toyama white shrimp", "白えび 富山湾", "富山 シロエビ", "Toyama shrimp"]),  # 記事名に『富山湾』＝土地名入りの語が要る（1巡目は place で全部捨てられた）
     ("ふく_袋の中で", ["fugu sashimi", "ふぐ刺し", "てっさ", "fugu"]),
     ("棚田に泊まる", ["棚田 稲刈り", "rice terrace harvest Japan", "棚田 夕景", "Japanese rice terraces autumn", "棚田 田植え"]),  # 1巡目は地区名の石碑（A4）、2巡目は広島の棚田＋透かしで却下。富富富と同じ写真の再利用はオーナー判断でやめた
     ("喜多方ラーメン", ["Kitakata ramen", "喜多方ラーメン", "Kitakata", "喜多方 ラーメン"]),
