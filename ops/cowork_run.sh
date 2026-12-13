@@ -420,6 +420,21 @@ git add ops/note_stats.tsv 2>/dev/null || true
 #   ワーカーは 2026-11-19 以降ログイン切れで1回も動いておらず、14本の公開漏れと見出し画像の
 #   後付けが「オーナーが手で打つ」まで溜まり続けた。どちらも判断の要らないスクリプトなので、
 #   claude を使わないこの便で直接回す（ワーカーが生き返っても二重にはならない＝どちらも冪等）。
+# ★2026-12-13 オーナー「過去の記事の価格も変えた方がいいなら修正して」「やり方がわからないので、そっちで実行して」。
+#   ① 公開中の有料記事の価格を paid_next_plan.json の price（初売上まで ¥100）にそろえる（冪等＝そろっていれば何もしない）
+#   ② チップ（旧サポート）の設定の置き場所と状態を読む（読み取りのみ・1日1回）。結果＝ops/logs/tip_probe.txt
+echo "=== 有料記事の価格をそろえる ==="
+_rp_price="$("$PYBIN" -c "import json;print(json.load(open('ops/paid_next_plan.json')).get('price',100))" 2>/dev/null || echo 100)"
+_limit 600 "$PYBIN" CDO/outputs/note_publisher/_cowork_reprice_paid.py --price "${_rp_price}" --go 2>&1 | tee ops/logs/reprice_paid_last.txt
+_limit_note "${PIPESTATUS[0]}" "有料記事の価格そろえ" 600
+git add -f ops/logs/reprice_paid_last.txt 2>/dev/null || true
+if [ ! -f ops/logs/tip_probe.txt ] || [ "$(find ops/logs/tip_probe.txt -mtime +0 2>/dev/null)" ]; then
+  echo "=== チップ（旧サポート）の設定を読む（読み取りのみ）==="
+  _limit 300 "$PYBIN" CDO/outputs/note_publisher/_cowork_tip_probe.py 2>&1 | tail -40
+  _limit_note "${PIPESTATUS[0]}" "チップ設定の読み取り" 300
+  git add -f ops/logs/tip_probe.txt 2>/dev/null || true
+fi
+
 echo "=== 公開漏れの下書きを公開／見出し画像の後付け ==="
 _pf_ok=0; _pf_ng=0
 for _nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv 2>/dev/null | cut -f1 | head -5); do
