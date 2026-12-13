@@ -1237,5 +1237,15 @@
    "海王丸 総帆展帆"
   ],
   "reject": "日本丸など別の帆船・人物の顔は不可"
+ },
+ "2026-12-15_有料note_富山の春いつ行けばいいか_花と祭りとアルペンルート開通の日付一覧": {
+  "queries": [
+   "Takaoka Kojo Park cherry blossoms",
+   "Tonami Tulip Park",
+   "Matsukawa cherry blossoms Toyama",
+   "Toyama spring cherry blossom river",
+   "tulip field Tonami Toyama"
+  ],
+  "reject": "人の顔が主題・看板の店名・祭りの観客が主題のものは不可"
  }
 }
