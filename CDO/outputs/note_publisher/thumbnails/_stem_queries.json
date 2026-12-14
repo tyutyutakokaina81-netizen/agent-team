@@ -1247,5 +1247,15 @@
    "tulip field Tonami Toyama"
   ],
   "reject": "人の顔が主題・看板の店名・祭りの観客が主題のものは不可"
+ },
+ "2026-12-18_note記事_稲庭うどん_油を使わずに八の字に掛けて伸ばす": {
+  "queries": [
+   "Inaniwa udon",
+   "稲庭うどん",
+   "Inaniwa udon zaru",
+   "inaniwa udon noodles Akita",
+   "thin udon cold zaru Japan"
+  ],
+  "reject": "店名・商品パッケージが主題のもの、太いうどん、人の顔は不可"
  }
 }
