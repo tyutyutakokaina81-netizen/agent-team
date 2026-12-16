@@ -38,6 +38,6 @@ echo "=== 記録を push ==="
 git add -f "$LOG" ops/logs/reprice_paid_last.txt ops/logs/tip_probe.txt 2>/dev/null
 git add ops/comments/replies.tsv ops/header_image_todo.tsv CDO/outputs/note_footer/paid_footer_manifest.json CDO/outputs/note_footer/.append_state.json 2>/dev/null
 git commit -q -m "fix_now: 価格・見出し画像・クレジット・チップ設定 (${TS})" 2>/dev/null
-git pull --rebase --autostash -q origin main || true
+git pull --rebase --autostash -q origin main || { git rebase --abort 2>/dev/null; rm -rf .git/rebase-merge .git/rebase-apply; git pull --no-rebase --no-edit -X ours -q origin main || git merge --abort; }
 git push -q origin HEAD:main && echo "（結果を code に送りました）"
 echo "=== 完了 ==="

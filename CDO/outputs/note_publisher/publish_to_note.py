@@ -389,6 +389,36 @@ def topic_conflict(title: str):
     return None
 
 
+def creator_dedup_check(page, title: str, pages: int = 4):
+    """★2026-12-16 追加: **自分のアカウントの公開記事一覧（API）で同じタイトルを探す。**
+    12-14〜16、Mac のリポジトリが壊れて『公開した』記録が push されず、毎朝キューに残った記事を
+    もう一度公開していた（有料3本目が5本・無料も重複）。note検索の重複ゲートは
+    **前日の記事をまだ検索に載せていない**ので、翌日の重複を止められなかった。
+    公開記事一覧はすぐに反映されるので、こちらを先に見る。
+    返り値: 重複URLのリスト（空=なし）／ None=一覧が取れず判定不能。"""
+    import json as _json
+    nt = _norm_title(title)
+    hits = []
+    try:
+        for pg in range(1, pages + 1):
+            r = page.evaluate(
+                "async(u)=>{const r=await fetch(u,{credentials:'include'});return{s:r.status,t:await r.text()}}",
+                f"https://note.com/api/v2/creators/{AUTHOR_ID}/contents?kind=note&page={pg}")
+            if r.get("s") != 200:
+                return None if pg == 1 else sorted(set(hits))
+            d = _json.loads(r["t"]).get("data", {})
+            notes = d.get("contents", d.get("notes", [])) if isinstance(d, dict) else []
+            for n in notes:
+                if nt and _norm_title(str(n.get("name") or "")) == nt:
+                    hits.append(f"https://note.com/{AUTHOR_ID}/n/{n.get('key')}")
+            if d.get("isLastPage") or not notes:
+                break
+        return sorted(set(hits))
+    except Exception as e:
+        print(f"⚠️  公開記事一覧での重複確認に失敗: {e}")
+        return None
+
+
 def online_dedup_check(page, title: str):
     """note検索で自アカウント(safe_canna441)の同名記事を探す（最終ゲート・公開直前に実行）。
     返り値: 重複URLのリスト（空=重複なし）／ None=検索結果が確認できず判定不能。
@@ -743,6 +773,18 @@ def publish(md_path: Path, photo_dir: Path | None, draft: bool, text_only: bool 
             if skip_online_dedup:
                 print("⚠️  --skip-online-dedup 指定: note検索での重複確認をスキップします（非推奨）")
             else:
+                try:
+                    page.goto("https://note.com/", wait_until="domcontentloaded", timeout=30000)
+                    page.wait_for_timeout(1200)
+                except Exception:
+                    pass
+                _cdup = creator_dedup_check(page, title)
+                if _cdup:
+                    ctx.close()
+                    sys.exit(f"✗ 重複ゲート(公開記事一覧): 同タイトルの公開記事が既にあります → {', '.join(_cdup)}\n"
+                             f"  記事: {title}\n  公開を中断しました。")
+                if _cdup is not None:
+                    print("✅ 重複ゲート通過（自分の公開記事一覧に同タイトルなし）")
                 dup = online_dedup_check(page, title)
                 if dup is None:
                     ctx.close()

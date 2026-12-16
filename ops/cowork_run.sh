@@ -35,6 +35,17 @@ _limit_note() {       # 打ち切ったことを**ログに必ず残す**（黙�
 }
 
 BR="$(git rev-parse --abbrev-ref HEAD)"
+# ★2026-12-16: push に失敗したときの取り直し。従来は `git pull --rebase ... || true` だけで、
+#   **衝突するとリベースが途中のまま残り、以後の push が全部失敗**していた（12-13 夜〜16）。
+#   衝突したらリベースをやめて、手元の記録（ログ・台帳）を優先するマージに切り替える。
+_sync() {
+  git pull --rebase --autostash origin "$BR" && return 0
+  git rebase --abort 2>/dev/null || true
+  rm -rf .git/rebase-merge .git/rebase-apply 2>/dev/null || true
+  git pull --no-rebase --no-edit -X ours origin "$BR" && return 0
+  git merge --abort 2>/dev/null || true
+  return 1
+}
 mkdir -p ops/logs
 TS="$(date +%Y-%m-%d_%H%M%S)"
 LOG="ops/logs/publish_${TS}.log"
@@ -54,6 +65,17 @@ _before="$(_selfhash)"
 find .git -name '*.lock' -delete 2>/dev/null || true
 git merge --abort  2>/dev/null || true
 git rebase --abort 2>/dev/null || true
+# ★2026-12-16: 12-13 夜に fix_now.sh の最後の pull --rebase が衝突し、**リベースが途中のまま**残った。
+#   `git rebase --abort` が効かず（rebase-merge ディレクトリだけが残る型）、ブランチも外れたまま（BR=HEAD）で、
+#   12-14〜16 の便は**公開はできても push が毎回失敗**＝公開済みの記録が消え、翌朝また同じ記事を公開していた。
+#   残骸を消し、ブランチを main に戻してから同期する（手元の未 push の記録は捨てる＝Mac はミラー。
+#   公開の二重化は publish_to_note / publish_paid_note の『公開記事一覧』ゲートで止める）。
+rm -rf .git/rebase-merge .git/rebase-apply 2>/dev/null || true
+if [ "$BR" = "HEAD" ] || [ -z "$BR" ]; then
+  echo "⚠️ ブランチが外れていた（detached HEAD）→ main に戻す"
+  BR=main
+  git fetch origin main && git checkout -f -B main origin/main
+fi
 git pull --rebase --autostash origin "$BR" || git pull --no-rebase --autostash origin "$BR" || { echo "⚠️ pull失敗→origin/${BR}へ強制同期(Macはミラー)"; git fetch origin "$BR" && git reset --hard "origin/${BR}"; }
 
 if [ "${COWORK_RUN_REEXEC:-0}" != "1" ] && [ "$(_selfhash)" != "$_before" ]; then
@@ -343,7 +365,7 @@ ${ffail}" || true
   for i in 1 2 3 4; do
     if git push origin "$BR"; then _pushed=1; break; fi
     echo "push 失敗（${i}回目）→ $BR を取得し直して再試行"
-    git pull --rebase --autostash origin "$BR" || true
+    _sync || true
     sleep $((2**i))
   done
   [ "${_pushed}" = "1" ] || echo "⚠️ push できませんでした。結果が手元にしか残っていません。"
@@ -564,7 +586,7 @@ _pushed2=0
 for i in 1 2 3 4; do
   if git push origin "$BR"; then _pushed2=1; break; fi
   echo "push 失敗（${i}回目）→ $BR を取得し直して再試行"
-  git pull --rebase --autostash origin "$BR" || true
+  _sync || true
   sleep $((2**i))
 done
 [ "${_pushed2}" = "1" ] || echo "⚠️ push できませんでした。結果が手元にしか残っていません。"

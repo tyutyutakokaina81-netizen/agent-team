@@ -447,6 +447,26 @@ def publish(md_path: Path, do_publish: bool, title_override, price_override, tag
         ctx = load_context(p)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
 
+        # ★2026-12-16: 有料3本目が5本公開された（Mac の記録が push されず毎朝キューに残った）。
+        #   公開の前に、自分の公開記事一覧（API）で同じタイトルが無いかを見る。判定できなければ公開しない。
+        if do_publish:
+            try:
+                from publish_to_note import creator_dedup_check as _cdc
+                page.goto("https://note.com/", wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(1200)
+                _dup = _cdc(page, title)
+            except Exception as _e:
+                print(f"⚠️  重複確認の準備に失敗: {_e}")
+                _dup = None
+            if _dup is None:
+                ctx.close()
+                sys.exit("✗ 重複ゲート: 公開記事一覧が取れず重複を確かめられない（fail-closed で公開中断）")
+            if _dup:
+                ctx.close()
+                print(f"PAID_DUPLICATE_SKIP\t{title}\t{' '.join(_dup)}")
+                sys.exit(f"✗ 重複ゲート: 同じタイトルの有料記事が既に公開されています → {', '.join(_dup)}")
+            print("✅ 重複ゲート通過（自分の公開記事一覧に同タイトルなし）")
+
         title_input = _open_editor(page)
         if title_input is None:
             print("⚠️  タイトル入力欄が見つかりません。note側のUI変更/ログイン切れの可能性。")
