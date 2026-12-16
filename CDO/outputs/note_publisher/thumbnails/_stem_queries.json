@@ -1280,11 +1280,11 @@
  },
  "2026-12-19_note記事_手羽先_骨の付いたまま手で持って食べる": {
   "queries": [
-   "tebasaki",
-   "Nagoya tebasaki chicken wings",
-   "手羽先 名古屋",
-   "fried chicken wings sesame Japan",
-   "手羽先 唐揚げ"
+   "Tebasaki chicken wings Nagoya",
+   "Nagoya-style chicken wings",
+   "chicken wings sesame pepper Japan",
+   "fried chicken wing tips Japan",
+   "名古屋 手羽先 唐揚げ"
   ],
   "reject": "店名・ロゴ・人の顔、衣の厚い唐揚げ、洋風のバッファローウィングは不可"
  }
