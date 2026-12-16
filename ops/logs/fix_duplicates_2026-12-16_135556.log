@@ -1,0 +1,57 @@
+=== ① リポジトリを main に戻す ===
+From https://github.com/tyutyutakokaina81-netizen/agent-team
+ * branch              main       -> FETCH_HEAD
+Reset branch 'main'
+branch 'main' set up to track 'origin/main'.
+Your branch is up to date with 'origin/main'.
+## main...origin/main
+=== ② 重複した公開記事を探して、余りを下書きに戻す ===
+🌐 本物のGoogle Chrome を使用しています
+=== 同じタイトルの公開記事: 4 組 ===
+  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+    残す: nff631851611f
+    下書きへ: ncaf876b9404a necf0e58bebf3 ne06de5652ccc n13c480e99f2e
+  郊外のロフト：高岡の道沿いに、今年、新しいショッピングセンターができた
+    残す: nb215291e107e
+    下書きへ: n8277f062fcde nd469c8523054 na5b151a0a324 nf055aa1af3af
+  ミズナラム：砺波のウイスキー蒸留所が、富山のミズナラの炭でラムを作った
+    残す: n89169157545b
+    下書きへ: n2e066471005a nc3a11c3f4236 n9d478b17e3b7 n17ea86539e18
+  ふく：袋の中で握った指で、値段が決まる（お取り寄せ69・山口）
+    残す: n45732572cf6f
+    下書きへ: n588b100b108e n6fec378912cd nc2e8d9ede315 ne9fcfcf95c72
+下書きへ戻す: 16 本
+  ncaf876b9404a: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	ncaf876b9404a	nff631851611f
+  necf0e58bebf3: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	necf0e58bebf3	nff631851611f
+  ne06de5652ccc: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	ne06de5652ccc	nff631851611f
+  n13c480e99f2e: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n13c480e99f2e	nff631851611f
+  n8277f062fcde: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n8277f062fcde	nb215291e107e
+  nd469c8523054: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	nd469c8523054	nb215291e107e
+  na5b151a0a324: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	na5b151a0a324	nb215291e107e
+  nf055aa1af3af: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	nf055aa1af3af	nb215291e107e
+  n2e066471005a: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n2e066471005a	n89169157545b
+  nc3a11c3f4236: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	nc3a11c3f4236	n89169157545b
+  n9d478b17e3b7: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n9d478b17e3b7	n89169157545b
+  n17ea86539e18: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n17ea86539e18	n89169157545b
+  n588b100b108e: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n588b100b108e	n45732572cf6f
+  n6fec378912cd: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	n6fec378912cd	n45732572cf6f
+  nc2e8d9ede315: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	nc2e8d9ede315	n45732572cf6f
+  ne9fcfcf95c72: DONE: 下書きに戻す 実行（公開URLは404になる想定）
+DUPLICATE_UNPUBLISHED	ne9fcfcf95c72	n45732572cf6f
+=== 結果: 下書きへ戻した 16 / 16 ===
+=== ③ 記録を push ===
