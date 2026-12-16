@@ -3229,6 +3229,15 @@
 "query": "みかん",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%E5%A4%A2%E6%9C%AA%E6%9D%A5%E3%81%BF%E3%81%8B%E3%82%93.jpg/1280px-%E5%A4%A2%E6%9C%AA%E6%9D%A5%E3%81%BF%E3%81%8B%E3%82%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-10-22_note記事_年賀状_一年に一度だけ紙で届く": {
+"author": "Rijksmuseum",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Nieuwjaarsfestiviteiten_in_Japan_The_New_Year_Game_(titel_op_object),_RP-F-F13110.jpg",
+"file": "File:Nieuwjaarsfestiviteiten in Japan The New Year Game (titel op object), RP-F-F13110.jpg",
+"license": "CC0",
+"query": "Japanese New Year postcard blank",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nieuwjaarsfestiviteiten_in_Japan_The_New_Year_Game_%28titel_op_object%29%2C_RP-F-F13110.jpg/1280px-Nieuwjaarsfestiviteiten_in_Japan_The_New_Year_Game_%28titel_op_object%29%2C_RP-F-F13110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-10-22_note記事_甲府鳥もつ煮_そば屋のもう一皿": {
 "author": "円周率３パーセント",
 "backend": "wikimedia",
@@ -4693,5 +4702,32 @@
 "license": "CC BY-SA 4.0",
 "query": "snowy parking lot",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Snowy_Brampton_Mall_parking_lot_-_20251231.jpg/1280px-Snowy_Brampton_Mall_parking_lot_-_20251231.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-19_note記事_とやまスノーピアード_富山駅の前に光のスノードームが置かれた": {
+"author": "Kzaral\n\n This photo was taken with iPhone XS",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:JR_Toyama_Station_(50762242262).jpg",
+"file": "File:JR Toyama Station (50762242262).jpg",
+"license": "CC BY 2.0",
+"query": "Toyama Station night",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/JR_Toyama_Station_%2850762242262%29.jpg/1280px-JR_Toyama_Station_%2850762242262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-19_note記事_富山北口横丁_駅の北側のフードホールが一年たった": {
+"author": "Sashimiteishoku",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Toyama_Station_north_entrance.jpg",
+"file": "File:Toyama Station north entrance.jpg",
+"license": "CC0",
+"query": "富山駅 北口",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Toyama_Station_north_entrance.jpg/1280px-Toyama_Station_north_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-19_note記事_手羽先_骨の付いたまま手で持って食べる": {
+"author": "Kos88",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Kishimen_in_Nagoya_station%EF%BC%88%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%81%AE%E3%81%8D%E3%81%97%E3%82%81%E3%82%93%EF%BC%89.JPG",
+"file": "File:Kishimen in Nagoya station（名古屋駅のきしめん）.JPG",
+"license": "CC BY-SA 4.0",
+"query": "tebasaki",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kishimen_in_Nagoya_station%EF%BC%88%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%81%AE%E3%81%8D%E3%81%97%E3%82%81%E3%82%93%EF%BC%89.JPG/1280px-Kishimen_in_Nagoya_station%EF%BC%88%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%A7%85%E3%81%AE%E3%81%8D%E3%81%97%E3%82%81%E3%82%93%EF%BC%89.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
