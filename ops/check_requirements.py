@@ -434,8 +434,9 @@ try:
         if _age_h > 26:
             add("R22 日次実行の生存", "BROKEN",
                 f"最後の auto-publish 報告から **{_age_h:.0f}時間**（{_last}）"
-                f" → Mac側の日次実行(crontab 0 8 * * *)が動いていない疑い。"
-                f" `crontab -l` と `ops/logs/cron.log` を確認する")
+                f" → Mac側の日次実行（launchd の com.agentteam.publish・毎朝8:00）が動いていない疑い。"
+                f" Mac がスリープ/電源オフ/ネット切れでないか、`launchctl list | grep agentteam` と"
+                f" ops/logs/launchd.out.log を確認する。オーナーに Mac で cowork_run.sh を回すよう頼む")
         else:
             add("R22 日次実行の生存", "OK",
                 f"最後の auto-publish 報告は {_age_h:.0f}時間前（{_last}）")
