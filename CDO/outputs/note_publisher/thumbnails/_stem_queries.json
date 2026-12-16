@@ -1257,5 +1257,35 @@
    "thin udon cold zaru Japan"
   ],
   "reject": "店名・商品パッケージが主題のもの、太いうどん、人の顔は不可"
+ },
+ "2026-12-19_note記事_とやまスノーピアード_富山駅の前に光のスノードームが置かれた": {
+  "queries": [
+   "Toyama Station illumination",
+   "富山駅 イルミネーション",
+   "Toyama Station night",
+   "Toyama Station south exit winter",
+   "winter illumination Japan station plaza"
+  ],
+  "reject": "人の顔が主題・看板の店名・他県の駅が主題のものは不可"
+ },
+ "2026-12-19_note記事_富山北口横丁_駅の北側のフードホールが一年たった": {
+  "queries": [
+   "food hall Japan interior",
+   "Japanese food court seating",
+   "Toyama Station north exit",
+   "富山駅 北口",
+   "izakaya oden Japan"
+  ],
+  "reject": "店名・看板・メニューの値段が主題のもの、人の顔は不可"
+ },
+ "2026-12-19_note記事_手羽先_骨の付いたまま手で持って食べる": {
+  "queries": [
+   "tebasaki",
+   "Nagoya tebasaki chicken wings",
+   "手羽先 名古屋",
+   "fried chicken wings sesame Japan",
+   "手羽先 唐揚げ"
+  ],
+  "reject": "店名・ロゴ・人の顔、衣の厚い唐揚げ、洋風のバッファローウィングは不可"
  }
 }
