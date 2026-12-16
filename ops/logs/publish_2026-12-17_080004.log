@@ -286,3 +286,106 @@ done. published=3 failed=0 paid=1/1 thumb_fail=0  log=ops/logs/publish_2026-12-1
 
 === 結果: 更新 9 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-17_002_cowork_code.yaml  id=2026-12-17_002
+[main cf045dd1] cowork: paid-footer insertion pass (2026-12-17_080004)
+ 6 files changed, 158 insertions(+), 15 deletions(-)
+ create mode 100644 ops/outbox/2026-12-17_002_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   7bc957dd..cf045dd1  main -> main
+
+=== コメントに自動返信する ===
+同じ雪国でも、地方地
+
+書いた: READY 0件 / 保留 1件 → /Users/apple/agent-team-run/ops/comments/replies.tsv
+  ✅ 返信した（API で is_creator_replied=True を確認）
+
+== 投稿 1件（2026-12-17）==
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+  - 富山北口横丁：駅の北側のフードホールが、一年たった: スキ0件か、ボタンが無い
+  - とやまスノーピアード：富山駅の前に、光のスノードームが置: スキ0件か、ボタンが無い
+  ● 郊外のロフト：高岡の道沿いに、今年、新しいショッピングセ: 3スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 稲庭うどん：油を使わずに、八の字に掛けて伸ばす（お取り寄: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● ミズナラム：砺波のウイスキー蒸留所が、富山のミズナラの炭: 4スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "avengerszzz",
+  "title": "#氷見フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "already-following"
+ }
+]
+記録: 2026-12-17 206フォロワー / 今回フォローできた 2人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      308     13   12  手袋：片方だけが、見つからない
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 有料記事の価格をそろえる ===
+🌐 本物のGoogle Chrome を使用しています
+=== 公開中の有料記事 8本（目標 ¥100）===
+  nd5dd22497621  ¥100  富山の春、いつ行けばいいか：花と祭りとアルペンルート開通の日付一覧【2027年3〜6月の計画用・英語版つき】
+  nff631851611f  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ncaf876b9404a  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  necf0e58bebf3  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ne06de5652ccc  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n13c480e99f2e  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n16aa1f060883  ¥100  富山湾の魚、いつからいつまで：冬から春の解禁日と終わりの日の一覧【2026-27】
+  ncfef8e9c0d90  ¥100  この冬の富山・高岡・氷見：冬に閉まる場所、冬だけ開く場所、予約が要る場所【2026-27冬】
+価格を変える: 0本
+=== 結果: 変更 0 / 失敗 0 ===
+=== チップ（旧サポート）の設定を読む（読み取りのみ）===
+🌐 本物のGoogle Chrome を使用しています
+API .user.disable_support = null
+API .user.purchase_appeal_text_support = null
+API .user.support_box_appeal_text = null
+API .user.custom_support_box = null
+API .can_multiple_limited_note = false
+API .is_supported = false
+API .is_recently_tip = false
+== https://note.com/settings/account status=200 final=https://note.com/settings/account
+  text: 購入・チップ履歴
+  text: チップ機能を使った支払いを受け付ける
+== https://note.com/settings/creator status=404 final=https://note.com/settings/creator
+== https://note.com/settings/tip status=404 final=https://note.com/settings/tip
+== https://note.com/settings/support status=404 final=https://note.com/settings/support
+== https://note.com/settings/profile status=200 final=https://note.com/settings/profile
+== https://note.com/sitesettings/creator status=404 final=https://note.com/sitesettings/creator
+== https://note.com/sitesettings/support status=404 final=https://note.com/sitesettings/support
+== https://note.com/sitesettings/tip status=404 final=https://note.com/sitesettings/tip
+== 記事ページのボタン: []
+書き出し: /Users/apple/agent-team-run/ops/logs/tip_probe.txt
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+公開漏れ: 公開/確認 0 本・未処理 0 本
+  n0d8fdb9d0b43	SKIP_HAS_IMAGE
+  nac4021320e0b	SKIP_HAS_IMAGE
+  nbbd13e58ae19	SKIP_HAS_IMAGE
+更新できた: 0 / 98  （2026-12-17 08:27）
+クレジット行を足す記事: 0 本
+=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）===
+今回見たぶんは全部読者に見えている
+（意図して下書きにしている 2本は数えていない＝ops/intentional_drafts.tsv）
+  - n0443f87ce4df 氷見牛は、地元でもめったに食べられない。 … 氷見牛の重複（3本あるうちの1本）。下書きへ戻した
+  - nc7a3522ade60 氷見牛は、里山で育つ知る人ぞ知る牛だ。 … 氷見牛の重複（3本あるうちの1本）。2026-10-22 に下書きへ戻した
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-17_082750.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-17_082750.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-17 08:28）
+ログ: ops/logs/backfill_tags_2026-12-17_082759.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-17_003_cowork_code.yaml  id=2026-12-17_003

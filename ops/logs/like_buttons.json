@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/fit_pony7497/n/n6f67577414ed",
+ "url": "https://note.com/avengerszzz/n/n4350dc6367af",
  "buttons": [
   {
    "tag": "button",
@@ -34,19 +34,7 @@
   },
   {
    "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "プロフィールを非表示",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
+   "txt": "フォロー中",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
@@ -58,27 +46,9 @@
   },
   {
    "tag": "button",
-   "txt": "8",
-   "aria": "8スキ この記事にスキをつけたユーザーを見る",
+   "txt": "4",
+   "aria": "4スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "この記事を別の言語で読む",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "フォローする",
-   "aria": "",
-   "cls": "hidden ml-1 text-text-clickable-icon text-xs underline md:inline"
-  },
-  {
-   "tag": "button",
-   "txt": "フォロー",
-   "aria": "",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
@@ -88,20 +58,14 @@
   },
   {
    "tag": "button",
-   "txt": "タグを もっとみる",
-   "aria": "",
-   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
-  },
-  {
-   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
-   "txt": "8",
-   "aria": "8スキ この記事にスキをつけたユーザーを見る",
+   "txt": "4",
+   "aria": "4スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -130,7 +94,7 @@
   },
   {
    "tag": "button",
-   "txt": "フォロー",
+   "txt": "フォロー中",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
@@ -154,8 +118,8 @@
   },
   {
    "tag": "button",
-   "txt": "8",
-   "aria": "8スキ この記事にスキをつけたユーザーを見る",
+   "txt": "4",
+   "aria": "4スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -202,8 +166,8 @@
   },
   {
    "tag": "button",
-   "txt": "8",
-   "aria": "8スキ この記事にスキをつけたユーザーを見る",
+   "txt": "4",
+   "aria": "4スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {

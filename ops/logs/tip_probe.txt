@@ -1,0 +1,18 @@
+API .user.disable_support = null
+API .user.purchase_appeal_text_support = null
+API .user.support_box_appeal_text = null
+API .user.custom_support_box = null
+API .can_multiple_limited_note = false
+API .is_supported = false
+API .is_recently_tip = false
+== https://note.com/settings/account status=200 final=https://note.com/settings/account
+  text: 購入・チップ履歴
+  text: チップ機能を使った支払いを受け付ける
+== https://note.com/settings/creator status=404 final=https://note.com/settings/creator
+== https://note.com/settings/tip status=404 final=https://note.com/settings/tip
+== https://note.com/settings/support status=404 final=https://note.com/settings/support
+== https://note.com/settings/profile status=200 final=https://note.com/settings/profile
+== https://note.com/sitesettings/creator status=404 final=https://note.com/sitesettings/creator
+== https://note.com/sitesettings/support status=404 final=https://note.com/sitesettings/support
+== https://note.com/sitesettings/tip status=404 final=https://note.com/sitesettings/tip
+== 記事ページのボタン: []
