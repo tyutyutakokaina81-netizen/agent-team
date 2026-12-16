@@ -228,7 +228,12 @@ def main():
             if not snippet:
                 print("  ✗ 返信先のコメントが API で見つからない（消された／別記事）。飛ばす")
                 continue
-            snip = snippet[:24].replace("'", "")
+            # ★2026-12-16: 先頭24字には改行や全角スペースが入ることがあり（例『てつさん　はじめまして。\nほかの…』）、
+            #   画面の文字（段落ごとに分かれる）と一致せず『相手を特定できない』で毎回飛ばしていた。
+            #   空白で区切った塊のうち、いちばん長い塊（20字まで）で探す（短い挨拶は他のコメントと重なりやすい）。
+            import re as _re
+            _parts = [s for s in _re.split(r"[\s\u3000]+", snippet) if len(s) >= 6]
+            snip = (max(_parts, key=len) if _parts else snippet.strip())[:20].replace("'", "")
             if len(snip) < 6:
                 print("  ✗ 本文が短すぎて相手を特定できない。飛ばす")
                 continue

@@ -11,6 +11,11 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-16(466)（**★オーナーが fix_duplicates.sh を実行＝重複公開の余り16本をすべて下書きに戻した（有料3本目×4・郊外のロフト×4・ミズナラム×4・ふく×4）。稲庭うどんは重複なし。Mac のリポジトリは main に戻った。**
+★12-16 の手動便の見出し画像の後付けが『更新 0/98』＝set_header_image.py が画面の大きな画像の有無で『あり』と判定し全部飛ばしていた→記事の公開データ（api/v3 の eyecatch）で判定するよう修正。更新後も eyecatch が出たかで確かめてから DONE にする。
+★もやしの返信が『相手を特定できない』＝照合に使う先頭24字に改行・全角スペースが入っていた→空白で区切った最も長い塊（20字まで）で探すよう修正（post_comment_replies.py）。
+★12-16 13:15 の便の Mac 側の commit 3本（ログ・閲覧数・コメントの取得）は push されないまま捨てられた（checkout -B main origin/main）。雪吊りの新コメントは翌朝の取得で拾い直す。
+
 最終更新: 2026-12-16(465)（**★重大：12-14〜16 の Mac の便が push できず、毎朝キューの記事を重複公開していた。**
 ★原因＝12-13 夜の fix_now.sh の最後の `git pull --rebase` が header_image_todo.tsv で衝突し、リベースが途中のまま（rebase-merge ディレクトリが残る・detached HEAD＝BR=HEAD）。cowork_run.sh は公開はできても push が毎回失敗→公開済みの記録が消え→翌朝また公開。確認できた重複＝**有料3本目が5本**（nff631851611f ncaf876b9404a necf0e58bebf3 ne06de5652ccc n13c480e99f2e）。無料4本（ふく・ミズナラム・稲庭うどん・郊外のロフト）も複数ある見込み（未確認）。note検索の重複ゲートは前日の記事を拾えないので止められなかった。
 ★直したこと：①publish_to_note.py と publish_paid_note.py に『自分の公開記事一覧（API）で同タイトルを探す』重複ゲート（creator_dedup_check・有料は fail-closed）②cowork_run.sh が開始時に rebase の残骸を消し・外れたブランチを main に戻す／push 失敗時の取り直しを _sync（衝突したらリベースをやめ -X ours でマージ）に ③fix_now.sh の最後の pull も同様 ④12-16 13:15 の手動便の公開4本＋有料3本目を code 側で記録（registry・published・paid_published・paid_published_log）。

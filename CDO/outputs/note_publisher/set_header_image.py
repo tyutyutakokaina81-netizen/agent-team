@@ -303,6 +303,19 @@ def main():
                 break
 
             had = page.evaluate(_HAS_IMAGE_JS)
+            # ★2026-12-16: 画面の判定（大きな画像が上の方にあるか）だけだと、**98本すべてを『あり』と見て
+            #   1本も付けなかった**（12-16 の便・更新 0/98）。記事の公開データの eyecatch で確かめる。
+            #   公開データが取れたときはそちらを正とする。
+            try:
+                import json as _j, urllib.request as _u
+                with _u.urlopen(_u.Request(f"https://note.com/api/v3/notes/{nid}",
+                                           headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as _r:
+                    _ey = (_j.load(_r).get("data") or {}).get("eyecatch")
+                if bool(_ey) != bool(had):
+                    print(f"   （画面の判定={'あり' if had else 'なし'} ／ 公開データ={'あり' if _ey else 'なし'} → 公開データを使う）")
+                had = bool(_ey)
+            except Exception as _e:
+                print(f"   （公開データで確かめられない: {type(_e).__name__}。画面の判定を使う）")
             print(f"   見出し画像の有無（実行前）: {'あり' if had else 'なし'}")
 
             if args.probe:
@@ -354,7 +367,25 @@ def main():
             st = update_published(page, nid)
             print(f"   {st}")
             if st.startswith("UPDATED"):
-                mark_done(nid)
+                # ★2026-12-16: 『更新した』を画面だけで信じない。公開データに eyecatch が出たかで確かめる。
+                _ok = None
+                try:
+                    import json as _j, urllib.request as _u, time as _tm
+                    for _w in (4, 8, 15):
+                        _tm.sleep(_w)
+                        with _u.urlopen(_u.Request(f"https://note.com/api/v3/notes/{nid}",
+                                                   headers={"User-Agent": "Mozilla/5.0"}), timeout=15) as _r:
+                            if (_j.load(_r).get("data") or {}).get("eyecatch"):
+                                _ok = True
+                                break
+                    _ok = bool(_ok)
+                except Exception:
+                    _ok = None
+                if _ok is False:
+                    st = "UPDATED_BUT_NO_EYECATCH"
+                    print("   ✗ 更新は押したが、公開データに見出し画像が出ていない（DONE にしない）")
+                else:
+                    mark_done(nid)
             results.append((nid, st))
         ctx.close()
 
