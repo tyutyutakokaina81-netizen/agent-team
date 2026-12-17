@@ -1,0 +1,33 @@
+name: Watch note comment counts (read-only)
+# 2026-12-17 オーナー「コメントがあった過去記事は必ず返信して／確認する方法は新たに検討して」。
+# 過去記事を Mac のブラウザで1本ずつ巡回するのはやめた。かわりに、ネットのある Actions が
+# 公開APIで全記事のコメント数を読み、前回より増えた記事だけを ops/comments/new_comment_targets.tsv に出す。
+# Mac の朝の便はその記事だけを開いてコメントを取り、返信する。ログイン不要・読み取りのみ。
+on:
+  schedule:
+    - cron: "13 21 * * *"   # 毎朝 6:13 JST（Mac の 8:00 の便より前）
+  push:
+    branches: [main]
+    paths:
+      - "ops/comment_watch_requests/**"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: note-comment-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read comment counts of all articles
+        run: python3 ops/comment_watch.py
+      - name: Commit
+        run: |
+          git config user.name "comment-watch-bot"
+          git config user.email "comment-watch-bot@users.noreply.github.com"
+          git add ops/comments/comment_counts.tsv ops/comments/new_comment_targets.tsv ops/logs/comment_watch_last.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "auto: コメント数の確認（増えた記事を targets に出す）"
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep 5; done
