@@ -102,6 +102,7 @@ tag_zero=0
 login_fail=0
 fail_reasons=""
 
+NEWIDS="ops/logs/new_ids_${TS}.tsv"; : > "$NEWIDS"
 for f in drafts/queue/*.md; do
   name="$(basename "$f")"
   echo "--- 公開試行: ${name} ---"
@@ -154,6 +155,8 @@ for f in drafts/queue/*.md; do
     mkdir -p drafts/published
     git mv "$f" "drafts/published/$name" 2>/dev/null || mv "$f" "drafts/published/$name"
     published=$((published+1)); ok_list="${ok_list} ${name}"
+    _nid="$(echo "$out" | grep -oE 'notes/n[0-9a-f]+/publish' | tail -1 | cut -d/ -f2)"
+    [ -n "$_nid" ] && printf '%s\t%s\n' "$_nid" "$name" >> "$NEWIDS"
   else
     failed=$((failed+1)); fail_list="${fail_list} ${name}"
     # ★失敗理由を1行だけ抽出（ログはgitignoreでcode側から読めないため、報告に理由を残す）。
@@ -197,6 +200,7 @@ for q in drafts/paid_queue/*.txt; do
     #   （この後の『有料note導線の差し込み』工程が実際に差し込む）。記事の <!-- PROMO --> 行を読む。
     python3 ops/paid_promo.py --paid-id "$pid" --article "$art" --go 2>&1 | tail -3 || true
     echo "PAID_PUBLISHED_RECORD	${pid}	$(basename "$art")" >> ops/paid_published_log.tsv
+    printf '%s\t%s\n' "$pid" "$(basename "$art")" >> "$NEWIDS"
   else
     paid_ng=$((paid_ng+1))
     preason="$(echo "$pout" | grep -m1 -E '✗|安全のため公開を中止|エラー|Error|ログイン|Timeout|タイムアウト' | sed 's/^[[:space:]]*//' | cut -c1-100)"
@@ -207,6 +211,15 @@ for q in drafts/paid_queue/*.txt; do
   fi
 done
 echo "=== summary(有料): published=${paid_ok} failed=${paid_ng} ==="
+
+# ★2026-12-17 オーナー指示「毎朝、新しい記事をサムネ入りで確実に公開して」:
+#   今朝出した記事だけを、ログアウトで見て「見えているか・見出し画像があるか」を確かめる。
+#   無ければ同じ便の後半（公開漏れの公開／見出し画像の後付け）で直るよう、todo に登録する。
+echo "=== 今朝公開した記事を確かめる（見えているか・見出し画像）==="
+_vn_out="$(_limit 900 "$PYBIN" ops/verify_new_posts.py "$NEWIDS" 2>&1)"; _limit_note "$?" "今朝の記事の確認" 900
+echo "$_vn_out" | tee -a "$LOG"
+_vn_sum="$(echo "$_vn_out" | grep -m1 '=== 今朝の記事の確認' || echo '確認の結果行なし')"
+git add ops/logs/verify_new_*.tsv ops/header_image_todo.tsv ops/public_fix_todo.tsv 2>/dev/null || true
 
 # ---- コメント収集（R6）: 公開と**同じログイン済みプロファイル**で回す ----
 # 2026-09-01 の指示から実績ゼロのまま滞留していた要件。滞留の理由は「cowork に取得スクリプトが無い」
@@ -580,6 +593,7 @@ python3 ops/process_inbox.py post --from cowork --to code --type report \
 Xキュー: ${_xq_sum}
 X 自動投稿: ${_x_post_sum}
 読者に見えているか: ${_pub_sum}
+今朝の記事: ${_vn_sum}
 集客: ${_gr_sum}（目標 1日ひとり）
 コメント返信: ${_rp_sum:-0} 件を投稿
 ※ キーが入っていれば1日1本だけ自動投稿する。入っていなければ文面を用意するだけ。
