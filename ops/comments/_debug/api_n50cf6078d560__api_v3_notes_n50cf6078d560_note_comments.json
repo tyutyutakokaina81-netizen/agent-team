@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-11-21T19:29:43.451+09:00",
    "updated_at": "2026-11-21T19:29:43.451+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "9ef8a2cfa8f366aeda8cc45e9a670591",
     "urlname": "fit_sage5978",
@@ -38,7 +38,51 @@
    "note_key": "n50cf6078d560",
    "is_blocked": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc14f15aece18a",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "はじめまして、読んでくださってありがとうございます。豆の殻が少しだけ残っているところを拾っていただけて、うれしいです。工場の野菜のように見えても、あそこで生きものだったと分かる、というのは書きながらいちばん気に入っていたところでした。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 1,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-17T08:07:59.519+09:00",
+    "updated_at": "2026-12-17T08:07:59.519+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "9ef8a2cfa8f366aeda8cc45e9a670591",
+     "urlname": "fit_sage5978",
+     "nickname": "円の蔵本舗・四万十川",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/312635876/profile_e684f271da3741a792d388b4070f6b45.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n50cf6078d560",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   },
   {
    "key": "nc5599002a2612",

@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "key": "nc3ed654094011",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "てつさん、25本目お疲れさまです😊 沖縄限定の泡盛コーヒーが、行かずに箱で届いてしまったというお話、とても面白く読みました。限定は置く場所の話で、届く範囲ではないという見立てに、なるほどと思いました✨ カップはその場で飲みきるための形という指摘も印象的です。ふたを開けたとき、コーヒーと泡盛のどちらが残るのか、続きを楽しみにしています😊"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-11-27T09:24:27.695+09:00",
+   "updated_at": "2026-11-27T09:24:27.695+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "595ecb289f8643bc2fdc9f14d6461902",
+    "urlname": "kota2ww",
+    "nickname": "食べ歩きの買い物帖",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/334262456/profile_5f2d7b1588203874f4d4ddc5650f4f74.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "n37a11a94ef3e",
+   "is_blocked": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}

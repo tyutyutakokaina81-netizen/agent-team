@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "key": "nc0ca52f5d7eee",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "パリパリから柔らかく変わっていく、食べ始めと食べ終わりで別の料理になるという視点が面白かったです。あんをかけた瞬間から時計が動き始めるという表現も印象的でした。太麺と細麺、どちらから試そうか迷っています。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-05T08:43:23.033+09:00",
+   "updated_at": "2026-12-05T08:43:23.033+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "23ef6c6d141fd5d5e535d5262983e508",
+    "urlname": "morokoshi_choco",
+    "nickname": "CHOCO｜つい調べすぎちゃう編集ママの、わが子に与えたい学びと贈り物",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/346094646/profile_b8258164b6782f8a6350fd8c21b16498.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "nb7de03076b6a",
+   "is_blocked": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}
