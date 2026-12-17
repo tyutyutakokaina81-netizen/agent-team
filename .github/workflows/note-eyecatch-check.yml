@@ -1,0 +1,53 @@
+name: Check note header images (read-only)
+# 2026-12-16 追加。Mac の見出し画像の後付けが毎回『既に画像がある』で 0/98 になる。
+# 本当に note 側に見出し画像（eyecatch）が付いているのかを、公開 API（ログイン不要・読み取りのみ）で数える。
+# code のコンテナは note に繋がらない（A1）ので、ネットのある Actions で見る。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ops/eyecatch_requests/**"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: note-eyecatch-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read eyecatch of each article in header_image_todo.tsv
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, time
+          rows = []
+          for ln in open("ops/header_image_todo.tsv", encoding="utf-8"):
+              p = ln.rstrip("\n").split("\t")
+              if not p or p[0].startswith("#") or not p[0]:
+                  continue
+              done = p[0] == "DONE"
+              nid = p[1] if done else p[0]
+              if not nid.startswith("n"):
+                  continue
+              try:
+                  req = urllib.request.Request(f"https://note.com/api/v3/notes/{nid}", headers={"User-Agent": "Mozilla/5.0"})
+                  d = json.load(urllib.request.urlopen(req, timeout=20)).get("data") or {}
+                  ey = d.get("eyecatch") or ""
+                  st = d.get("status", "")
+              except Exception as e:
+                  ey, st = f"ERR:{type(e).__name__}", ""
+              rows.append(f"{nid}\t{'DONE' if done else 'TODO'}\t{st}\t{'HAS' if ey and not str(ey).startswith('ERR') else ('ERR' if str(ey).startswith('ERR') else 'NONE')}\t{ey}")
+              time.sleep(0.5)
+          open("ops/logs/eyecatch_check.tsv", "w", encoding="utf-8").write("note_id\ttodo\tstatus\teyecatch\turl\n" + "\n".join(rows) + "\n")
+          todo = [r for r in rows if "\tTODO\t" in r]
+          print("TODO rows:", len(todo), "HAS:", sum("\tHAS\t" in r for r in todo), "NONE:", sum("\tNONE\t" in r for r in todo))
+          PY
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ops/logs/eyecatch_check.tsv
+          git commit -m "auto: note の見出し画像の有無を公開APIで確認" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
