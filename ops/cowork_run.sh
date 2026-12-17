@@ -244,7 +244,10 @@ if [ $login_fail -eq 0 ]; then
     if [ "${PAST_CHECK:-0}" = "1" ]; then
       cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --backlog --limit 15 --debug 2>&1; "$PYBIN" "$CFETCH" --restale 3 --limit 20 --debug 2>&1)"
     else
-      cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1)"
+      # ★2026-12-17 オーナー「コメントがあった過去記事は必ず返信して」＝巡回のかわりに、
+      #   Actions（note-comment-watch.yml・毎朝6:13）がコメント数の増えた記事を
+      #   ops/comments/new_comment_targets.tsv に OPEN で出す。その記事だけ開く（1日20本まで）。
+      cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --targets-file ops/comments/new_comment_targets.tsv --limit 20 --debug 2>&1)"
     fi
     echo "$cout" | tee -a "$LOG"
     # 「=== 結果: 巡回 N / 新規コメント M / セレクタ外れ K ===」を合算する
@@ -409,7 +412,7 @@ echo "=== コメントに自動返信する ==="
 #   READY にしても出ていかなかった（取得と下書きだけ在って出口が無い状態）。
 _limit 240 python3 ops/auto_reply_comments.py --go 2>&1 | tail -3
 _limit_note "${PIPESTATUS[0]}" "返信の下書き作成" 240
-_rp_out="$(_limit 300 "$PYBIN" CDO/outputs/note_publisher/post_comment_replies.py --go 2>&1)"; _rc=$?
+_rp_out="$(_limit 300 "$PYBIN" CDO/outputs/note_publisher/post_comment_replies.py --go --limit 10 2>&1)"; _rc=$?
 _limit_note "$_rc" "コメント自動返信" 300
 echo "$_rp_out" | tail -3
 _rp_sum="$(echo "$_rp_out" | sed -n 's/.*== 投稿 \([0-9]*\)件.*/\1/p' | tail -1)"

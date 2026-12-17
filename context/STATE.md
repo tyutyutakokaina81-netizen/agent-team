@@ -11,6 +11,10 @@
 > 例: `grep -o '.\{200\}獅子舞.\{200\}' context/STATE_archive.md`
 > 追記はこれまで通りこのファイルの先頭チェーンに行い、**古い分は時々アーカイブへ送る**。
 
+最終更新: 2026-12-17(473)（**★オーナー指示「コメントがあった過去記事は必ず返信して／確認する方法は新たに検討して」。**
+新しい見つけ方＝**コメント数の差分**。GitHub Actions（.github/workflows/note-comment-watch.yml・毎朝6:13 JST・ops/comment_watch.py）が公開API（creators/safe_canna441/contents の commentCount）で**全474本のコメント数を1回で読む**→前回より増えた記事を ops/comments/new_comment_targets.tsv に OPEN で出す→Mac の朝の便が fetch_note_comments.py --targets-file でその記事だけ開いてコメントを取り DONE にする→自動返信（1日10件まで・同じ記事1日1件）。巡回より速く、取りこぼさない。
+初回の実測：**コメントのある記事 31本のうち、これまでの巡回で一度も拾えていなかった記事が約20本**（夏の打ち水・井波・雨晴・新米・水道水など）。31本とも OPEN にしたので、2日で全部開く。R6 は OPEN のまま2日以上も BROKEN に数える。19:43 のタスクに、HOLD・定型文・未返信は全部個別の返信を書く手順を足した。
+
 最終更新: 2026-12-17(472)（**★オーナー指示「それよりも、毎朝、新しい記事をサムネ入りで確実に公開して」。**
 ①Mac の朝の便（ops/cowork_run.sh）に『今朝公開した記事を確かめる』を足した＝ops/verify_new_posts.py が今朝の note_id だけをログアウトの API で見て、公開されているか・見出し画像があるかを確認。画像なし→header_image_todo.tsv、見えていない→public_fix_todo.tsv に自動登録し、同じ便の後半で直す。結果は ops/logs/verify_new_YYYY-MM-DD.tsv。
 ②19:43 の無料タスク（trig_01VmbnEzPKSZGey6Yh2q4Qoi）の指示を更新＝毎晩かならず3本をサムネつきでキューへ。3巡で写真が駄目なら写真待ちにせず題材を差し替える。写真の見つかりやすい題材を選ぶ。最初に今朝の verify_new を見る。

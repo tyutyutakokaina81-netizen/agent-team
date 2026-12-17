@@ -1061,6 +1061,17 @@ try:
                 _r6_stuck.append(f"{_r.get('comment_id')}（{_age}日）")
 except Exception:
     pass
+# ★2026-12-17: コメント数の増えた記事（Actions が出す OPEN）を2日以上開けていなければ、それも詰まり。
+try:
+    import datetime as _d6b
+    for _l in open(os.path.join(ROOT, "ops/comments/new_comment_targets.tsv"), encoding="utf-8").read().splitlines()[1:]:
+        _c = _l.split("\t")
+        if len(_c) >= 6 and _c[5] == "OPEN":
+            _age = (_d6b.date.today() - _d6b.date.fromisoformat(_c[4])).days
+            if _age >= 2:
+                _r6_stuck.append(f"{_c[0]}（コメント数が増えたのに{_age}日開いていない）")
+except Exception:
+    pass
 if _r6_stuck:
     add("R6 コメント返信", "BROKEN", f"**返信が出ていないコメント {len(_r6_stuck)}件**: {' / '.join(_r6_stuck[:4])}"
         " → post_comment_replies.py のログを見る（id の形・同じ記事は1日1件の制限）")

@@ -535,6 +535,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=10, help="巡回する記事数（0=全部）")
     ap.add_argument("--url", default="", help="この記事URLだけを対象にする")
+    ap.add_argument("--targets-file", default="",
+                    help="ops/comments/new_comment_targets.tsv の OPEN 行の記事だけ開く（2026-12-17 コメント数の差分方式）")
     ap.add_argument("--backlog", action="store_true", help="未スイープの古い記事を優先する")
     ap.add_argument("--rescan", action="store_true", help="スイープ済みも対象に含める")
     ap.add_argument("--debug", action="store_true", help="セレクタが外れたページのHTMLを保存")
@@ -551,7 +553,20 @@ def main():
     if not PROFILE_DIR.exists() or not any(PROFILE_DIR.iterdir()):
         sys.exit("✗ note 未ログイン。`python3 CDO/outputs/note_publisher/publish_to_note.py --login` を先に実行。")
 
-    if args.url:
+    _tf_keys = []
+    if args.targets_file:
+        # ★2026-12-17: 過去記事を順に巡回するのをやめ、Actions がコメント数の増えた記事を
+        #   new_comment_targets.tsv に OPEN で出す。ここではその記事だけ開く。
+        _tf = Path(args.targets_file)
+        _seen_k = set()
+        for _l in (_tf.read_text(encoding="utf-8").splitlines() if _tf.exists() else [])[1:]:
+            _c = _l.split("\t")
+            if len(_c) >= 6 and _c[5] == "OPEN" and _c[0] not in _seen_k:
+                _seen_k.add(_c[0]); _tf_keys.append((_c[0], _c[3]))
+        if args.limit:
+            _tf_keys = _tf_keys[:args.limit]
+        targets = [(f"https://note.com/safe_canna441/n/{k}", ttl) for k, ttl in _tf_keys]
+    elif args.url:
         targets = [(args.url, "")]
     else:
         targets = targets_from_registry(args.limit, include_swept=args.rescan, restale_days=args.restale)
@@ -728,6 +743,18 @@ def main():
             w.writerows(swept_rows)
 
     # 結果行は**必ず**出す（対象0でも出す）。有料フッターで「結果行なし＝失敗扱い」の事故があったため。
+    if args.targets_file and _tf_keys:
+        # 開いてコメントを取れた記事だけ DONE にする（取れなかったものは OPEN のまま翌朝もう一度）
+        _ok_urls = {r[0] for r in swept_rows} - {u for u, _ in unreadable_urls}
+        _tf = Path(args.targets_file)
+        _ls = _tf.read_text(encoding="utf-8").splitlines()
+        _n_done = 0
+        for _i, _l in enumerate(_ls):
+            _c = _l.split("\t")
+            if len(_c) >= 6 and _c[5] == "OPEN" and f"https://note.com/safe_canna441/n/{_c[0]}" in _ok_urls:
+                _c[5] = "DONE"; _ls[_i] = "\t".join(_c); _n_done += 1
+        _tf.write_text("\n".join(_ls) + "\n", encoding="utf-8")
+        log(f"コメント数が増えた記事: 開いた {len(_tf_keys)} / 取れて DONE にした {_n_done}")
     log(f"=== 結果: 巡回 {visited} / 新規コメント {found_total} / セレクタ外れ {no_selector}"
         f" / 未描画 {not_rendered} / **到達不能(404等) {not_found}** / 未公開(draft) {len(drafts)}"
         f" / **コメント有りだが本文が取れない {unreadable}** ===")
