@@ -1316,12 +1316,12 @@
  },
  "2026-12-17_有料note_ひみ寒ぶり今季はいつ何を見て買うか_宣言がなくなった冬の決め方": {
   "queries": [
-   "Himi yellowtail",
-   "Himi fishing port",
-   "氷見 ブリ",
-   "Toyama buri yellowtail",
-   "yellowtail fish market Japan"
+   "Toyama yellowtail buri",
+   "富山 ブリ 刺身",
+   "Japanese amberjack Seriola quinqueradiata whole",
+   "buri sashimi",
+   "yellowtail fish auction Japan"
   ],
-  "reject": "人の顔・店名・値札・電話番号が読めるもの、ブリ以外の魚が主題のもの、絵画は不可"
+  "reject": "人の顔・店名・値札・電話番号が読めるもの、ブリ以外の魚が主題のもの、白黒の古写真、絵画は不可"
  }
 }
