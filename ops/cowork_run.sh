@@ -226,7 +226,13 @@ if [ $login_fail -eq 0 ]; then
     #   つまり既存記事に後から来たコメントは構造的に見つからない。実際この日、
     #   オーナーには見えているコメントを「新規0件」と報告していた。
     #   3日より前に見たきりの記事を 20本/日 見直す＝全件をおよそ2週間で一周する。
-    cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --backlog --limit 15 --debug 2>&1; "$PYBIN" "$CFETCH" --restale 3 --limit 20 --debug 2>&1)"
+    # ★2026-12-17 オーナー指示「毎朝の過去の公開記事の点検不要」＝過去記事の巡回（backlog/restale）を既定で止めた。
+    #   新着10本だけ見る。戻すときは PAST_CHECK=1 bash ops/cowork_run.sh
+    if [ "${PAST_CHECK:-0}" = "1" ]; then
+      cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --backlog --limit 15 --debug 2>&1; "$PYBIN" "$CFETCH" --restale 3 --limit 20 --debug 2>&1)"
+    else
+      cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1)"
+    fi
     echo "$cout" | tee -a "$LOG"
     # 「=== 結果: 巡回 N / 新規コメント M / セレクタ外れ K ===」を合算する
     comment_new=$(echo "$cout" | sed -n 's/.*新規コメント \([0-9]*\) .*/\1/p' | awk '{s+=$1} END{print s+0}')
@@ -448,7 +454,7 @@ git add ops/note_stats.tsv 2>/dev/null || true
 # ★2026-12-13 総点検: R47（反映したはずの編集がライブに無い）の実測が30日止まっていた。
 #   english_live_recheck.tsv を作り直す道具（読み取りのみ・ログアウトAPI）はあるのに、どこからも呼ばれていなかった。
 #   週1回（日曜）だけ回す。
-if [ "$(date +%u)" = "7" ]; then
+if [ "${PAST_CHECK:-0}" = "1" ] && [ "$(date +%u)" = "7" ]; then
   echo "=== 英語要約がライブ本文に入っているかの実測（週1・読み取りのみ）==="
   _limit 900 python3 ops/check_english_live.py --recheck 2>&1 | tail -5
   _limit_note "${PIPESTATUS[0]}" "英語のライブ実測" 900
@@ -493,6 +499,8 @@ fi
 python3 ops/build_credit_manifest.py --go 2>&1 | tail -2
 git add CDO/outputs/note_footer/paid_footer_manifest.json 2>/dev/null || true
 
+# ★2026-12-17 オーナー指示「毎朝の過去の公開記事の点検不要」＝既定で止めた（PAST_CHECK=1 で戻る）。
+if [ "${PAST_CHECK:-0}" = "1" ]; then
 echo "=== 記事が読者に見えているかを少しずつ確認（ログアウト状態・読み取りのみ）==="
 # 2026-10-06: 公開済みのはずの3本が note 上では下書きのままだった（読者に1文字も見えていない）。
 # 氷見牛でも同じことが起きていて、単発の事故ではなかった。
@@ -502,6 +510,9 @@ _limit_note "$_rc" "読者に見えているかの確認" 600
 echo "$_pub_out" | tail -4
 _pub_sum="$(echo "$_pub_out" | grep -m1 -E '読者に見えていない記事|全部読者に見えている|新しく見るものは無い' || echo '結果行なし')"
 
+else
+  _pub_sum="過去記事の点検は停止中（オーナー指示 2026-12-17）"
+fi
 echo "=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）==="
 _en_out="$(_limit 600 bash ops/backfill_english.sh --go --limit 6 --nogit 2>&1)"; _rc=$?
 _limit_note "$_rc" "英語の追記" 600
