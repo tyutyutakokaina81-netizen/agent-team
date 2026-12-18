@@ -39,7 +39,7 @@ REG = os.path.join(ROOT, "CDO/outputs/note_publisher/published_registry.json")
 GO = "--go" in sys.argv
 # 1回に自動で出す上限。**残りは人（か Claude）が中身を読んで書く**。
 #   機械の返信は「礼」止まりなので、数を出すほど薄さが並ぶ。
-MAX_AUTO = 3
+MAX_AUTO = 10   # 2026-12-18: 投稿側の1日10件にそろえた（3件だと溢れた分が永久に残った）
 
 # 自動で返さないもの。ここは**広めに取る**（迷ったら人に回す）。
 HOLD = {
@@ -219,7 +219,9 @@ def load_done():
     if os.path.exists(REPLIES):
         with open(REPLIES, encoding="utf-8") as fh:
             for r in csv.reader(fh, delimiter="\t"):
-                if r and not r[0].startswith("comment_id"):
+                # ★2026-12-18: HOLD-overflow（その日の上限で溢れただけ）は「扱い済み」にしない＝翌日もう一度考える。
+                #   以前はここで done に入れていたので、溢れたコメントは二度と返信されなかった。
+                if r and not r[0].startswith("comment_id") and not (len(r) > 3 and r[3] == "HOLD-overflow"):
                     done.add(canonical_comment_id(r[0], r[1] if len(r) > 1 else ""))
     return done
 
@@ -275,6 +277,16 @@ def main():
         print(f"\nDRY: {len(rows)}件。`--go` で replies.tsv に書く")
         return 0
     head = not os.path.exists(REPLIES) or os.path.getsize(REPLIES) == 0
+    # ★2026-12-18: 翌日に考え直した HOLD-overflow の古い行は消してから書く（同じコメントの行を2つにしない）
+    _redo = {r[0] for r in rows}
+    if os.path.exists(REPLIES):
+        with open(REPLIES, encoding="utf-8") as fh:
+            _old = list(csv.reader(fh, delimiter="\t"))
+        _keep = [r for r in _old if not (len(r) > 3 and r[3] == "HOLD-overflow"
+                                        and canonical_comment_id(r[0], r[1] if len(r) > 1 else "") in _redo)]
+        if len(_keep) != len(_old):
+            with open(REPLIES, "w", encoding="utf-8", newline="") as fh:
+                csv.writer(fh, delimiter="\t").writerows(_keep)
     with open(REPLIES, "a", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t")
         if head:

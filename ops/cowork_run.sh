@@ -217,7 +217,7 @@ echo "=== summary(有料): published=${paid_ok} failed=${paid_ng} ==="
 #   無ければ同じ便の後半（公開漏れの公開／見出し画像の後付け）で直るよう、todo に登録する。
 echo "=== 今朝公開した記事を確かめる（見えているか・見出し画像）==="
 _vn_out="$(_limit 900 "$PYBIN" ops/verify_new_posts.py "$NEWIDS" 2>&1)"; _limit_note "$?" "今朝の記事の確認" 900
-echo "$_vn_out" | tee -a "$LOG"
+echo "$_vn_out"
 _vn_sum="$(echo "$_vn_out" | grep -m1 '=== 今朝の記事の確認' || echo '確認の結果行なし')"
 git add ops/logs/verify_new_*.tsv ops/header_image_todo.tsv ops/public_fix_todo.tsv 2>/dev/null || true
 
@@ -249,7 +249,7 @@ if [ $login_fail -eq 0 ]; then
       #   ops/comments/new_comment_targets.tsv に OPEN で出す。その記事だけ開く（1日20本まで）。
       cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --targets-file ops/comments/new_comment_targets.tsv --limit 20 --debug 2>&1)"
     fi
-    echo "$cout" | tee -a "$LOG"
+    echo "$cout"
     # 「=== 結果: 巡回 N / 新規コメント M / セレクタ外れ K ===」を合算する
     comment_new=$(echo "$cout" | sed -n 's/.*新規コメント \([0-9]*\) .*/\1/p' | awk '{s+=$1} END{print s+0}')
     comment_sel_fail=$(echo "$cout" | sed -n 's/.*セレクタ外れ \([0-9]*\).*/\1/p' | awk '{s+=$1} END{print s+0}')
@@ -414,7 +414,7 @@ _limit 240 python3 ops/auto_reply_comments.py --go 2>&1 | tail -3
 _limit_note "${PIPESTATUS[0]}" "返信の下書き作成" 240
 _rp_out="$(_limit 300 "$PYBIN" CDO/outputs/note_publisher/post_comment_replies.py --go --limit 10 2>&1)"; _rc=$?
 _limit_note "$_rc" "コメント自動返信" 300
-echo "$_rp_out" | tail -3
+echo "$_rp_out" | grep -vE "^\s*$" | tail -40   # 2026-12-18: 3行では失敗の理由が見えなかった
 _rp_sum="$(echo "$_rp_out" | sed -n 's/.*== 投稿 \([0-9]*\)件.*/\1/p' | tail -1)"
 
 echo "=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）==="
@@ -500,7 +500,8 @@ for _nid in $(grep -v '^#\|^DONE\|^note_id\|^$' ops/public_fix_todo.tsv 2>/dev/n
   if echo "$_pf_o" | grep -qE '投稿するを押した|既に読者に見えている'; then _pf_ok=$((_pf_ok+1)); else _pf_ng=$((_pf_ng+1)); fi
 done
 echo "公開漏れ: 公開/確認 ${_pf_ok} 本・未処理 ${_pf_ng} 本"
-_hi_n="$(grep -v '^#' ops/header_image_todo.tsv 2>/dev/null | grep -v '^DONE' | grep -c '^n' || true)"
+# ★2026-12-18: REPLACE 札の行（見出し画像の差し替え）を数えていなかった＝7本が毎朝飛ばされていた。
+_hi_n="$(grep -v '^#' ops/header_image_todo.tsv 2>/dev/null | grep -v '^DONE' | grep -cE '^(n|REPLACE	n)' || true)"
 if [ "${_hi_n:-0}" -gt 0 ]; then
   # ★2026-12-13: 見出し画像の無い公開記事をまとめて直す日がある（100本規模）。1本30秒として上限を伸ばす。
   _hi_sec=$((600 + _hi_n * 30))

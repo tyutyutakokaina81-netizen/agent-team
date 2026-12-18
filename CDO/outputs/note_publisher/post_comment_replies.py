@@ -128,6 +128,8 @@ def dump(page, why):
     try:
         DUMP.mkdir(parents=True, exist_ok=True)
         (DUMP / "reply_ui.html").write_text(page.content(), encoding="utf-8")
+        _k = note_key_of(page.url) or "unknown"   # 2026-12-18: 最後の1枚で上書きされ、どの記事の失敗か分からなかった
+        (DUMP / f"reply_ui_{_k}.html").write_text(page.content(), encoding="utf-8")
         btns = page.eval_on_selector_all(
             "button, textarea, [contenteditable]",
             "els => els.slice(0,60).map(e => ({tag:e.tagName.toLowerCase(),"
