@@ -302,3 +302,112 @@ done. published=3 failed=0 paid=1/1 thumb_fail=0  log=ops/logs/publish_2026-12-1
 
 === 結果: 更新 10 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-19_002_cowork_code.yaml  id=2026-12-19_002
+[main a22e4aa7] cowork: paid-footer insertion pass (2026-12-19_080008)
+ 7 files changed, 221 insertions(+), 21 deletions(-)
+ create mode 100644 ops/outbox/2026-12-19_002_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   c1ef5a52..a22e4aa7  main -> main
+
+=== コメントに自動返信する ===
+HOLD-personal    自動では返さない: バイ貝を爪楊枝でくるん、と取り出して。食べたいー！
+
+書いた: READY 0件 / 保留 1件 → /Users/apple/agent-team-run/ops/comments/replies.tsv
+出す予定: 6件
+  [ja] https://note.com/safe_canna441/n/n50cf6078d560
+      いつも読んでくださってありがとうございます。ずっと安いままでいたぶん、少し上がっただけで目立ってしまうのかもしれません。「日の当たらない」を、そちらの意味でも読んでいただけるとは思っていませんでした。
+  [ja] https://note.com/safe_canna441/n/naa4e5cfd8838
+      荒縄の香り、懐かしいですね。今もそうなのかどうかは、私はきちんと確かめられていません。近所で見かける冬囲いでは、縄のほかに、ひもやネットのようなものも混ざっているように見えます。稲わらが手に入りにくくなって値段が上がっている、というお話も、言われてみればそうなのだろうと思いました。
+  [ja] https://note.com/safe_canna441/n/nd2a88f807421
+      お風呂上がりの赤ちゃん、いいたとえですね。あのさらっとした粉の手ざわりは、たしかにそういう感じがします。食べる前に、手に取ったところでもう少し気分がやわらぐのかもしれません。
+  [ja] https://note.com/safe_canna441/n/nb7de03076b6a
+      読んでくださってありがとうございます。太麺と細麺、どちらからでも楽しめると思いますが、「パリパリから柔らかく」の変わり方がはっきり見えるのは、細いほうの揚げた麺のほうかもしれません。試されたら、どちらが好みだったか、よければ教えてください。
+  [ja] https://note.com/safe_canna441/n/n2f79ca59e067
+      「畳が取り持つ縁」、なるほどと思いました。座布団も風呂敷も、床に座って、床に広げる暮らしの道具だったのかもしれません。畳が無くなると、広げる場所ごと無くなってしまうのですね。
+  [ja] https://note.com/safe_canna441/n/n37a11a94ef3e
+      いつも読んでくださってありがとうございます。25本目まで来ました。ふたを開けたとき、どちらが残るのかは、私もまだ分かっていません。飲んだら、続きとして書くつもりです。
+🌐 本物のGoogle Chrome を使用しています
+--- https://note.com/safe_canna441/n/n50cf6078d560  (comment nc5599002a2612)
+  返信ボタン: 3個
+  ⚠️ 送信したが API では返信が付いていない。POSTED にしない（次回また出すので、二重投稿になっていないか人が見ること）
+--- https://note.com/safe_canna441/n/naa4e5cfd8838  (comment nc7ca372aec91d)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+--- https://note.com/safe_canna441/n/nd2a88f807421  (comment nc44d687cefcad)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+--- https://note.com/safe_canna441/n/nb7de03076b6a  (comment nc0ca52f5d7eee)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+--- https://note.com/safe_canna441/n/n2f79ca59e067  (comment ncc28e052daaa3)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+--- https://note.com/safe_canna441/n/n37a11a94ef3e  (comment nc3ed654094011)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+== 投稿 5件（2026-12-19）==
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 昆布の養殖：昆布を買う県が、海で育て始めた: 5スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 初雪：富山では、平年は十二月三日に降る: 5スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● カステラ：底に、溶けきらない砂糖が残る（お取り寄せ72・: 3スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "kepitabi",
+  "title": "#氷見フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-19 212フォロワー / 今回フォローできた 10人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      321     12    4  ぶり大根：魚は変わらず、大根だけが変わる
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 有料記事の価格をそろえる ===
+🌐 本物のGoogle Chrome を使用しています
+=== 公開中の有料記事 10本（目標 ¥100）===
+  nea84699af812  ¥100  富山ブラック、どこで何を食べるか：駅の店・新しい一杯・カップ麺・東京と海外【2026冬・英語版つき】
+  nd2ed4c480065  ¥100  ひみ寒ぶり、今季はいつ・何を見て買うか：「宣言」がなくなった冬の決め方【2026-27・英語版つき】
+  nd5dd22497621  ¥100  富山の春、いつ行けばいいか：花と祭りとアルペンルート開通の日付一覧【2027年3〜6月の計画用・英語版つき】
+  nff631851611f  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ncaf876b9404a  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  necf0e58bebf3  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ne06de5652ccc  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n13c480e99f2e  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n16aa1f060883  ¥100  富山湾の魚、いつからいつまで：冬から春の解禁日と終わりの日の一覧【2026-27】
+  ncfef8e9c0d90  ¥100  この冬の富山・高岡・氷見：冬に閉まる場所、冬だけ開く場所、予約が要る場所【2026-27冬】
+価格を変える: 0本
+=== 結果: 変更 0 / 失敗 0 ===
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+公開漏れ: 公開/確認 0 本・未処理 0 本
+  ne1447c7fa2e8	SET_FAIL
+  n8df70f2edca6	SET_FAIL
+更新できた: 0 / 7  （2026-12-19 08:23）
+失敗分の証拠HTML: /Users/apple/agent-team-run/ops/logs/_thumb_debug  ← このフォルダごと commit すれば code が直せます
+クレジット行を足す記事: 0 本
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-19_082354.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-19_082354.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-19 08:24）
+ログ: ops/logs/backfill_tags_2026-12-19_082402.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-19_003_cowork_code.yaml  id=2026-12-19_003
