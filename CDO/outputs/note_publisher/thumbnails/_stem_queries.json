@@ -1354,5 +1354,15 @@
    "yatsuhashi close up"
   ],
   "reject": "絵画・屏風・店頭の陳列（包みの店名や値段が読める）・人物の顔"
+ },
+ "2026-12-18_有料note_富山ブラックどこで何を食べるか_駅の店新メニューカップ麺東京と海外": {
+  "queries": [
+   "Toyama black ramen",
+   "富山ブラック",
+   "Toyama Black ramen bowl",
+   "black shoyu ramen Toyama",
+   "Toyama ramen"
+  ],
+  "reject": "人物の顔・店の看板や店名が主題・カップ麺の商品パッケージ"
  }
 }
