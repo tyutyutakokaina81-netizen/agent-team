@@ -1059,6 +1059,11 @@ try:
             _age = (_d6.date.today() - _d6.date.fromisoformat((_r.get("updated_at") or "")[:10] or "2000-01-01")).days
             if _age >= 2 or (_r.get("comment_id") or "").startswith(("api_", "ntf_")):
                 _r6_stuck.append(f"{_r.get('comment_id')}（{_age}日）")
+        # ★2026-12-18: 自動返信は決まり文句を出さず HOLD-personal で夜の便に渡す。1日たっても書いていなければ詰まり。
+        if (_r.get("status") or "").startswith("HOLD-") and _r.get("status") != "HOLD-spam":
+            _age = (_d6.date.today() - _d6.date.fromisoformat((_r.get("updated_at") or "")[:10] or "2000-01-01")).days
+            if _age >= 1:
+                _r6_stuck.append(f"{_r.get('comment_id')}（{_r.get('status')}・{_age}日・個別の返信を書く）")
 except Exception:
     pass
 # ★2026-12-17: コメント数の増えた記事（Actions が出す OPEN）を2日以上開けていなければ、それも詰まり。

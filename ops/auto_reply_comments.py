@@ -261,6 +261,13 @@ def main():
                 rows.append([cid, art, lang, "HOLD-overflow", "", "", now])
                 skipped.append((cid, "HOLD-overflow", text[:40]))
                 continue
+            # ★2026-12-18: 決まり文句（JA_THANKS 等）をそのまま出すのをやめた。12-18 朝に3件が定型文で出た
+            #   （そばめし・手袋・醤油）。オーナー指示「コメントには必ず返信」＝相手の書いたことに触れる返信を、
+            #   夜の便（code）が1件ずつ書いて READY にする。ここでは HOLD-personal にして渡すだけ。
+            rows.append([cid, art, lang, "HOLD-personal", "", "", now])
+            skipped.append((cid, "HOLD-personal", text[:40]))
+            print(f"HOLD-personal [{lang}] {subject or '記事不明'}（夜に個別の返信を書く）")
+            continue
             phrase = ""
             seed = int(hashlib.md5(cid.encode()).hexdigest()[:6], 16)
             reply = build(lang, phrase, subject, seed, _is_own_place(text))
