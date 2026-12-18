@@ -1346,12 +1346,13 @@
  },
  "2026-12-21_note記事_八ツ橋_焼いた堅いものと焼かない柔らかいもの": {
   "queries": [
-   "Yatsuhashi",
    "Nama yatsuhashi",
-   "Yatsuhashi Kyoto sweets",
-   "八ツ橋",
-   "Yatsuhashi baked"
+   "Yatsuhashi confectionery",
+   "Yatsuhashi sweets Kyoto souvenir",
+   "生八ツ橋",
+   "八ッ橋 菓子",
+   "Yatsuhashi cinnamon"
   ],
-  "reject": "包装の店名が主題・人物の顔・店舗外観"
+  "reject": "絵画・屏風（八橋図）・庭園の橋・包装の店名が主題・人物の顔"
  }
 }
