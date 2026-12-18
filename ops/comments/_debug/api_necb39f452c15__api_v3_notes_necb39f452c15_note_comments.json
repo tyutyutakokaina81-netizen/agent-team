@@ -1,0 +1,47 @@
+{
+ "data": [
+  {
+   "key": "nceb838521cf8d",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "バイ貝を爪楊枝でくるん、と取り出して。食べたいー！"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-11-18T21:10:23.705+09:00",
+   "updated_at": "2026-11-18T21:10:23.705+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "11d02eb09dcc75b4eac747a3a979f18b",
+    "urlname": "fine_cocokara93",
+    "nickname": "めぐりん",
+    "profile_image_url": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_3-39088fff430aa9ec11d6e2a385dbcad45c8b79bde6c0c9ded10cd7abb960174f.png"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": "ありがとうございます",
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "necb39f452c15",
+   "is_blocked": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}

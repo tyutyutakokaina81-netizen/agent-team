@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-13T08:59:15.717+09:00",
    "updated_at": "2026-12-13T08:59:15.717+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "e717811e64971b080b16843ec4731631",
     "urlname": "tototo_kitchen",
@@ -38,7 +38,51 @@
    "note_key": "n4e1ec60883e2",
    "is_blocked": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc0c65d3ea1b2a",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "コメントありがとうございます。毎日こんな調子で書いています。よければまた覗いてみてください。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-18T08:08:09.632+09:00",
+    "updated_at": "2026-12-18T08:08:09.632+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "e717811e64971b080b16843ec4731631",
+     "urlname": "tototo_kitchen",
+     "nickname": "カレーと珈琲のキッチンカー「ととと」",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/337736447/profile_5d836b20dd296dded7fd53533cd0bf8b.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n4e1ec60883e2",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,

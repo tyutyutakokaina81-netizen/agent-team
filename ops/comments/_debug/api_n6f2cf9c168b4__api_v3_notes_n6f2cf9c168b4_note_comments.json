@@ -1,0 +1,91 @@
+{
+ "data": [
+  {
+   "key": "nc67ad4dc0e325",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "今日のこの話、めっちゃいいですね。季節をちゃんと感じられる人、すてきです。\n電車の料金とか更新できないから、書籍にはしないって前書いてありましたが…\nてつさんの選りすぐりの言葉と写真を手に取って本で読みたいです。\n"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 1,
+   "is_edited": false,
+   "created_at": "2026-07-23T21:08:11.295+09:00",
+   "updated_at": "2026-07-23T21:08:11.295+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": true,
+   "user": {
+    "key": "af99abd63ccecd008c1096cc53312f63",
+    "urlname": "green_10230506",
+    "nickname": "翠里",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/244787936/profile_2b6a338b684e0d93d374d3457ac7d96e.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "n6f2cf9c168b4",
+   "is_blocked": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": {
+    "key": "nc0a8e24b89d6d",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "翠里さん、うれしい言葉をありがとうございます。金屋町の朝の水の音、そう感じてもらえて嬉しいです。本で読みたいなんてじんときました。いつか写真と言葉をまとめられたらと、そっと夢見てみますね。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-07-23T21:12:56.243+09:00",
+    "updated_at": "2026-07-23T21:12:56.243+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "af99abd63ccecd008c1096cc53312f63",
+     "urlname": "green_10230506",
+     "nickname": "翠里",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/244787936/profile_2b6a338b684e0d93d374d3457ac7d96e.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n6f2cf9c168b4",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}

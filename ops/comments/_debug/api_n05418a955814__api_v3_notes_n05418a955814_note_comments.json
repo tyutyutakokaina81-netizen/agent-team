@@ -1,0 +1,91 @@
+{
+ "data": [
+  {
+   "key": "nc1e2051436861",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "「ここへ来ると、耳がまず先に町を知る。」という書き出しに、一気に引き込まれました。\n木槌や鑿の音、木の香り、石畳の熱まで伝わってきて、自分も井波の坂道を歩いているような気持ちになりました。\nそして「ここは、いまも本当に彫っている町なのだ。」という一文がとても印象的でした。\n観光地としてではなく、今も手仕事が息づいている町として描かれているからこそ、最後の問いかけが心に残りました。\nいつか実際に訪れて、その音を自分の耳でも聞いてみたくなりました。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 1,
+   "is_edited": false,
+   "created_at": "2026-07-31T05:41:24.403+09:00",
+   "updated_at": "2026-07-31T05:41:24.403+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": true,
+   "user": {
+    "key": "346d3d7d67a9c221912e506a5ffac03e",
+    "urlname": "localnotesjp",
+    "nickname": "港町編集室",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/292759081/profile_855b2f611cbaf822a4b19683e8dfeaaf.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": "また港町でお話ししましょう",
+   "comment_like_appeal_image": "https://assets.st-note.com/production/uploads/images/292789011/b945bf781cf5bf5323f9a7d49561a743.png?fit=bounds&format=jpeg&height=500&quality=85&width=500",
+   "is_root": true,
+   "note_key": "n05418a955814",
+   "is_blocked": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": {
+    "key": "nc4e9eac344f2d",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "うれしいご感想をありがとうございます。井波は工房ごとに鑿の拍子が違って、坂道を歩くと本当に「音の町」だと感じます。ぜひいつか、あの木の匂いと音を現地で確かめてみてください。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 1,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-07-31T15:10:10.225+09:00",
+    "updated_at": "2026-07-31T15:10:10.225+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "346d3d7d67a9c221912e506a5ffac03e",
+     "urlname": "localnotesjp",
+     "nickname": "港町編集室",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/292759081/profile_855b2f611cbaf822a4b19683e8dfeaaf.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n05418a955814",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}
