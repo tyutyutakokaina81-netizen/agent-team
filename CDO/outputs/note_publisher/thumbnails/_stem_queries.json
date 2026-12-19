@@ -1400,13 +1400,13 @@
  },
  "2026-12-19_有料note_富山高岡氷見の1月何がいつあるか_2027年1月版毎月更新": {
   "queries": [
-   "Takaoka winter snow",
-   "高岡 雪",
-   "Takaoka Daibutsu snow",
-   "Zuiryuji Takaoka winter",
-   "Toyama Takaoka winter",
-   "Himi winter sea"
+   "Amaharashi coast winter Takaoka",
+   "雨晴海岸 冬 高岡",
+   "Takaoka Daibutsu",
+   "Kurobe Gorge Railway winter",
+   "Unazuki snow",
+   "Tateyama from Amaharashi"
   ],
-  "reject": "人物の顔・店名・他県"
+  "reject": "人物の顔・店名・他県・白黒の古写真"
  }
 }
