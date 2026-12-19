@@ -28,7 +28,8 @@ jobs:
               if not p or p[0].startswith("#") or not p[0]:
                   continue
               done = p[0] == "DONE"
-              nid = p[1] if done else p[0]
+              # 2026-12-19: REPLACE 札の行（差し替え）も見る。先頭が REPLACE だと読み飛ばしていた。
+              nid = p[1] if (done or p[0] == "REPLACE") else p[0]
               if not nid.startswith("n"):
                   continue
               try:

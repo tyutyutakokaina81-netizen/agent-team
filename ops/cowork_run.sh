@@ -507,7 +507,9 @@ if [ "${_hi_n:-0}" -gt 0 ]; then
   _hi_sec=$((600 + _hi_n * 30))
   _hi_out="$(_limit "$_hi_sec" "$PYBIN" CDO/outputs/note_publisher/set_header_image.py 2>&1)"; _rc=$?
   _limit_note "$_rc" "見出し画像の後付け" "$_hi_sec"
-  echo "$_hi_out" | tail -4
+  # ★2026-12-19: tail -4 だけでは REPLACE 7本が SET_FAIL になった理由が読めなかった。全部を別ログに残す。
+  echo "$_hi_out" > "ops/logs/header_fix_${TS}.log"; git add -f "ops/logs/header_fix_${TS}.log" 2>/dev/null || true
+  echo "$_hi_out" | grep -E "^■|✗|✅|⚠|SET_FAIL|SKIP_|DONE|共通実装|見出し画像の有無|公開データ" | tail -60
 fi
 
 # ★2026-12-13: クレジット行は「本文の丸ごと差し替え」（fix_credits_on_note.sh）では足さない。

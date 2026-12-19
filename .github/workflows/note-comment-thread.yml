@@ -1,0 +1,64 @@
+name: Read note comment threads (read-only)
+# 2026-12-19 追加。Mac の返信が『送ったのに API では付いていない』と出た（もやしの記事）。
+# 別のコメントの下に付いたのかを、公開APIのコメント一覧（返信まで）で確かめる。ログイン不要・読み取りのみ。
+# 使い方: ops/comment_thread_requests/ に記事キー（n で始まる12桁）を1行ずつ書いたファイルを置いて push。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ops/comment_thread_requests/**"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: note-comment-thread
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dump comment threads
+        run: |
+          mkdir -p ops/logs/comment_threads
+          python3 - <<'PY'
+          import json, glob, re, urllib.request, time
+          keys = set()
+          for f in glob.glob("ops/comment_thread_requests/*.txt"):
+              keys |= set(re.findall(r"\bn[0-9a-f]{12}\b", open(f, encoding="utf-8").read()))
+          for k in sorted(keys):
+              out = {}
+              for path in (f"/api/v3/notes/{k}/note_comments", f"/api/v3/notes/{k}/note_comments?per_page=50&page=1"):
+                  try:
+                      req = urllib.request.Request("https://note.com" + path, headers={"User-Agent": "Mozilla/5.0"})
+                      out[path] = json.load(urllib.request.urlopen(req, timeout=20))
+                  except Exception as e:
+                      out[path] = {"error": f"{type(e).__name__}: {e}"}
+                  time.sleep(0.5)
+              # 各コメントの返信（子）も取る
+              try:
+                  first = out[f"/api/v3/notes/{k}/note_comments"]
+                  items = (first.get("data") or {}).get("note_comments") or first.get("data") or []
+                  for c in items if isinstance(items, list) else []:
+                      ck = c.get("key")
+                      if not ck:
+                          continue
+                      p = f"/api/v3/note_comments/{ck}/replies"
+                      try:
+                          req = urllib.request.Request("https://note.com" + p, headers={"User-Agent": "Mozilla/5.0"})
+                          out[p] = json.load(urllib.request.urlopen(req, timeout=20))
+                      except Exception as e:
+                          out[p] = {"error": f"{type(e).__name__}: {e}"}
+                      time.sleep(0.5)
+              except Exception as e:
+                  out["_replies_error"] = str(e)
+              json.dump(out, open(f"ops/logs/comment_threads/{k}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              print(k, "saved")
+          PY
+      - name: Commit result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f ops/logs/comment_threads
+          git commit -m "auto: note のコメント一覧（返信まで）を公開APIで確認" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

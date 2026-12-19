@@ -257,7 +257,11 @@ def main():
                     b = btns.nth(i)
                     cont = b.locator(
                         f"xpath=ancestor::*[contains(normalize-space(.),'{snip}')][1]")
-                    if cont.count() and len(cont.first.inner_text()) < 1500:
+                    # ★2026-12-19: もやしの記事（コメント2件）で、1件目の返信ボタンから辿った祖先が
+                    #   2件とも含むコメント欄全体（1500字未満）になり、**別のコメントの返信ボタンを掴んだ**疑い。
+                    #   祖先の中に返信ボタンが1個だけ＝そのコメント1件分の箱、のときだけ採る。
+                    if (cont.count() and len(cont.first.inner_text()) < 1500
+                            and cont.first.locator(REPLY_BTN).count() == 1):
                         target = (b, cont.first)
                         break
                 if not target:
