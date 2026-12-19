@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-05T08:43:23.033+09:00",
    "updated_at": "2026-12-05T08:43:23.033+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "23ef6c6d141fd5d5e535d5262983e508",
     "urlname": "morokoshi_choco",
@@ -38,7 +38,51 @@
    "note_key": "nb7de03076b6a",
    "is_blocked": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "ncfd8b65045d53",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "読んでくださってありがとうございます。太麺と細麺、どちらからでも楽しめると思いますが、「パリパリから柔らかく」の変わり方がはっきり見えるのは、細いほうの揚げた麺のほうかもしれません。試されたら、どちらが好みだったか、よければ教えてください。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-19T08:08:12.678+09:00",
+    "updated_at": "2026-12-19T08:08:12.678+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "23ef6c6d141fd5d5e535d5262983e508",
+     "urlname": "morokoshi_choco",
+     "nickname": "CHOCO｜つい調べすぎちゃう編集ママの、わが子に与えたい学びと贈り物",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/346094646/profile_b8258164b6782f8a6350fd8c21b16498.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "nb7de03076b6a",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,

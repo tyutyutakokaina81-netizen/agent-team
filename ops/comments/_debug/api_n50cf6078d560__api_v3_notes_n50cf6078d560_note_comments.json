@@ -18,7 +18,7 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 2,
+   "reply_count": 3,
    "is_edited": false,
    "created_at": "2026-11-21T19:29:43.451+09:00",
    "updated_at": "2026-11-21T19:29:43.451+09:00",
@@ -39,7 +39,7 @@
    "is_blocked": false,
    "is_replied_to_root": false,
    "latest_creator_reply": {
-    "key": "ncc0a8ab0ac9a0",
+    "key": "ncb8808182691c",
     "comment": {
      "type": "root",
      "children": [
@@ -58,8 +58,8 @@
     "like_count": 1,
     "reply_count": 0,
     "is_edited": false,
-    "created_at": "2026-12-18T08:07:26.463+09:00",
-    "updated_at": "2026-12-18T08:07:26.463+09:00",
+    "created_at": "2026-12-19T08:07:04.933+09:00",
+    "updated_at": "2026-12-19T08:07:04.933+09:00",
     "is_liked": false,
     "is_creator_liked": false,
     "is_creator_replied": false,

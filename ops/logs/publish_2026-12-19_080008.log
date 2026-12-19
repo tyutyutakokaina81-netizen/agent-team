@@ -348,3 +348,24 @@ DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.js
 ✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
 X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
 posted: ops/outbox/2026-12-19_003_cowork_code.yaml  id=2026-12-19_003
+[main 0ee00d84] cowork: daily backfill (english/follow/x-queue) 2026-12-19_080008
+ 33 files changed, 9561 insertions(+), 458 deletions(-)
+ create mode 100644 ops/logs/_thumb_debug/edit_n09933b286612_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_n21ee5c9c09e6_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_n2ee66207d121_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_n8df70f2edca6_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_na889c3862499_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_nd89da256a68d_fail.html
+ create mode 100644 ops/logs/_thumb_debug/edit_ne1447c7fa2e8_fail.html
+ create mode 100644 ops/logs/_thumb_debug/shot_n09933b286612_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_n21ee5c9c09e6_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_n2ee66207d121_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_n8df70f2edca6_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_na889c3862499_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_nd89da256a68d_fail.png
+ create mode 100644 ops/logs/_thumb_debug/shot_ne1447c7fa2e8_fail.png
+ create mode 100644 ops/logs/backfill_follow_2026-12-19_082354.log
+ create mode 100644 ops/logs/backfill_tags_2026-12-19_082402.log
+ create mode 100644 ops/outbox/2026-12-19_003_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   a22e4aa7..0ee00d84  main -> main

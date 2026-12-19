@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 2,
    "is_edited": false,
    "created_at": "2026-11-27T09:24:27.695+09:00",
    "updated_at": "2026-11-27T09:24:27.695+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "595ecb289f8643bc2fdc9f14d6461902",
     "urlname": "kota2ww",
@@ -38,7 +38,51 @@
    "note_key": "n37a11a94ef3e",
    "is_blocked": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc03298fed93d7",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "いつも読んでくださってありがとうございます。25本目まで来ました。ふたを開けたとき、どちらが残るのかは、私もまだ分かっていません。飲んだら、続きとして書くつもりです。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 1,
+    "is_edited": false,
+    "created_at": "2026-12-19T08:08:56.125+09:00",
+    "updated_at": "2026-12-19T08:08:56.125+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "595ecb289f8643bc2fdc9f14d6461902",
+     "urlname": "kota2ww",
+     "nickname": "食べ歩きの買い物帖",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/334262456/profile_5f2d7b1588203874f4d4ddc5650f4f74.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n37a11a94ef3e",
+    "is_blocked": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,
