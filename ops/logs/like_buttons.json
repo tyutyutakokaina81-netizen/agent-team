@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/kepitabi/n/nf83d8e716423",
+ "url": "https://note.com/an_groh40/n/n17e05bdf8822",
  "buttons": [
   {
    "tag": "button",
@@ -82,9 +82,9 @@
   },
   {
    "tag": "button",
-   "txt": "タグを もっとみる",
+   "txt": "チップで応援する",
    "aria": "",
-   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",

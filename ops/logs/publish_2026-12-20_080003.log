@@ -189,3 +189,123 @@ done. published=3 failed=0 paid=1/1 thumb_fail=0  log=ops/logs/publish_2026-12-2
 
 === 結果: 更新 10 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-20_002_cowork_code.yaml  id=2026-12-20_002
+[main 7a8b7201] cowork: paid-footer insertion pass (2026-12-20_080003)
+ 7 files changed, 208 insertions(+), 29 deletions(-)
+ create mode 100644 ops/outbox/2026-12-20_002_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   47f70434..7a8b7201  main -> main
+
+=== コメントに自動返信する ===
+新しく返すものは無い
+出す予定: 2件
+  [ja] https://note.com/safe_canna441/n/n50cf6078d560
+      はじめまして、読んでくださってありがとうございます。豆の殻が少しだけ残っているところを拾っていただけて、うれしいです。工場の野菜のように見えても、あそこで生きものだったと分かる、というのは書きながらいちばん気に入っていたところでした。
+  [ja] https://note.com/safe_canna441/n/necb39f452c15
+      ありがとうございます。くるん、と最後まで出てきたときが、ばい貝のいちばん楽しいところかもしれません。途中で切れてしまうことも多いのですが。
+🌐 本物のGoogle Chrome を使用しています
+--- https://note.com/safe_canna441/n/n50cf6078d560  (comment nca5f355929367)
+  返信ボタン: 3個
+DUMP: 返信先のコメントを画面で特定できない（いちばん安いのにいちばん日持ちせず、安さ） → /Users/apple/agent-team-run/ops/comments/_debug/reply_ui.html と reply_ui.json を保存した
+  ✗ 相手を特定できない。飛ばす（トップレベルには出さない）
+--- https://note.com/safe_canna441/n/necb39f452c15  (comment nceb838521cf8d)
+  返信ボタン: 1個
+  ✅ 返信した（API で is_creator_replied=True を確認）
+== 投稿 1件（2026-12-20）==
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+  - 和歌山ラーメン：車庫がなくなっても、「車庫前」は残った（: スキ0件か、ボタンが無い
+  ● ゲンゲ：干物の一袋が、今年から一尾減った: 1スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 冬至：毎年、六時間ずつ遅れてやってくる: 5スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  - 八ツ橋：焼いた堅いものと、焼かない柔らかいもの（お取り寄: スキ0件か、ボタンが無い
+  ● ぶりしゃぶ：今年の冬は、宣言がないまま始まった: 1スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "an_groh40",
+  "title": "#氷見フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-20 213フォロワー / 今回フォローできた 13人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      323     12    4  ぶり大根：魚は変わらず、大根だけが変わる
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 有料記事の価格をそろえる ===
+🌐 本物のGoogle Chrome を使用しています
+=== 公開中の有料記事 11本（目標 ¥100）===
+  ndb5f8acfb026  ¥100  富山・高岡・氷見の1月、何がいつあるか：行事・冬だけのトロッコ・夜の灯り【2027年1月版・毎月更新・英語版つき】
+  nea84699af812  ¥100  富山ブラック、どこで何を食べるか：駅の店・新しい一杯・カップ麺・東京と海外【2026冬・英語版つき】
+  nd2ed4c480065  ¥100  ひみ寒ぶり、今季はいつ・何を見て買うか：「宣言」がなくなった冬の決め方【2026-27・英語版つき】
+  nd5dd22497621  ¥100  富山の春、いつ行けばいいか：花と祭りとアルペンルート開通の日付一覧【2027年3〜6月の計画用・英語版つき】
+  nff631851611f  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ncaf876b9404a  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  necf0e58bebf3  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ne06de5652ccc  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n13c480e99f2e  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n16aa1f060883  ¥100  富山湾の魚、いつからいつまで：冬から春の解禁日と終わりの日の一覧【2026-27】
+  ncfef8e9c0d90  ¥100  この冬の富山・高岡・氷見：冬に閉まる場所、冬だけ開く場所、予約が要る場所【2026-27冬】
+価格を変える: 0本
+=== 結果: 変更 0 / 失敗 0 ===
+=== チップ（旧サポート）の設定を読む（読み取りのみ）===
+🌐 本物のGoogle Chrome を使用しています
+API .user.disable_support = null
+API .user.purchase_appeal_text_support = null
+API .user.support_box_appeal_text = null
+API .user.custom_support_box = null
+API .can_multiple_limited_note = false
+API .is_supported = false
+API .is_recently_tip = false
+== https://note.com/settings/account status=200 final=https://note.com/settings/account
+  text: 購入・チップ履歴
+  text: チップ機能を使った支払いを受け付ける
+== https://note.com/settings/creator status=404 final=https://note.com/settings/creator
+== https://note.com/settings/tip status=404 final=https://note.com/settings/tip
+== https://note.com/settings/support status=404 final=https://note.com/settings/support
+== https://note.com/settings/profile status=200 final=https://note.com/settings/profile
+== https://note.com/sitesettings/creator status=404 final=https://note.com/sitesettings/creator
+== https://note.com/sitesettings/support status=404 final=https://note.com/sitesettings/support
+== https://note.com/sitesettings/tip status=404 final=https://note.com/sitesettings/tip
+== 記事ページのボタン: []
+書き出し: /Users/apple/agent-team-run/ops/logs/tip_probe.txt
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+公開漏れ: 公開/確認 0 本・未処理 0 本
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+クレジット行を足す記事: 0 本
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-20_082144.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-20_082144.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-20 08:22）
+ログ: ops/logs/backfill_tags_2026-12-20_082153.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-20_003_cowork_code.yaml  id=2026-12-20_003

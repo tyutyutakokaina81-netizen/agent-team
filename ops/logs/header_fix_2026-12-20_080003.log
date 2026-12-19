@@ -1,0 +1,46 @@
+対象 7 件 / モード=設定して更新
+
+=== na889c3862499 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== n2ee66207d121 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== n21ee5c9c09e6 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== nd89da256a68d ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== n09933b286612 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== ne1447c7fa2e8 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+=== n8df70f2edca6 ===
+   見出し画像の有無（実行前）: なし
+   ✅ 画像を設定（button:has(svg[aria-label="画像を追加"]) → 画像をアップロード（file_chooser））
+   UPDATED:更新する
+
+================ 結果 ================
+  na889c3862499	UPDATED:更新する
+  n2ee66207d121	UPDATED:更新する
+  n21ee5c9c09e6	UPDATED:更新する
+  nd89da256a68d	UPDATED:更新する
+  n09933b286612	UPDATED:更新する
+  ne1447c7fa2e8	UPDATED:更新する
+  n8df70f2edca6	UPDATED:更新する
+更新できた: 7 / 7  （2026-12-20 08:21）
