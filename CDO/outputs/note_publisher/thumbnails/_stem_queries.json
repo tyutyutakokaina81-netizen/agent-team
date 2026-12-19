@@ -1364,5 +1364,38 @@
    "Toyama ramen"
   ],
   "reject": "人物の顔・店の看板や店名が主題・カップ麺の商品パッケージ"
+ },
+ "2026-12-22_note記事_除夜の鐘_高岡の国宝の寺で年の終わりに鐘を撞ける": {
+  "queries": [
+   "Zuiryuji Takaoka",
+   "Zuiryu-ji temple Takaoka",
+   "瑞龍寺 高岡",
+   "Zuiryuji Butsuden",
+   "Zuiryuji Sanmon",
+   "Zuiryu-ji winter"
+  ],
+  "reject": "人物の顔・他県の寺・絵画"
+ },
+ "2026-12-22_note記事_ゲンゲ_干物の一袋が今年から一尾減った": {
+  "queries": [
+   "Bothrocara hollandi",
+   "ゲンゲ 魚",
+   "genge fish Toyama",
+   "Lycodes eelpout",
+   "eelpout fish",
+   "Zoarcidae fish dried"
+  ],
+  "reject": "商品パッケージ・店名・別の魚"
+ },
+ "2026-12-22_note記事_和歌山ラーメン_車庫がなくなっても車庫前は残った": {
+  "queries": [
+   "Wakayama ramen",
+   "和歌山ラーメン",
+   "chuka soba Wakayama",
+   "Wakayama ramen bowl",
+   "tonkotsu shoyu ramen Wakayama",
+   "haya-zushi mackerel"
+  ],
+  "reject": "店名・看板・人物の顔"
  }
 }
