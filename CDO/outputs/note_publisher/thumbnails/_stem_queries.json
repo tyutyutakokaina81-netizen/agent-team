@@ -1400,12 +1400,12 @@
  },
  "2026-12-19_有料note_富山高岡氷見の1月何がいつあるか_2027年1月版毎月更新": {
   "queries": [
-   "Kurobe Gorge Railway winter",
-   "Unazuki station snow",
-   "黒部峡谷鉄道 冬",
-   "Kurobe Gorge snow",
-   "Toyama winter snow",
-   "Fugan Canal Kansui Park illumination"
+   "Takaoka winter snow",
+   "高岡 雪",
+   "Takaoka Daibutsu snow",
+   "Zuiryuji Takaoka winter",
+   "Toyama Takaoka winter",
+   "Himi winter sea"
   ],
   "reject": "人物の顔・店名・他県"
  }
