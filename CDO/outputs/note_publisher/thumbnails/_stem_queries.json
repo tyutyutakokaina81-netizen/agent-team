@@ -1420,14 +1420,14 @@
  },
  "2026-12-23_note記事_タラ汁街道_富山の東の端に汁の名前が付いた道がある": {
   "queries": [
-   "Hisui Coast Toyama",
-   "Miyazaki Coast Asahi",
-   "Sakai Asahi Toyama coast",
-   "Theragra chalcogramma",
-   "Alaska pollock fish",
-   "Tarajiru"
+   "Etchu-Miyazaki Station",
+   "Hisui Kaigan",
+   "Hisui coast jade beach Toyama",
+   "Asahi Toyama",
+   "Gadus chalcogrammus",
+   "Walleye pollock"
   ],
-  "reject": "店名・看板が読めるもの・人物の顔・他県の施設"
+  "reject": "郵便番号・地区名がファイル名に入るもの・店名・看板・人物の顔"
  },
  "2026-12-23_note記事_鶏ちゃん_たれの色が町ごとに違う": {
   "queries": [
