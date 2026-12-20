@@ -1408,5 +1408,32 @@
    "Tateyama from Amaharashi"
   ],
   "reject": "人物の顔・店名・他県・白黒の古写真"
+ },
+ "2026-12-23_note記事_氷見線_今年からカードで乗れるようになりこれから持ち主が変わる": {
+  "queries": [
+   "Himi Line train Amaharashi",
+   "氷見線 雨晴",
+   "Himi Line Takaoka",
+   "JR Himi Line"
+  ],
+  "reject": "人物の顔・駅名以外の店名や連絡先"
+ },
+ "2026-12-23_note記事_タラ汁街道_富山の東の端に汁の名前が付いた道がある": {
+  "queries": [
+   "Hisui Kaigan Asahi Toyama",
+   "ヒスイ海岸 朝日町",
+   "Asahi Toyama coast",
+   "たら汁"
+  ],
+  "reject": "店名・看板が読めるもの・人物の顔・他県の施設"
+ },
+ "2026-12-23_note記事_鶏ちゃん_たれの色が町ごとに違う": {
+  "queries": [
+   "Keichan Gifu",
+   "鶏ちゃん",
+   "Keichan chicken Gero",
+   "Gero Gifu"
+  ],
+  "reject": "店名・商品パッケージ・人物の顔"
  }
 }
