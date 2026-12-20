@@ -317,7 +317,18 @@ try:
     # 「未投入の在庫151本」のような**意味のない大きな数**が出て、メッセージが嘘になる
     # （母数を確かめずに数を出すのは、このリポジトリで繰り返している失敗そのもの）。
     _cut = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
-    _stock = []
+    # ★2026-12-20: 見出し画像が取れず『写真待ち』にした記事（_await_photo.txt）は、投入漏れではなく
+    #   **わざと入れていない**（無サムネで出さないため）。これを在庫に数えると、毎晩キューを入れる前の
+    #   時間帯に必ず BROKEN が出て、本物の投入漏れと区別できない。分けて数える。
+    _await = set()
+    try:
+        for _l in open(os.path.join(ROOT, "CDO/outputs/note_publisher/thumbnails/_await_photo.txt"), encoding="utf-8"):
+            _l = _l.strip()
+            if _l and not _l.startswith("#"):
+                _await.add(_l)
+    except Exception:
+        pass
+    _stock, _waiting = [], []
     for _f in sorted(glob.glob(os.path.join(ROOT, "CMO/outputs/2026-*_note記事_*.md"))):
         if os.path.basename(_f)[:10] < _cut:
             continue
@@ -329,13 +340,17 @@ try:
             continue
         if os.path.basename(_f) in {os.path.basename(x) for x in _q}:
             continue
+        if os.path.basename(_f)[:-3] in _await:
+            _waiting.append(os.path.basename(_f)[:-3])
+            continue
         _stock.append(os.path.basename(_f)[:-3])
+    _wnote = f"（写真待ちで入れていない {len(_waiting)}本は数えていない＝_await_photo.txt）" if _waiting else ""
     if not _q and _stock:
         add("R21 在庫があるのにキューが空", "BROKEN",
             f"公開キューが空なのに**未公開の完成記事が {len(_stock)}本**ある"
-            f"(例:{_stock[-1][:30]}…) → 次の日次実行が**公開0件**になる。drafts/queue/ へ投入する")
+            f"(例:{_stock[-1][:30]}…) → 次の日次実行が**公開0件**になる。drafts/queue/ へ投入する{_wnote}")
     elif not _q:
-        add("R21 在庫があるのにキューが空", "OK", "キューは空だが未公開の在庫も無い＝投入漏れではない")
+        add("R21 在庫があるのにキューが空", "OK", f"キューは空だが未公開の在庫も無い＝投入漏れではない{_wnote}")
     else:
         add("R21 在庫があるのにキューが空", "OK",
             f"キューに {len(_q)}本（未投入の在庫 {len(_stock)}本）")
