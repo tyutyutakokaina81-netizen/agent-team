@@ -1437,5 +1437,15 @@
    "Gero Gifu"
   ],
   "reject": "店名・商品パッケージ・人物の顔"
+ },
+ "2026-12-20_有料note_富山の1月雪と寒さはどのくらいか_2027年1月版毎月更新": {
+  "queries": [
+   "Takaoka snow",
+   "高岡 雪",
+   "Toyama snow winter city",
+   "Toyama tram snow",
+   "富山 雪景色"
+  ],
+  "reject": "人物の顔・店名や看板・他県の施設・絵画"
  }
 }
