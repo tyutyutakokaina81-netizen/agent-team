@@ -38,7 +38,8 @@ jobs:
               # 各コメントの返信（子）も取る
               try:
                   first = out[f"/api/v3/notes/{k}/note_comments"]
-                  items = (first.get("data") or {}).get("note_comments") or first.get("data") or []
+                  _d = first.get("data")
+                  items = _d if isinstance(_d, list) else ((_d or {}).get("note_comments") or [])
                   for c in items if isinstance(items, list) else []:
                       ck = c.get("key")
                       if not ck:

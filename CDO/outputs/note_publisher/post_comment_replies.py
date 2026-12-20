@@ -119,6 +119,27 @@ def creator_replied(note_key: str, comment_id: str):
     return None
 
 
+def reply_count(note_key: str, comment_id: str):
+    """API の reply_count（そのコメントに付いた返信の数）。取れなければ None。
+    ★2026-12-20: is_creator_replied は一度返信すると True のままなので、
+      取り違えた返信が既に付いているコメントでは『付いた』の確認にならない。前後の数で見る。"""
+    import urllib.request
+    try:
+        with urllib.request.urlopen(
+                f"https://note.com/api/v3/notes/{note_key}/note_comments", timeout=20) as r:
+            data = json.loads(r.read().decode("utf-8"))
+    except Exception:
+        return None
+    comment_id = comment_id[4:] if comment_id.startswith("api_") else comment_id
+    for c in (data.get("data") or []):
+        if c.get("key") == comment_id:
+            try:
+                return int(c.get("reply_count") or 0)
+            except Exception:
+                return None
+    return None
+
+
 def note_key_of(url: str):
     m = re.search(r"/n/(n[0-9a-f]{12})", url or "")
     return m.group(1) if m else ""
@@ -239,6 +260,7 @@ def main():
             if len(snip) < 6:
                 print("  ✗ 本文が短すぎて相手を特定できない。飛ばす")
                 continue
+            _before = reply_count(nkey, cid)   # 送る前の返信の数（あとで増えたかを見る）
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 page.wait_for_timeout(4000)
@@ -253,7 +275,20 @@ def main():
                 n = btns.count()
                 print(f"  返信ボタン: {n}個")
                 target = None
-                for i in range(n):
+                # ★2026-12-20: 画面の各コメントには id="note-comment-<コメントid>" が付いている。
+                #   まずそれで箱を決め、**その箱に直接属する**返信ボタン（入れ子の返信の中のものは除く）が
+                #   1個のときだけ押す。文字で探すやり方は、返信が付いたコメントで箱が広がり、
+                #   12-19 に別のコメントの下へ返信が付いた（もやしの記事）。
+                _bare = cid[4:] if cid.startswith("api_") else cid
+                _box = page.locator(f"[id='note-comment-{_bare}']")
+                if _box.count() == 1:
+                    _own = _box.first.locator(
+                        "xpath=.//button[.//*[local-name()='svg'][@aria-label='返信']]"
+                        f"[ancestor::*[starts-with(@id,'note-comment-')][1][@id='note-comment-{_bare}']]")
+                    print(f"  id で箱を特定: 自分の返信ボタン {_own.count()}個")
+                    if _own.count() == 1:
+                        target = (_own.first, _box.first)
+                for i in (range(n) if target is None else []):
                     b = btns.nth(i)
                     cont = b.locator(
                         f"xpath=ancestor::*[contains(normalize-space(.),'{snip}')][1]")
@@ -304,7 +339,15 @@ def main():
                 page.wait_for_timeout(4000)
 
                 # ★API で実際に付いたか確かめてから POSTED にする
-                ok = creator_replied(nkey, cid)
+                #   返信の数が増えたかで見る（取れないときだけ is_creator_replied に戻る）
+                _after = reply_count(nkey, cid)
+                if _before is not None and _after is not None:
+                    ok = _after > _before
+                    print(f"  返信の数: {_before} → {_after}")
+                    if _after > _before + 1:
+                        print("  ⚠️ 返信が2件以上増えた＝二重投稿の疑い。人が見ること")
+                else:
+                    ok = creator_replied(nkey, cid)
                 if ok is True:
                     rows[idx][3] = "POSTED"
                     rows[idx][5] = url
