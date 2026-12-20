@@ -44,13 +44,21 @@ jobs:
                       ck = c.get("key")
                       if not ck:
                           continue
-                      p = f"/api/v3/note_comments/{ck}/replies"
-                      try:
-                          req = urllib.request.Request("https://note.com" + p, headers={"User-Agent": "Mozilla/5.0"})
-                          out[p] = json.load(urllib.request.urlopen(req, timeout=20))
-                      except Exception as e:
-                          out[p] = {"error": f"{type(e).__name__}: {e}"}
-                      time.sleep(0.5)
+                      # 返信一覧の URL は公開されていないので、候補を順に試して記録する
+                      for p in (f"/api/v3/note_comments/{ck}/replies",
+                                f"/api/v3/notes/{k}/note_comments/{ck}/replies",
+                                f"/api/v3/notes/{k}/note_comments?parent_key={ck}",
+                                f"/api/v3/notes/{k}/note_comments?root_key={ck}",
+                                f"/api/v3/note_comments/{ck}/children",
+                                f"/api/v3/note_comments/{ck}",
+                                f"/api/v2/note_comments/{ck}/replies",
+                                f"/api/v3/notes/{k}/note_comments/{ck}"):
+                          try:
+                              req = urllib.request.Request("https://note.com" + p, headers={"User-Agent": "Mozilla/5.0"})
+                              out[p] = json.load(urllib.request.urlopen(req, timeout=20))
+                          except Exception as e:
+                              out[p] = {"error": f"{type(e).__name__}: {e}"}
+                          time.sleep(0.5)
               except Exception as e:
                   out["_replies_error"] = str(e)
               json.dump(out, open(f"ops/logs/comment_threads/{k}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
