@@ -261,5 +261,10 @@
   "next_page": null,
   "total_count": 2
  },
- "_replies_error": "'list' object has no attribute 'get'"
+ "/api/v3/note_comments/nca5f355929367/replies": {
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "/api/v3/note_comments/nc5599002a2612/replies": {
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ }
 }
