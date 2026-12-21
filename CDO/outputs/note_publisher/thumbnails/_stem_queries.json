@@ -1450,12 +1450,13 @@
  },
  "2026-12-24_note記事_雑煮_同じ富山の中でも地方ごとに椀の中が違う": {
   "queries": [
-   "Ozoni",
-   "Zoni mochi soup",
-   "雑煮",
-   "Japanese new year soup mochi"
+   "Ozoni soup bowl",
+   "お雑煮",
+   "Zōni",
+   "mochi soup lacquer bowl new year",
+   "Japanese new year osechi ozoni"
   ],
-  "reject": "人物の顔・店名・他の料理"
+  "reject": "人物の顔・店名"
  },
  "2026-12-24_note記事_雨晴海岸の初日の出_元日の朝剱岳の横から日が昇る": {
   "queries": [
@@ -1468,10 +1469,12 @@
  },
  "2026-12-24_note記事_尾道ラーメン_特徴とされる小魚は最初のスープには入っていなかった": {
   "queries": [
-   "Onomichi ramen",
-   "尾道ラーメン",
-   "Onomichi Ramen bowl"
+   "Onomichi-ramen",
+   "尾道ラーメン 背脂",
+   "shoyu ramen back fat flat noodles",
+   "Onomichi ramen Hiroshima food",
+   "Onomichi street slope town"
   ],
-  "reject": "店名が読める・人物の顔・他のラーメン"
+  "reject": "商品パッケージ・店名・人物の顔"
  }
 }
