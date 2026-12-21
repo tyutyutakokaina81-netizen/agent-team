@@ -1476,5 +1476,15 @@
    "Onomichi street slope town"
   ],
   "reject": "商品パッケージ・店名・人物の顔"
+ },
+ "2026-12-21_有料note_富山の2月何がいつあるか_2027年2月版毎月更新": {
+  "queries": [
+   "Gokayama light up winter",
+   "五箇山 ライトアップ",
+   "Gokayama snow night",
+   "Ainokura winter",
+   "Gokayama gassho snow"
+  ],
+  "reject": "人物の顔・看板の文字・白川郷（岐阜）"
  }
 }
