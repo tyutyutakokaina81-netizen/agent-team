@@ -1479,9 +1479,11 @@
  },
  "2026-12-21_有料note_富山の2月何がいつあるか_2027年2月版毎月更新": {
   "queries": [
-   "Gokayama",
-   "Ainokura",
-   "五箇山 冬"
+   "Gokayama Toyama Japan",
+   "Ainokura Toyama",
+   "Suganuma Nanto",
+   "Unazuki Onsen Toyama",
+   "五箇山 合掌造り"
   ],
   "reject": "人物の顔・看板の文字・白川郷（岐阜）"
  }
