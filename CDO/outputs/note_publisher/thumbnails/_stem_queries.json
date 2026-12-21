@@ -1447,5 +1447,31 @@
    "富山 雪景色"
   ],
   "reject": "人物の顔・店名や看板・他県の施設・絵画"
+ },
+ "2026-12-24_note記事_雑煮_同じ富山の中でも地方ごとに椀の中が違う": {
+  "queries": [
+   "Ozoni",
+   "Zoni mochi soup",
+   "雑煮",
+   "Japanese new year soup mochi"
+  ],
+  "reject": "人物の顔・店名・他の料理"
+ },
+ "2026-12-24_note記事_雨晴海岸の初日の出_元日の朝剱岳の横から日が昇る": {
+  "queries": [
+   "Amaharashi coast Tateyama",
+   "雨晴海岸 立山連峰",
+   "Amaharashi sunrise",
+   "Amaharashi Onnaiwa"
+  ],
+  "reject": "人物の顔・看板の文字"
+ },
+ "2026-12-24_note記事_尾道ラーメン_特徴とされる小魚は最初のスープには入っていなかった": {
+  "queries": [
+   "Onomichi ramen",
+   "尾道ラーメン",
+   "Onomichi Ramen bowl"
+  ],
+  "reject": "店名が読める・人物の顔・他のラーメン"
  }
 }
