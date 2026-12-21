@@ -1480,11 +1480,8 @@
  "2026-12-21_有料note_富山の2月何がいつあるか_2027年2月版毎月更新": {
   "queries": [
    "Gokayama",
-   "五箇山",
-   "Gokayama winter",
    "Ainokura",
-   "Suganuma Gokayama",
-   "Unazuki Onsen snow"
+   "五箇山 冬"
   ],
   "reject": "人物の顔・看板の文字・白川郷（岐阜）"
  }
