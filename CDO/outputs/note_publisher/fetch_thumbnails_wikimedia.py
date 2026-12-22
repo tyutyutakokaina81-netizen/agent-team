@@ -4339,6 +4339,10 @@ def _place_mismatch(stem: str, query: str) -> str:
     return ""
 
 
+_BUSY_WAITED = 0     # 検索混雑で待った秒数（実行全体）
+_BUSY_BUDGET = 360   # その上限
+
+
 def _search_candidates(query: str):
     """1クエリで Commons を検索し、(候補url一覧, 診断dict) を返す。例外は上位へ。
 
@@ -4368,12 +4372,19 @@ def _search_candidates(query: str):
     # ★2026-12-22: Commons の検索が「cirrussearch-too-busy-error」を返すことがある。
     #   これまでは1回で諦めて「候補なし」になり、年取り魚の記事は**5巡続けて**これで落ちた
     #   （題材の問題ではなく、検索側の混雑）。待って取り直す（最大4回・15/30/45秒）。
+    #   ⚠️ 待ち時間は1回の実行全体で合計360秒まで（_BUSY_BUDGET）。記事ごと・語ごとに待つと
+    #   失敗中の記事が十数本あるだけで1時間を超え、Action が止まらなくなった（2026-12-22 実測）。
+    global _BUSY_WAITED
     data = {}
     for _try in range(4):
         data = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
         if "too-busy" not in str(data.get("error") or ""):
             break
-        time.sleep(15 * (_try + 1))
+        _w = 15 * (_try + 1)
+        if _BUSY_WAITED + _w > _BUSY_BUDGET:
+            break
+        _BUSY_WAITED += _w
+        time.sleep(_w)
     diag = {"pages": 0, "img": 0}
     if data.get("error"):
         diag["error"] = str(data["error"])[:120]
