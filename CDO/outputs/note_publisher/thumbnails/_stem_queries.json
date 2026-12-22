@@ -1541,13 +1541,14 @@
  },
  "2026-12-26_note記事_年取り魚_大晦日の魚は東がサケで西がブリ": {
   "queries": [
-   "Toyama fish",
-   "Toyama Bay fish",
-   "Toyama sushi",
-   "Toyama seafood",
-   "Toyama fishing port"
+   "Himi Toyama buri",
+   "Himi Toyama yellowtail",
+   "Toyama yellowtail",
+   "Toyama kanburi",
+   "Toyama buri daikon",
+   "Toyama Bay buri"
   ],
-  "reject": "人物の顔・店名や値札が読める・商品パッケージ"
+  "reject": "人物の顔・店名や値札が読める・商品パッケージ・ブリ以外の魚"
  },
  "2026-12-26_note記事_味噌カツ_串カツをどての鍋に浸けたのが始まりとされる": {
   "queries": [
