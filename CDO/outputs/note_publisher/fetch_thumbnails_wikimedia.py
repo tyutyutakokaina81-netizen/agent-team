@@ -4365,7 +4365,15 @@ def _search_candidates(query: str):
         "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata", "iiurlwidth": "1280",
         "origin": "*", "maxlag": "5",
     }
-    data = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
+    # ★2026-12-22: Commons の検索が「cirrussearch-too-busy-error」を返すことがある。
+    #   これまでは1回で諦めて「候補なし」になり、年取り魚の記事は**5巡続けて**これで落ちた
+    #   （題材の問題ではなく、検索側の混雑）。待って取り直す（最大4回・15/30/45秒）。
+    data = {}
+    for _try in range(4):
+        data = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
+        if "too-busy" not in str(data.get("error") or ""):
+            break
+        time.sleep(15 * (_try + 1))
     diag = {"pages": 0, "img": 0}
     if data.get("error"):
         diag["error"] = str(data["error"])[:120]
