@@ -1541,12 +1541,12 @@
  },
  "2026-12-26_note記事_年取り魚_大晦日の魚は東がサケで西がブリ": {
   "queries": [
-   "Toyama yellowtail",
-   "Toyama buri",
-   "Himi buri",
-   "Toyama fish market",
-   "富山 ブリ",
-   "Toyama sashimi"
+   "Toyama yellowtail sashimi",
+   "Toyama buri sushi",
+   "Toyama Bay yellowtail",
+   "Himi yellowtail fish",
+   "富山 寒ぶり",
+   "Toyama winter fish"
   ],
   "reject": "人物の顔・店名や値札が読める・商品パッケージ"
  },
@@ -1561,11 +1561,12 @@
  },
  "2026-12-27_note記事_今年の天気の漢字は雨_富山では十二月にも雨の記録が出た": {
   "queries": [
-   "Toyama rain",
-   "Rain Toyama city",
-   "Takaoka rain",
-   "Toyama rainy street",
-   "富山 雨"
+   "Toyama tram rain",
+   "Toyama rain umbrella",
+   "Toyama wet road",
+   "Toyama rainy day river",
+   "富山 雨の日",
+   "Toyama puddle"
   ],
   "reject": "人物の顔・店名の看板・災害の被災現場"
  }
