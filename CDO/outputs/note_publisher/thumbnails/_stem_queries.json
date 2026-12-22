@@ -1496,5 +1496,34 @@
    "Takaoka Station north"
   ],
   "reject": "人物の顔・個人の車のナンバーが読める・店名"
+ },
+ "2026-12-25_note記事_新酒と杉玉_軒先の緑の玉が茶色になるまで": {
+  "queries": [
+   "Sugidama",
+   "sugidama sake brewery",
+   "杉玉",
+   "sakabayashi",
+   "Toyama sake brewery"
+  ],
+  "reject": "人物の顔・蔵名や店名の看板が読める・商品ラベル"
+ },
+ "2026-12-25_note記事_長崎ちゃんぽん_麺をスープの中で煮る": {
+  "queries": [
+   "Champon Nagasaki",
+   "長崎ちゃんぽん",
+   "Champon noodles",
+   "ちゃんぽん"
+  ],
+  "reject": "店名が読める・人物の顔・商品パッケージ・皿うどん"
+ },
+ "2026-12-26_note記事_年末年始の北陸新幹線_予約は去年より二パーセント多い": {
+  "queries": [
+   "Hokuriku Shinkansen Toyama",
+   "E7 series Toyama Station",
+   "W7 Shin-Takaoka",
+   "北陸新幹線 富山駅",
+   "Hokuriku Shinkansen snow"
+  ],
+  "reject": "人物の顔・広告の文字"
  }
 }
