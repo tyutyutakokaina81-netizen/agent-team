@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "key": "nce3c6566efd32",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "はじめまして。おお、富山の記事！と思わず\nコメントしてしまいました。\n富山の氷見は母方の実家があり、毎年夏休みに訪れていました。\n昨年久しぶりに訪れましたが、やはり良いところですね。\nまた足を運びたいと思います。\n"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-21T14:27:57.429+09:00",
+   "updated_at": "2026-12-21T14:27:57.429+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "7196d0bf508b16b726010116185f32dd",
+    "urlname": "luka_takayama",
+    "nickname": "高山 留歌",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/335721247/profile_d84e5b8e7988f0a6b9a08ed94311df91.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": "コメントへのスキありがとう！",
+   "comment_like_appeal_image": "https://assets.st-note.com/production/uploads/images/314026855/7ea0fef396e63612fda150d43f7fb2c8.png?fit=bounds&format=jpeg&height=500&quality=85&width=500",
+   "is_root": true,
+   "note_key": "nd0986eb4eef3",
+   "is_blocked": false,
+   "is_muted": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}
