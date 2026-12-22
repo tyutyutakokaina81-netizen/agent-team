@@ -4266,6 +4266,8 @@ def _shorten(query: str):
     アンカーが落ちて外国の写真を引くため、落ちた場合は付け直す。
     ※3語未満までは縮めない（'spacious japanese' 級の薄い2語は無関係画像を招く）。
     """
+    if (query or "").startswith("File:"):
+        return [query]   # ファイル名の直接指定（_search_candidates 参照）は縮めない
     words = query.split()
     anchor = next((w for w in words if w.lower() in GEO_ANCHORS), "")
     variants = [query]
@@ -4361,6 +4363,19 @@ def _search_candidates(query: str):
     #   「pages:12 / img:0」＝**候補枠を全部 PDF に使い潰して0件**になっていた。
     #   filetype:bitmap は Commons の検索構文で、jpeg/png 等のビットマップ画像だけに絞る。
     _q = f"{query} filetype:bitmap"
+    # ★2026-12-22: 「File:〜」で始まる語は**検索せずにそのファイルを直接引く**（titles=）。
+    #   検索（cirrussearch）が too-busy を返し続けても、ファイルの情報取得は別の経路で通る。
+    #   年取り魚の記事で、混雑の合間に一度だけ見えた候補（ブリ丼）を名指しで取り直すために足した。
+    #   採否は従来どおり人が目で見る。足切り（顔・文字・地名）もこのあと同じように掛かる。
+    if (query or "").startswith("File:"):
+        params = {
+            "action": "query", "format": "json", "titles": query,
+            "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata", "iiurlwidth": "1280",
+            "origin": "*", "maxlag": "5",
+        }
+        _direct = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
+    else:
+        _direct = None
     params = {
         "action": "query", "format": "json", "generator": "search",
         "gsrsearch": _q, "gsrnamespace": "6", "gsrlimit": "12",
@@ -4376,7 +4391,7 @@ def _search_candidates(query: str):
     #   失敗中の記事が十数本あるだけで1時間を超え、Action が止まらなくなった（2026-12-22 実測）。
     global _BUSY_WAITED
     data = {}
-    for _try in range(4):
+    for _try in range(0 if _direct is not None else 4):
         data = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
         if "too-busy" not in str(data.get("error") or ""):
             break
@@ -4385,6 +4400,8 @@ def _search_candidates(query: str):
             break
         _BUSY_WAITED += _w
         time.sleep(_w)
+    if _direct is not None:
+        data = _direct
     diag = {"pages": 0, "img": 0}
     if data.get("error"):
         diag["error"] = str(data["error"])[:120]
@@ -4393,7 +4410,7 @@ def _search_candidates(query: str):
     pages = (data.get("query") or {}).get("pages") or {}
     # filetype:bitmap が効かない／絞りすぎて0件になった場合は、**元のクエリで引き直す**。
     # 新しい絞り込みを入れるときに、それ自体が全滅の原因になっては本末転倒なので退避路を持つ。
-    if not pages:
+    if not pages and _direct is None:
         params["gsrsearch"] = query
         data2 = json.loads(_get(API + "?" + urllib.parse.urlencode(params)).decode("utf-8"))
         pages2 = (data2.get("query") or {}).get("pages") or {}

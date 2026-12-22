@@ -1541,9 +1541,8 @@
  },
  "2026-12-26_note記事_年取り魚_大晦日の魚は東がサケで西がブリ": {
   "queries": [
-   "Toyama Japanese amberjack",
-   "Himi Toyama yellowtail",
-   "Toyama yellowtail"
+   "File:ブリ丼（氷見魚市場食堂）20240210-P1038574.jpg",
+   "Toyama Japanese amberjack"
   ],
   "reject": "人物の顔・店名や値札が読める・商品パッケージ・ブリ以外の魚"
  },
