@@ -1538,5 +1538,35 @@
    "Takaoka nabe"
   ],
   "reject": "人物の顔・店名や値札が読める・商品パッケージ・他県の施設名が主題"
+ },
+ "2026-12-26_note記事_年取り魚_大晦日の魚は東がサケで西がブリ": {
+  "queries": [
+   "Toyama yellowtail",
+   "Toyama buri",
+   "Himi buri",
+   "Toyama fish market",
+   "富山 ブリ",
+   "Toyama sashimi"
+  ],
+  "reject": "人物の顔・店名や値札が読める・商品パッケージ"
+ },
+ "2026-12-26_note記事_味噌カツ_串カツをどての鍋に浸けたのが始まりとされる": {
+  "queries": [
+   "Miso katsu",
+   "Misokatsu Nagoya",
+   "味噌カツ",
+   "Miso cutlet"
+  ],
+  "reject": "店名が読める・人物の顔・商品パッケージ・ソースのとんかつ"
+ },
+ "2026-12-27_note記事_今年の天気の漢字は雨_富山では十二月にも雨の記録が出た": {
+  "queries": [
+   "Toyama rain",
+   "Rain Toyama city",
+   "Takaoka rain",
+   "Toyama rainy street",
+   "富山 雨"
+  ],
+  "reject": "人物の顔・店名の看板・災害の被災現場"
  }
 }
