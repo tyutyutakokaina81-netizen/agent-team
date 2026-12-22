@@ -1525,5 +1525,16 @@
    "Hokuriku Shinkansen Tateyama"
   ],
   "reject": "人物の顔・広告の文字"
+ },
+ "2026-12-22_有料note_富山で1月に食べるもの_2027年1月版毎月更新": {
+  "queries": [
+   "Nabe hot pot Japan winter",
+   "Benizuwaigani Toyama",
+   "Toyama Bay crab",
+   "Snow crab Japan market",
+   "ズワイガニ",
+   "鍋料理"
+  ],
+  "reject": "人物の顔・店名や値札が読める・商品パッケージ・他県の施設名が主題"
  }
 }
