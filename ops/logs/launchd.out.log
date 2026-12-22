@@ -17550,3 +17550,101 @@ done. published=0 failed=0 paid=1/1 thumb_fail=0  log=ops/logs/publish_2026-12-2
 
 === 結果: 更新 10 / スキップ 0 / 失敗 0 ===
 posted: ops/outbox/2026-12-23_002_cowork_code.yaml  id=2026-12-23_002
+[main 2b354f1e] cowork: paid-footer insertion pass (2026-12-23_080002)
+ 7 files changed, 202 insertions(+), 26 deletions(-)
+ create mode 100644 ops/outbox/2026-12-23_002_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   6a877da8..2b354f1e  main -> main
+
+=== コメントに自動返信する ===
+富山の氷見
+
+書いた: READY 0件 / 保留 1件 → /Users/apple/agent-team-run/ops/comments/replies.tsv
+出すものが無い（READY が無い／すでに投稿済み）
+=== フォロワーを増やす（富山/氷見/高岡の発信者に フォロー＋スキ）===
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 年取り魚：大晦日の魚は、東がサケで、西がブリ: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 長崎ちゃんぽん：麺を、スープの中で煮る（お取り寄せ77・: 1スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+  ● 新酒と杉玉：軒先の緑の玉が、茶色になるまで: 2スキ この記事にスキをつけたユーザーを見る
+DUMP: 一覧は開いたが handle が増えなかった → /Users/apple/agent-team-run/ops/logs/likers_buttons.json
+      → 0人
+
+フォローしに行く: 0人
+
+== スキをくれた人を 0人フォロー（試した 0人）==
+ },
+ {
+  "author": "to_mas0823",
+  "title": "#北陸フィード発見",
+  "like": "no-btn-or-already",
+  "follow": "followed"
+ }
+]
+記録: 2026-12-23 236フォロワー / 今回フォローできた 12人（試した 14人）
+=== 閲覧数と売上を取る（ダッシュボード・読み取りのみ）===
+      334     15   11  鏡餅：食べられるものを、食べずに置いておく
+WROTE: /Users/apple/agent-team-run/ops/note_stats.tsv（600 行）
+DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.json に保存した（これを読んでセレクタを直す）
+=== 有料記事の価格をそろえる ===
+🌐 本物のGoogle Chrome を使用しています
+=== 公開中の有料記事 14本（目標 ¥100）===
+  nd4f277bc61e8  ¥100  富山で1月に食べるもの：高岡なべ祭りの日・オスだけのカニ・冬だけのハギと漬けもの【2027年1月版・毎月更新・英語版つき
+  na20c75169e81  ¥100  富山の2月、何がいつあるか：五箇山の雪あかり・宇奈月の雪上花火・冬だけのトロッコ【2027年2月版・毎月更新・英語版つき
+  n96ccf4c2fe5c  ¥100  富山の1月、雪と寒さはどのくらいか：平年の気温・日の長さ・この冬の見通し・雪の日に見るサイト【2027年1月版・毎月更新
+  ndb5f8acfb026  ¥100  富山・高岡・氷見の1月、何がいつあるか：行事・冬だけのトロッコ・夜の灯り【2027年1月版・毎月更新・英語版つき】
+  nea84699af812  ¥100  富山ブラック、どこで何を食べるか：駅の店・新しい一杯・カップ麺・東京と海外【2026冬・英語版つき】
+  nd2ed4c480065  ¥100  ひみ寒ぶり、今季はいつ・何を見て買うか：「宣言」がなくなった冬の決め方【2026-27・英語版つき】
+  nd5dd22497621  ¥100  富山の春、いつ行けばいいか：花と祭りとアルペンルート開通の日付一覧【2027年3〜6月の計画用・英語版つき】
+  nff631851611f  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ncaf876b9404a  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  necf0e58bebf3  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  ne06de5652ccc  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n13c480e99f2e  ¥100  高岡・氷見を電車で回る：ICOCAが使える区間と使えない区間、この冬の運休【2026-27・英語版つき】
+  n16aa1f060883  ¥100  富山湾の魚、いつからいつまで：冬から春の解禁日と終わりの日の一覧【2026-27】
+  ncfef8e9c0d90  ¥100  この冬の富山・高岡・氷見：冬に閉まる場所、冬だけ開く場所、予約が要る場所【2026-27冬】
+価格を変える: 0本
+=== 結果: 変更 0 / 失敗 0 ===
+=== チップ（旧サポート）の設定を読む（読み取りのみ）===
+🌐 本物のGoogle Chrome を使用しています
+API .user.disable_support = null
+API .user.purchase_appeal_text_support = null
+API .user.support_box_appeal_text = null
+API .user.custom_support_box = null
+API .can_multiple_limited_note = false
+API .is_supported = false
+API .is_recently_tip = false
+== https://note.com/settings/account status=200 final=https://note.com/settings/account
+  text: 購入・チップ履歴
+  text: チップ機能を使った支払いを受け付ける
+== https://note.com/settings/creator status=404 final=https://note.com/settings/creator
+== https://note.com/settings/tip status=404 final=https://note.com/settings/tip
+== https://note.com/settings/support status=404 final=https://note.com/settings/support
+== https://note.com/settings/profile status=200 final=https://note.com/settings/profile
+== https://note.com/sitesettings/creator status=404 final=https://note.com/sitesettings/creator
+== https://note.com/sitesettings/support status=404 final=https://note.com/sitesettings/support
+== https://note.com/sitesettings/tip status=404 final=https://note.com/sitesettings/tip
+== 記事ページのボタン: []
+書き出し: /Users/apple/agent-team-run/ops/logs/tip_probe.txt
+=== 公開漏れの下書きを公開／見出し画像の後付け ===
+公開漏れ: 公開/確認 0 本・未処理 0 本
+クレジット行を足す記事: 0 本
+=== 毎日の積み残しを減らす（英語／フォロー導線／タグ／Xキュー）===
+
+== 結果: 追記 0本 / すでに英語あり 0本 / 失敗 0本 ==
+ログ: ops/logs/backfill_english_2026-12-23_081601.log
+
+== 結果: 追記 0本 / すでにある 0本 / 失敗 1本 ==
+ログ: ops/logs/backfill_follow_2026-12-23_081601.log
+  n1bbb920a0ee7	SKIP_DRAFT:「更新する」が無く「投稿する」だけがある＝この記事は下書き。意図しない公開を避けるため押していない
+更新できた: 0 / 1  （2026-12-23 08:16）
+ログ: ops/logs/backfill_tags_2026-12-23_081610.log
+  残す投稿済みスレッド     : 4本
+
+✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
+X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
+posted: ops/outbox/2026-12-23_003_cowork_code.yaml  id=2026-12-23_003
