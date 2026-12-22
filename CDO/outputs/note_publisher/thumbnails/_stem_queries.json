@@ -1560,12 +1560,12 @@
  },
  "2026-12-27_note記事_今年の天気の漢字は雨_富山では十二月にも雨の記録が出た": {
   "queries": [
-   "Toyama Station rain",
-   "Toyama city rain",
-   "Toyama Prefecture rain",
-   "Toyama cloudy",
-   "Toyama tram"
+   "Toyama rainy",
+   "Rainy Toyama",
+   "Toyama umbrella",
+   "Toyama rain street",
+   "Toyama rain photo"
   ],
-  "reject": "人物の顔・店名の看板・災害の被災現場"
+  "reject": "人物の顔・店名の看板・災害の被災現場・版画や絵画"
  }
 }
