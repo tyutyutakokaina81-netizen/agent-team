@@ -1542,7 +1542,10 @@
  "2026-12-26_note記事_年取り魚_大晦日の魚は東がサケで西がブリ": {
   "queries": [
    "Toyama yellowtail",
-   "Toyama buri"
+   "Toyama yellowtail sashimi",
+   "Himi Toyama yellowtail",
+   "Toyama Japanese amberjack",
+   "Toyama buri fish"
   ],
   "reject": "人物の顔・店名や値札が読める・商品パッケージ・ブリ以外の魚"
  },
