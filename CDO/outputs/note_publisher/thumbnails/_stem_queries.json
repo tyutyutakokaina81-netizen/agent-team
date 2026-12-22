@@ -1486,5 +1486,15 @@
    "五箇山 合掌造り"
   ],
   "reject": "人物の顔・看板の文字・白川郷（岐阜）"
+ },
+ "2026-12-25_note記事_高岡ナンバー_車の板に県ではなく市の名前を入れる計画": {
+  "queries": [
+   "Takaoka Toyama street",
+   "Takaoka city road",
+   "高岡市 街並み",
+   "Japanese license plate blank",
+   "Takaoka Station north"
+  ],
+  "reject": "人物の顔・個人の車のナンバーが読める・店名"
  }
 }
