@@ -1521,5 +1521,13 @@
    "Imizu shrine Kojo park"
   ],
   "reject": "人の顔・他の神社"
+ },
+ "2026-12-27_note記事_博多ラーメン_替え玉は袋に入って先に届く": {
+  "queries": [
+   "Hakata ramen",
+   "tonkotsu ramen Hakata",
+   "Hakata ramen bowl"
+  ],
+  "reject": "店名・人の顔・他のラーメン"
  }
 }
