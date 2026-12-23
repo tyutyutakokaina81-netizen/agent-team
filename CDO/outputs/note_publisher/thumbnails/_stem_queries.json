@@ -1511,5 +1511,13 @@
    "mizutaki Fukuoka"
   ],
   "reject": "人の顔・店名・透明なスープの鍋"
+ },
+ "2026-12-28_note記事_射水神社の初詣_城跡の中の神社に年が変わる前から人が並ぶ": {
+  "queries": [
+   "Imizu Shrine Takaoka",
+   "Imizu-jinja",
+   "Takaoka Kojo Park Imizu Shrine"
+  ],
+  "reject": "人の顔・他の神社"
  }
 }
