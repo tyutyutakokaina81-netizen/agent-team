@@ -45,7 +45,7 @@ jobs:
           #   いちばん新しいファイルに書いた note_id（行頭が n の行）も TODO として見る。
           import glob, os
           _seen = {r.split("\t")[0] for r in rows}
-          _req = sorted(glob.glob("ops/eyecatch_requests/*.txt"), key=os.path.getmtime)
+          _req = sorted(glob.glob("ops/eyecatch_requests/*.txt"))
           for ln in (open(_req[-1], encoding="utf-8").read().split() if _req else []):
               nid = ln.strip()
               if not (nid.startswith("n") and len(nid) == 13) or nid in _seen:
