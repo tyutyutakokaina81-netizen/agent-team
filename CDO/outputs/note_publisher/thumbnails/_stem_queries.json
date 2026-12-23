@@ -1540,10 +1540,11 @@
  },
  "2026-12-23_有料note_富山で2月に食べるもの_2027年2月版毎月更新": {
   "queries": [
-   "Toyama buri",
-   "kaburazushi",
-   "Toyama Bay seafood",
-   "buri sashimi"
+   "Toyama crab",
+   "Toyama sushi",
+   "Toyama fish market",
+   "Toyama yellowtail",
+   "Toyama seafood"
   ],
   "reject": "人の顔・店名・商品ラベル"
  }
