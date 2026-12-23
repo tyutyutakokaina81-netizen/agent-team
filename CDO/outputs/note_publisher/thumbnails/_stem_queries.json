@@ -1498,25 +1498,26 @@
  },
  "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
   "queries": [
-   "Toyama kamaboko spiral",
-   "kombumaki kamaboko Toyama",
-   "Toyama fish cake red"
+   "赤巻",
+   "巻きかまぼこ",
+   "昆布巻かまぼこ",
+   "akamaki"
   ],
   "reject": "なると巻き単体・板つきかまぼこ・店名"
  },
  "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
   "queries": [
-   "mizutaki",
-   "Hakata mizutaki",
-   "mizutaki nabe"
+   "水炊き",
+   "水炊",
+   "mizutaki Hakata restaurant"
   ],
   "reject": "人の顔・店名・透明なスープの鍋"
  },
  "2026-12-28_note記事_射水神社の初詣_城跡の中の神社に年が変わる前から人が並ぶ": {
   "queries": [
-   "Imizu Shrine Takaoka",
-   "Imizu-jinja",
-   "Takaoka Kojo Park Imizu Shrine"
+   "射水神社",
+   "Imizu Jinja",
+   "Imizu shrine Kojo park"
   ],
   "reject": "人の顔・他の神社"
  }
