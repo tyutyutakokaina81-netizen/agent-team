@@ -54,6 +54,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 2026-12-23: 手動起動（workflow_dispatch）は code 側から 403 で呼べない。
+      #   検索が混雑しているときに、写真待ちでない過去記事11本ぶんの取り直しで混雑時の待ち時間を使い切り、
+      #   今夜の1本が毎回取れなかった。→ push で起動したとき、いちばん新しい ops/run_requests/*.txt に
+      #   `filter=<記事名の一部>` の行があれば、その記事だけを取りに行く（無い行なら従来どおり全部）。
+      - name: Filter from the newest run request
+        if: ${{ env.FILTER == '' }}
+        run: |
+          f="$(ls ops/run_requests/*.txt 2>/dev/null | sort | tail -1)"
+          if [ -n "$f" ]; then
+            v="$(grep -m1 '^filter=' "$f" | cut -d= -f2-)"
+            if [ -n "$v" ]; then
+              echo "FILTER=$v" >> "$GITHUB_ENV"
+              echo "filter from $f: $v"
+            fi
+          fi
+
       # 白黒/セピア(銅版画・古書スキャン)を bytes 段階で弾くための画像判定に使う。
       # ¥0（PyPIの無料パッケージ・従量課金なし）。失敗しても後段はPillow無しで動く。
       - name: Install Pillow (image color check)
