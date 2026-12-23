@@ -63,9 +63,9 @@
  },
  "2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない": {
   "queries": [
-   "郵便受け",
-   "mail slot door Japan",
-   "residential mailbox Japan"
+   "mail slot",
+   "letter box door",
+   "郵便受け 玄関"
   ],
   "reject": "名前・住所が読めるもの"
  },
@@ -120,9 +120,9 @@
  },
  "2026-10-25_note記事_報恩講_秋になると家で法要をする": {
   "queries": [
-   "butsudan Japanese Buddhist altar",
-   "Jodo Shinshu butsudan",
-   "Hoonko"
+   "butsudan",
+   "仏壇",
+   "Japanese home altar butsudan"
   ],
   "reject": "海外の寺院・人の顔"
  },
@@ -265,9 +265,9 @@
  },
  "2026-10-30_note記事_物置_庭に金属の箱が置いてある": {
   "queries": [
-   "物置",
-   "storage shed backyard Japan",
-   "steel shed house Japan"
+   "storage shed",
+   "garden shed metal",
+   "物置 庭"
   ],
   "reject": "店名・メーカーの広告"
  },
@@ -283,9 +283,9 @@
  },
  "2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む": {
   "queries": [
-   "hojicha leaves",
-   "焙じ茶",
-   "roasted tea leaves"
+   "houjicha",
+   "hojicha tea leaves roasted",
+   "ほうじ茶"
   ],
   "reject": "商品パッケージ・店名"
  },
@@ -320,9 +320,9 @@
  },
  "2026-08-09_note記事_日焼け_跡がくっきり残る夏": {
   "queries": [
-   "sunscreen",
-   "beach umbrella sand Japan",
-   "straw hat beach Japan"
+   "sunscreen tube",
+   "sun cream bottle",
+   "beach sand umbrella"
   ],
   "reject": "人の顔・絵画"
  },
@@ -389,9 +389,9 @@
  },
  "2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない": {
   "queries": [
-   "落とし蓋",
-   "otoshi-buta",
-   "drop lid Japanese cooking"
+   "otoshibuta lid",
+   "nimono pot lid",
+   "simmered dish drop lid"
   ],
   "reject": "普通の鍋蓋"
  },
@@ -786,9 +786,9 @@
  },
  "2026-07-31_note記事_打ち水_夕方のささやかな涼": {
   "queries": [
-   "uchimizu",
-   "打ち水",
-   "water sprinkling street Japan"
+   "wooden bucket ladle Japan",
+   "hishaku",
+   "手桶 柄杓"
   ],
   "reject": "浮世絵・人の顔"
  },
@@ -813,9 +813,9 @@
  },
  "2026-11-18_note記事_手ぬぐい_端が縫われていない": {
   "queries": [
-   "手ぬぐい",
-   "tenugui pattern",
-   "tenugui folded"
+   "tenugui towel",
+   "手拭い",
+   "tenugui fabric"
   ],
   "reject": "人の顔・店名"
  },
@@ -851,9 +851,9 @@
  },
  "2026-10-27_note記事_カーブミラー_角ごとに鏡が立っている": {
   "queries": [
-   "カーブミラー",
-   "convex traffic mirror",
-   "traffic mirror Japan street"
+   "カーブミラー 道路",
+   "curve mirror Japan road",
+   "traffic mirror Tokyo"
   ],
   "reject": "地名・店名が読めるもの"
  },
@@ -918,9 +918,9 @@
  },
  "2026-08-04_note記事_夏の高校野球_テレビの前の夏": {
   "queries": [
-   "high school baseball Japan",
-   "baseball glove ball",
-   "baseball diamond Japan"
+   "baseball glove",
+   "baseball bat ball glove",
+   "softball glove"
   ],
   "reject": "海外の球場・選手の顔"
  },
@@ -936,9 +936,9 @@
  },
  "2026-07-31_note記事_お盆_家族が帰ってくる夏": {
   "queries": [
-   "bon chochin lantern",
-   "Obon lanterns grave Japan",
-   "Japanese grave Obon"
+   "盆提灯",
+   "bon chochin",
+   "Japanese cemetery flowers summer"
   ],
   "reject": "人の顔・祭りの舞台"
  },
