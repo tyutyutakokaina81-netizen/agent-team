@@ -5010,6 +5010,17 @@
 "query": "Toyama rain",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Toyama_Station_-_flicker%288%29.jpg/1280px-Toyama_Station_-_flicker%288%29.jpg"
 },
+"2026-12-27_note記事_博多ラーメン_替え玉は袋に入って先に届く": {
+"backend": "unknown",
+"match": "failed",
+"queries": [
+"Hakata ramen",
+"tonkotsu ramen Hakata",
+"Hakata ramen bowl",
+"ramen bowl"
+],
+"tried": 3
+},
 "2026-12-27_note記事_富山の回転寿司_県が寿司を県の入り口にしようとしている": {
 "author": "Syced",
 "backend": "wikimedia",
