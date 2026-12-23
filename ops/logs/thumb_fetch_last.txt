@@ -1,4 +1,2 @@
-# 最終実行: 2026-12-23T13:15:41Z UTC / 成功: 0 / 失敗: 1
+# 最終実行: 2026-12-23T13:22:48Z UTC / 成功: 1 / 失敗: 0
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
-  skip(place): 2026-12-23_有料note_富山で2月に食べるもの_… は「富山」を名乗る記事。土地名を含まないクエリ ['kaburazushi', 'buri sashimi'] は使わない
-  ✗ 2026-12-23_有料note_富山で2月に食べるもの_2027年2月版毎月更新  (tried ['Toyama buri', 'Toyama Bay seafood']): RuntimeError — 候補なし（query='Toyama Bay seafood'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
