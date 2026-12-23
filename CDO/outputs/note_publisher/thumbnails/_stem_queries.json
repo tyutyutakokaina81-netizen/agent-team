@@ -63,9 +63,9 @@
  },
  "2026-11-10_note記事_郵便受け_入れる人と受け取る人が会わない": {
   "queries": [
-   "Japanese house mailbox",
-   "mailbox Japan",
-   "letterbox Japan house"
+   "郵便受け",
+   "mail slot door Japan",
+   "residential mailbox Japan"
   ],
   "reject": "名前・住所が読めるもの"
  },
@@ -112,9 +112,9 @@
  },
  "2026-11-04_note記事_換気扇_家に一か所だけ開けてある穴": {
   "queries": [
-   "ventilation fan Japan",
-   "kitchen exhaust fan",
-   "exhaust fan wall"
+   "換気扇",
+   "exhaust fan hood house wall",
+   "ventilation fan"
   ],
   "reject": "工場の大型ファン"
  },
@@ -196,9 +196,9 @@
  },
  "2026-08-12_note記事_盆踊り_やぐらを囲む輪": {
   "queries": [
-   "bon odori yagura",
-   "yagura bon festival lanterns",
-   "bon dance tower"
+   "盆踊り やぐら",
+   "bon odori yagura daytime",
+   "yagura empty bon odori"
   ],
   "reject": "顔がはっきり写るもの"
  },
@@ -265,9 +265,9 @@
  },
  "2026-10-30_note記事_物置_庭に金属の箱が置いてある": {
   "queries": [
-   "metal storage shed Japan",
-   "storage shed Japan",
-   "garden shed steel"
+   "物置",
+   "storage shed backyard Japan",
+   "steel shed house Japan"
   ],
   "reject": "店名・メーカーの広告"
  },
@@ -283,9 +283,9 @@
  },
  "2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む": {
   "queries": [
-   "hojicha",
-   "roasted green tea leaves hojicha",
-   "hojicha tea"
+   "hojicha leaves",
+   "焙じ茶",
+   "roasted tea leaves"
   ],
   "reject": "商品パッケージ・店名"
  },
@@ -320,9 +320,9 @@
  },
  "2026-08-09_note記事_日焼け_跡がくっきり残る夏": {
   "queries": [
-   "sunscreen bottle",
-   "beach parasol Japan summer",
-   "straw hat summer Japan"
+   "sunscreen",
+   "beach umbrella sand Japan",
+   "straw hat beach Japan"
   ],
   "reject": "人の顔・絵画"
  },
@@ -389,9 +389,9 @@
  },
  "2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない": {
   "queries": [
-   "otoshibuta",
-   "drop lid simmering",
-   "otoshibuta wooden"
+   "落とし蓋",
+   "otoshi-buta",
+   "drop lid Japanese cooking"
   ],
   "reject": "普通の鍋蓋"
  },
@@ -438,9 +438,9 @@
  },
  "2026-10-22_note記事_年賀状_一年に一度だけ紙で届く": {
   "queries": [
-   "nengajo",
-   "New Year postcard Japan",
-   "nengajo postcard"
+   "年賀状",
+   "年賀はがき",
+   "New Year greeting card Japan"
   ],
   "reject": "個人名・住所が読めるもの"
  },
@@ -786,9 +786,9 @@
  },
  "2026-07-31_note記事_打ち水_夕方のささやかな涼": {
   "queries": [
-   "uchimizu Japan",
-   "hishaku ladle water street Japan",
-   "watering street Japan summer"
+   "uchimizu",
+   "打ち水",
+   "water sprinkling street Japan"
   ],
   "reject": "浮世絵・人の顔"
  },
@@ -813,9 +813,9 @@
  },
  "2026-11-18_note記事_手ぬぐい_端が縫われていない": {
   "queries": [
-   "tenugui",
-   "tenugui cloth",
-   "Japanese tenugui"
+   "手ぬぐい",
+   "tenugui pattern",
+   "tenugui folded"
   ],
   "reject": "人の顔・店名"
  },
@@ -851,9 +851,9 @@
  },
  "2026-10-27_note記事_カーブミラー_角ごとに鏡が立っている": {
   "queries": [
-   "curve mirror Japan",
-   "traffic convex mirror Japan",
-   "road mirror Japan"
+   "カーブミラー",
+   "convex traffic mirror",
+   "traffic mirror Japan street"
   ],
   "reject": "地名・店名が読めるもの"
  },
@@ -918,9 +918,9 @@
  },
  "2026-08-04_note記事_夏の高校野球_テレビの前の夏": {
   "queries": [
-   "Hanshin Koshien Stadium",
-   "Koshien Stadium",
-   "Koshien ivy"
+   "high school baseball Japan",
+   "baseball glove ball",
+   "baseball diamond Japan"
   ],
   "reject": "海外の球場・選手の顔"
  },
@@ -954,9 +954,9 @@
  },
  "2026-07-11_note記事_みりん干し_氷見の干物": {
   "queries": [
-   "Himi Toyama dried fish",
    "Toyama himono",
-   "Himi fish market Toyama"
+   "Himi Toyama fish",
+   "Toyama dried fish"
   ],
   "reject": "干物以外・人の顔"
  },
@@ -1034,9 +1034,9 @@
  },
  "2026-10-09_note記事_肉ケーキ_形だけを借りている": {
   "queries": [
-   "meat cake",
-   "meatloaf cake mashed potato frosting",
-   "layered meat cake"
+   "meatloaf frosted mashed potato",
+   "meat cake mashed potato",
+   "ミートケーキ"
   ],
   "reject": "ミートローフ単体"
  },
