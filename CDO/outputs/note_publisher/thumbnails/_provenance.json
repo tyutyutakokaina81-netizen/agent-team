@@ -5009,5 +5009,14 @@
 "note": "上部（ホテル名の看板）を切り落として下部1280x510を使用",
 "query": "Toyama rain",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Toyama_Station_-_flicker%288%29.jpg/1280px-Toyama_Station_-_flicker%288%29.jpg"
+},
+"2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
+"author": "suri",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E9%BB%92%E9%83%A8%E3%81%AE%E5%A4%AA%E9%99%BD_(7379568472).jpg",
+"file": "File:黒部の太陽 (7379568472).jpg",
+"license": "CC BY-SA 2.0",
+"query": "Toyama kamaboko",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%E9%BB%92%E9%83%A8%E3%81%AE%E5%A4%AA%E9%99%BD_%287379568472%29.jpg/1280px-%E9%BB%92%E9%83%A8%E3%81%AE%E5%A4%AA%E9%99%BD_%287379568472%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
