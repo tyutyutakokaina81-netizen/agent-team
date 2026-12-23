@@ -1537,5 +1537,13 @@
    "conveyor belt sushi Japan"
   ],
   "reject": "人の顔・店名が主題"
+ },
+ "2026-12-23_有料note_富山で2月に食べるもの_2027年2月版毎月更新": {
+  "queries": [
+   "Toyama yellowtail sashimi",
+   "Himi buri",
+   "Toyama winter fish market"
+  ],
+  "reject": "人の顔・店名・商品ラベル"
  }
 }
