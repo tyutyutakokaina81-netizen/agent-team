@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-23T11:05:10Z UTC / 成功: 1 / 失敗: 11
+# 最終実行: 2026-12-23T11:18:18Z UTC / 成功: 1 / 失敗: 11
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
   skip(await_photo): 2026-12-03_note記事_もんじゃ焼き_固まらないまま食べ終わる… は写真待ち。自動取得しない
   skip(await_photo): 2026-12-03_note記事_下駄箱_履いていない靴のほうがずっと多い… は写真待ち。自動取得しない
@@ -8,14 +8,14 @@
   skip(await_photo): 2026-12-07_note記事_灯油ポンプ_握ると液が上がってくる… は写真待ち。自動取得しない
   skip(await_photo): 2026-12-11_note記事_黒作り_いかの塩辛が墨で黒くなっている… は写真待ち。自動取得しない
   skip(await_photo): 2026-12-18_note記事_富山湾の宝石_地震のあと海の底の谷で漁が減っ… は写真待ち。自動取得しない
-  ✗ 2026-07-11_note記事_みりん干し_氷見の干物  (tried ['Toyama himono', 'Himi Toyama fish', 'Toyama dried fish']): RuntimeError — 候補なし（query='Toyama dried fish'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try 
+  ✗ 2026-07-11_note記事_みりん干し_氷見の干物  (tried ['Toyama himono', 'Himi Toyama fish', 'Toyama dried fish']): RuntimeError — 候補なし（query='Toyama dried fish'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
   ✗ 2026-07-30_note記事_入善ジャンボ西瓜_富山の夏の大玉  (tried ['入善 西瓜', 'Nyuzen Toyama watermelon', 'oblong watermelon Toyama', 'large striped watermelon whole Japan', 'watermelon straw rope Japan', '入善町 スイカ']): RuntimeError — 候補なし（query='入善町 スイカ'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again late
   ✗ 2026-08-10_note記事_うちわ_自分であおぐ風  (tried ['uchiwa fan', 'Marugame uchiwa', 'Japanese uchiwa']): RuntimeError — 候補なし（query='Japanese uchiwa'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try ag
   ✗ 2026-08-10_note記事_行水_たらいの水を浴びる  (tried ['wooden washtub tarai', 'galvanized washtub', 'tarai washtub Japan']): RuntimeError — 候補なし（query='tarai washtub Japan'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please tr
   ✗ 2026-10-17_note記事_ほうじ茶_茶の葉を焼いてから飲む  (tried ['houjicha', 'hojicha tea leaves roasted', 'ほうじ茶']): RuntimeError — 候補なし（query='ほうじ茶'） diag={'pages': 12, 'img': 12, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later
-  ✗ 2026-10-22_note記事_年賀状_一年に一度だけ紙で届く  (tried ['年賀状', '年賀はがき', 'New Year greeting card Japan']): RuntimeError — 候補なし（query='New Year greeting card Japan'） diag={'pages': 12, 'img': 12, 'nonphoto': 3, 'nonjp': 1, 'too_tall': 2, 'nojp_hint': 5, 'jp_first': 0, 'mono': 1}
-  ✗ 2026-11-18_note記事_手ぬぐい_端が縫われていない  (tried ['tenugui towel', '手拭い', 'tenugui fabric']): RuntimeError — 候補なし（query='tenugui fabric'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try aga
+  ✗ 2026-10-22_note記事_年賀状_一年に一度だけ紙で届く  (tried ['年賀状', '年賀はがき', 'New Year greeting card Japan']): RuntimeError — 候補なし（query='New Year greeting card Japan'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. 
+  ✗ 2026-11-18_note記事_手ぬぐい_端が縫われていない  (tried ['tenugui towel', '手拭い', 'tenugui fabric']): RuntimeError — 候補なし（query='tenugui fabric'） diag={'pages': 2, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try aga
   ✗ 2026-11-21_note記事_落とし蓋_蓋なのに鍋のふちに乗っていない  (tried ['otoshibuta lid', 'nimono pot lid', 'simmered dish drop lid']): RuntimeError — 候補なし（query='simmered dish drop lid'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please
-  ✗ 2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる  (tried ['vertical traffic light Japan', 'vertical traffic signal Japan snow', 'traffic light snow Japan']): RuntimeError — 候補なし（query='traffic light snow Japan'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Plea
-  ✗ 2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける  (tried ['Hakata mizutaki', 'mizutaki chicken hot pot', 'mizutaki Fukuoka']): RuntimeError — 候補なし（query='mizutaki Fukuoka'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try a
-  ✗ 2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない  (tried ['Toyama kamaboko', 'akamaki kamaboko', 'Toyama kombu maki kamaboko']): RuntimeError — 候補なし（query='Toyama kombu maki kamaboko'） diag={'pages': 0, 'img': 0, 'error': "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Pl
+  ✗ 2026-11-23_note記事_信号機_雪の多い県では縦に並んでいる  (tried ['vertical traffic light Japan', 'vertical traffic signal Japan snow', 'traffic light snow Japan']): RuntimeError — 候補なし（query='traffic light snow Japan'） diag={'pages': 12, 'img': 0, 'bitmap_filter_empty': True, 'nonphoto': 0, 'mimes': {'image/vnd.djvu': 1, 'application/pdf'
+  ✗ 2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける  (tried ['mizutaki', 'Hakata mizutaki', 'mizutaki nabe']): RuntimeError — 候補なし（query='mizutaki nabe'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
+  ✗ 2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない  (tried ['Toyama kamaboko spiral', 'kombumaki kamaboko Toyama', 'Toyama fish cake red']): RuntimeError — 候補なし（query='Toyama fish cake red'） diag={'pages': 2, 'img': 2, 'nonphoto': 0, 'jp_first': 0, 'place_in_name': 2}
