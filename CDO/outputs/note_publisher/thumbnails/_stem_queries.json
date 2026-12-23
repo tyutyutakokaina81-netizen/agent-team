@@ -1495,5 +1495,21 @@
    "Toyama rain photo"
   ],
   "reject": "人物の顔・店名の看板・災害の被災現場・版画や絵画"
+ },
+ "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
+  "queries": [
+   "Toyama kamaboko",
+   "akamaki kamaboko",
+   "Toyama kombu maki kamaboko"
+  ],
+  "reject": "なると巻き単体・板つきかまぼこ・店名"
+ },
+ "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
+  "queries": [
+   "Hakata mizutaki",
+   "mizutaki chicken hot pot",
+   "mizutaki Fukuoka"
+  ],
+  "reject": "人の顔・店名・透明なスープの鍋"
  }
 }
