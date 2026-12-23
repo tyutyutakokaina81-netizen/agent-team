@@ -1498,17 +1498,19 @@
  },
  "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
   "queries": [
-   "Toyama kamaboko",
-   "kamaboko Toyama",
-   "かまぼこ 富山"
+   "File:Akamaki.jpg",
+   "File:Kombumaki kamaboko.jpg",
+   "File:Toyama kamaboko.jpg",
+   "File:Kamaboko akamaki.jpg"
   ],
   "reject": "なると巻き単体・板つきかまぼこ・店名"
  },
  "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
   "queries": [
-   "鶏鍋",
-   "tori nabe",
-   "chicken nabe Japan"
+   "File:Mizutaki.jpg",
+   "File:Hakata mizutaki.jpg",
+   "File:Mizutaki 001.jpg",
+   "File:Mizutaki nabe.jpg"
   ],
   "reject": "人の顔・店名・透明なスープの鍋"
  },
