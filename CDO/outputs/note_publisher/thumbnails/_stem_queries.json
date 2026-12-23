@@ -1498,18 +1498,17 @@
  },
  "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
   "queries": [
-   "赤巻",
-   "巻きかまぼこ",
-   "昆布巻かまぼこ",
-   "akamaki"
+   "Toyama kamaboko",
+   "kamaboko Toyama",
+   "かまぼこ 富山"
   ],
   "reject": "なると巻き単体・板つきかまぼこ・店名"
  },
  "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
   "queries": [
-   "水炊き",
-   "水炊",
-   "mizutaki Hakata restaurant"
+   "鶏鍋",
+   "tori nabe",
+   "chicken nabe Japan"
   ],
   "reject": "人の顔・店名・透明なスープの鍋"
  },
