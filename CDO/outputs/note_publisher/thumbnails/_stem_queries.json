@@ -1498,17 +1498,17 @@
  },
  "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
   "queries": [
-   "Toyama kamaboko",
-   "akamaki kamaboko",
-   "Toyama kombu maki kamaboko"
+   "Toyama kamaboko spiral",
+   "kombumaki kamaboko Toyama",
+   "Toyama fish cake red"
   ],
   "reject": "なると巻き単体・板つきかまぼこ・店名"
  },
  "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
   "queries": [
+   "mizutaki",
    "Hakata mizutaki",
-   "mizutaki chicken hot pot",
-   "mizutaki Fukuoka"
+   "mizutaki nabe"
   ],
   "reject": "人の顔・店名・透明なスープの鍋"
  },
