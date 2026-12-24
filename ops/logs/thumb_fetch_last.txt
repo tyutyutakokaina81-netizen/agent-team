@@ -1,3 +1,2 @@
-# 最終実行: 2026-12-24T12:53:10Z UTC / 成功: 0 / 失敗: 1
+# 最終実行: 2026-12-24T12:56:44Z UTC / 成功: 1 / 失敗: 0
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
-  ✗ 2026-12-24_有料note_富山のカニこの冬どれを買うか_メスとオスの期限と紅ズワイのタグ  (tried ['File:Chionoecetes japonicus.jpg', 'File:Benizuwaigani.jpg', 'File:Beni-zuwai-gani.jpg', 'File:Red snow crab.jpg', 'File:Boiled snow crab.jpg', 'red snow crab Toyama']): RuntimeError — 候補なし（query='red snow crab Toyama'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
