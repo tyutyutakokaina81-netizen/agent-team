@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-21T14:27:57.429+09:00",
    "updated_at": "2026-12-21T14:27:57.429+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "7196d0bf508b16b726010116185f32dd",
     "urlname": "luka_takayama",
@@ -39,7 +39,52 @@
    "is_blocked": false,
    "is_muted": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc6c0168294039",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "はじめまして、コメントありがとうございます。お母さまのご実家が氷見なのですね。夏休みのたびに通われていた場所に、昨年また行けたというのは嬉しいことだと思います。氷見線はこの先、運営が変わっていきますが、海沿いを走る景色はそのままのはずです。またお越しになるときに、記事が少しでもお役に立てばうれしいです。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 1,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-24T08:05:52.450+09:00",
+    "updated_at": "2026-12-24T08:05:52.450+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "7196d0bf508b16b726010116185f32dd",
+     "urlname": "luka_takayama",
+     "nickname": "高山 留歌",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/335721247/profile_d84e5b8e7988f0a6b9a08ed94311df91.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "nd0986eb4eef3",
+    "is_blocked": false,
+    "is_muted": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,
