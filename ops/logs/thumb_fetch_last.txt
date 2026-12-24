@@ -1,4 +1,4 @@
-# 最終実行: 2026-12-24T10:47:33Z UTC / 成功: 0 / 失敗: 2
+# 最終実行: 2026-12-24T10:57:49Z UTC / 成功: 3 / 失敗: 0
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
-  ✗ 2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける  (tried ['File:Mizutaki.jpg', 'File:Hakata mizutaki.jpg', 'File:Mizutaki 001.jpg', 'File:Mizutaki nabe.jpg']): RuntimeError — 候補なし（query='File:Mizutaki nabe.jpg'） diag={'pages': 1, 'img': 0, 'nonphoto': 0, 'no_imageinfo': 1, 'jp_first': 0}
-  ✗ 2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない  (tried ['File:Akamaki.jpg', 'File:Kombumaki kamaboko.jpg', 'File:Toyama kamaboko.jpg', 'File:Kamaboko akamaki.jpg']): RuntimeError — 候補なし（query='File:Kamaboko akamaki.jpg'） diag={'pages': 1, 'img': 0, 'nonphoto': 0, 'no_imageinfo': 1, 'jp_first': 0}
+  skip(await_photo): 2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける… は写真待ち。自動取得しない
+  skip(await_photo): 2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない… は写真待ち。自動取得しない

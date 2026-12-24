@@ -5039,6 +5039,15 @@
 "query": "kaitenzushi",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Shinkansen-shaped_order_delivery_conveyor_at_kaitenzushi_restaurant.jpg/1280px-Shinkansen-shaped_order_delivery_conveyor_at_kaitenzushi_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
+"2026-12-28_note記事_あら汁_ぶりの揚がらない冬に頭と骨を買って煮る": {
+"author": "Jun OHWADA",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E3%81%82%E3%82%89%E6%B1%81_-_3538859726.jpg",
+"file": "File:あら汁 - 3538859726.jpg",
+"license": "CC BY 2.0",
+"query": "arajiru",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%E3%81%82%E3%82%89%E6%B1%81_-_3538859726.jpg/1280px-%E3%81%82%E3%82%89%E6%B1%81_-_3538859726.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-12-28_note記事_射水神社の初詣_城跡の中の神社に年が変わる前から人が並ぶ": {
 "author": "くろふね",
 "backend": "wikimedia",
@@ -5047,5 +5056,23 @@
 "license": "CC BY 3.0",
 "query": "射水神社",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E5%B0%84%E6%B0%B4%E7%A5%9E%E7%A4%BE_-_panoramio_%281%29.jpg/1280px-%E5%B0%84%E6%B0%B4%E7%A5%9E%E7%A4%BE_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-28_note記事_深川めし_漁師の船の上のご飯だったとされる": {
+"author": "racsho",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Fukagawa-Meshi_NRE.jpg",
+"file": "File:Fukagawa-Meshi NRE.jpg",
+"license": "CC BY-SA 4.0",
+"query": "Fukagawa meshi",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Fukagawa-Meshi_NRE.jpg/1280px-Fukagawa-Meshi_NRE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-29_note記事_富山地鉄の本線_2026年度は全線が走っている": {
+"author": "Suikotei",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Toyama_Chiho_Railway_Imizu_Line_Toyama-Kitaguchi_Station_ruin_19980430.jpg",
+"file": "File:Toyama Chiho Railway Imizu Line Toyama-Kitaguchi Station ruin 19980430.jpg",
+"license": "CC BY-SA 4.0",
+"query": "Toyama Chiho Railway",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Toyama_Chiho_Railway_Imizu_Line_Toyama-Kitaguchi_Station_ruin_19980430.jpg/1280px-Toyama_Chiho_Railway_Imizu_Line_Toyama-Kitaguchi_Station_ruin_19980430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
