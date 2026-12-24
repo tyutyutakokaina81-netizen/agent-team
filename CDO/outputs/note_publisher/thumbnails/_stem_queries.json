@@ -1550,9 +1550,10 @@
  },
  "2026-12-29_note記事_富山地鉄の本線_2026年度は全線が走っている": {
   "queries": [
-   "Toyama Chiho Railway",
-   "Toyama Chiho Railway Main Line",
-   "Toyama Chiho Railway train"
+   "Toyama Chiho Railway 10030",
+   "Toyama Chiho Railway 14760",
+   "Toyama Chiho Railway Unazuki-Onsen",
+   "Toyama Chiho Railway Main Line train"
   ],
   "reject": "人の顔・他社の車両"
  }
