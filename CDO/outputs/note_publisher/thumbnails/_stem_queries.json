@@ -1556,5 +1556,14 @@
    "Toyama Chiho Railway Main Line train"
   ],
   "reject": "人の顔・他社の車両"
+ },
+ "2026-12-24_有料note_富山のカニこの冬どれを買うか_メスとオスの期限と紅ズワイのタグ": {
+  "queries": [
+   "Beni-zuwai crab Toyama",
+   "red snow crab Toyama",
+   "Chionoecetes japonicus",
+   "snow crab Toyama"
+  ],
+  "reject": "人物の顔・店名・値札・他県のブランドタグが主題のもの"
  }
 }
