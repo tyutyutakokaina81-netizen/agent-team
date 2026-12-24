@@ -1496,24 +1496,6 @@
   ],
   "reject": "人物の顔・店名の看板・災害の被災現場・版画や絵画"
  },
- "2026-12-27_note記事_赤巻_富山のかまぼこには板がついていない": {
-  "queries": [
-   "File:Akamaki.jpg",
-   "File:Kombumaki kamaboko.jpg",
-   "File:Toyama kamaboko.jpg",
-   "File:Kamaboko akamaki.jpg"
-  ],
-  "reject": "なると巻き単体・板つきかまぼこ・店名"
- },
- "2026-12-27_note記事_水炊き_白いスープを箱から鍋にあける": {
-  "queries": [
-   "File:Mizutaki.jpg",
-   "File:Hakata mizutaki.jpg",
-   "File:Mizutaki 001.jpg",
-   "File:Mizutaki nabe.jpg"
-  ],
-  "reject": "人の顔・店名・透明なスープの鍋"
- },
  "2026-12-28_note記事_射水神社の初詣_城跡の中の神社に年が変わる前から人が並ぶ": {
   "queries": [
    "射水神社",
