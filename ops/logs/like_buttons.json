@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/riekimoto_harken/n/n73ba67c74a0d",
+ "url": "https://note.com/nonnina/n/na28125207768",
  "buttons": [
   {
    "tag": "button",
@@ -58,15 +58,9 @@
   },
   {
    "tag": "button",
-   "txt": "1,640",
-   "aria": "1,640スキ この記事にスキをつけたユーザーを見る",
+   "txt": "200",
+   "aria": "200スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "この記事を別の言語で読む",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
@@ -82,26 +76,14 @@
   },
   {
    "tag": "button",
-   "txt": "すべて表示",
-   "aria": "",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "チップで応援する",
-   "aria": "",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
-   "txt": "1,640",
-   "aria": "1,640スキ この記事にスキをつけたユーザーを見る",
+   "txt": "200",
+   "aria": "200スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -145,12 +127,6 @@
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
   },
   {
    "tag": "button",
@@ -172,8 +148,8 @@
   },
   {
    "tag": "button",
-   "txt": "1,640",
-   "aria": "1,640スキ この記事にスキをつけたユーザーを見る",
+   "txt": "200",
+   "aria": "200スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -220,8 +196,8 @@
   },
   {
    "tag": "button",
-   "txt": "1,640",
-   "aria": "1,640スキ この記事にスキをつけたユーザーを見る",
+   "txt": "200",
+   "aria": "200スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {

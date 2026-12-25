@@ -14,5 +14,11 @@ API .is_recently_tip = false
 == https://note.com/settings/profile status=200 final=https://note.com/settings/profile
 == https://note.com/sitesettings/creator status=404 final=https://note.com/sitesettings/creator
 == https://note.com/sitesettings/support status=404 final=https://note.com/sitesettings/support
-== https://note.com/sitesettings/tip status=404 final=https://note.com/sitesettings/tip
-== 記事ページのボタン: []
+== https://note.com/sitesettings/tip 失敗: Page.goto: net::ERR_NETWORK_CHANGED at https://note.com/sitesettings/tip
+Call log:
+  - navigating to "https://note.com/sitesettings/tip", waiting until "domcontentloaded"
+
+== 記事ページ 失敗: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://note.com/safe_canna441/n/na889c3862499
+Call log:
+  - navigating to "https://note.com/safe_canna441/n/na889c3862499", waiting until "domcontentloaded"
+

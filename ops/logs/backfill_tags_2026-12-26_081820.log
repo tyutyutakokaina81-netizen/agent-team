@@ -1,0 +1,9 @@
+対象 1 本
+
+=== n1bbb920a0ee7 … 付けたいタグ 1個: #毎日note
+   ✗ 開けない: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://editor.note.com/notes/n1bbb
+
+================ 結果 ================
+  n1bbb920a0ee7	OPEN_FAIL
+更新できた: 0 / 1  （2026-12-26 08:18）
+失敗分の証拠: /Users/apple/agent-team-run/ops/logs/_tag_debug  ← このフォルダごと commit すれば code が直せます
