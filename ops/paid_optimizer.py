@@ -245,18 +245,38 @@ def plan_next(live_all: list[dict], st: dict) -> dict:
         t = next((t for t in TYPES if r[ix["題材の型"]].startswith(t[:6])), None) if ix else None
         if not t:
             continue
+        # 2026-12-25 改修：7日PV が埋まるのは公開7日後なので、それまでの回は PV 0・n だけ数えられ、
+        #   『まだ誰も開いていない型』が高く引かれて同じ型（毎月更新の保存版）が6回続いた。
+        #   → 7日PV が無い回は、公開2日以上たっていれば今の PV（ダッシュボード）で数える。2日未満は数えない。
+        pv7, sl7 = (r[ix["7日PV"]] or ""), (r[ix["7日購入"]] or "")
+        if pv7.isdigit():
+            pv_n, sale_n = int(pv7), int(sl7) if sl7.isdigit() else 0
+        else:
+            nid = r[ix["note_id"]] if "note_id" in ix else ""
+            try:
+                age = (date.today() - date.fromisoformat(r[ix["公開予定日"]])).days
+            except Exception:
+                age = 0
+            if not nid or nid not in st or age < 2:
+                continue
+            pv_n, sale_n = int(st[nid].get("pv") or 0), int(st[nid].get("sales") or 0)
         perf[t]["n"] += 1
-        perf[t]["pv"] += int(r[ix["7日PV"]] or 0) if (r[ix["7日PV"]] or "").isdigit() else 0
-        perf[t]["sales"] += int(r[ix["7日購入"]] or 0) if (r[ix["7日購入"]] or "").isdigit() else 0
+        perf[t]["pv"] += pv_n
+        perf[t]["sales"] += sale_n
     # 型の選び方：売上→PV の順で、ベータ分布の引きが最大の型。まだ2回未満の型は優先して試す。
     untried = [t for t in TYPES if perf[t]["n"] < 2]
     if untried:
         pick = untried[0]
         why = f"まだ{perf[pick]['n']}回しか試していない型を先に試す（各型2回ずつ）"
     else:
-        draws = {t: random.betavariate(p["sales"] + 1, max(p["pv"] - p["sales"], 0) + 1) for t, p in perf.items()}
+        # 2026-12-25 改修：旧式は『開いた人が買う率』だけを引いていたので、売上0のあいだは
+        #   開かれない型ほど（PV が少ないほど）率が高く見えて選ばれていた。
+        #   → 1本あたりの期待売上＝『1本あたり開かれる数』（ガンマ＝ポアソンの事後）×『開いた人が買う率』（ベータ）で引く。
+        draws = {t: random.gammavariate(p["pv"] + 1, 1.0 / (p["n"] + 1))
+                    * random.betavariate(p["sales"] + 1, max(p["pv"] - p["sales"], 0) + 1)
+                 for t, p in perf.items()}
         pick = max(draws, key=draws.get)
-        why = "各型の売上と閲覧から、売れやすさが最も高く引けた型"
+        why = "各型の『1本あたり開かれる数×開いた人が買う率』の引きが最も高かった型"
     # 題材の候補：よく読まれている無料記事のタイトル（PV 上位）＝読者が来ている題材の近くで書く
     top = sorted(((v.get("pv") or 0, v.get("title", "")) for v in st.values() if v.get("pv")), reverse=True)[:12]
     price, price_why, arms = plan_price(live_all)
