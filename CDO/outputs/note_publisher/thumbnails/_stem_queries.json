@@ -1585,5 +1585,14 @@
    "温麺"
   ],
   "reject": "商品パッケージの店名・会社名が主題のもの"
+ },
+ "2026-12-30_note記事_門松_飾るのは二十八日までにと言われている": {
+  "queries": [
+   "kadomatsu",
+   "Kadomatsu New Year",
+   "門松",
+   "kadomatsu bamboo pine"
+  ],
+  "reject": "人物の顔・店名・社名の看板が読めるもの"
  }
 }
