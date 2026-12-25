@@ -1567,5 +1567,23 @@
    "ズワイガニ"
   ],
   "reject": "人物の顔・店名・値札・他県のブランドタグが主題のもの"
+ },
+ "2026-12-29_note記事_年越しそば_富山の山の村はネパールのそばの村と姉妹になった": {
+  "queries": [
+   "toshikoshi soba",
+   "Toshikoshi-soba",
+   "kake soba",
+   "soba noodle bowl"
+  ],
+  "reject": "人物の顔・店名・のれんの文字が読めるもの"
+ },
+ "2026-12-29_note記事_白石温麺_箸でつまみやすい短さに切りそろえてある": {
+  "queries": [
+   "Shiroishi umen",
+   "Shiroishi-umen",
+   "umen noodle",
+   "温麺"
+  ],
+  "reject": "商品パッケージの店名・会社名が主題のもの"
  }
 }
