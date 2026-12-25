@@ -5101,5 +5101,14 @@
 "license": "CC BY-SA 3.0",
 "query": "Shiroishi umen",
 "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Umen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+},
+"2026-12-30_note記事_門松_飾るのは二十八日までにと言われている": {
+"author": "Mr.ちゅらさん",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Kadomatsu_at_Kadoma_2024.jpg",
+"file": "File:Kadomatsu at Kadoma 2024.jpg",
+"license": "CC0",
+"query": "kadomatsu",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kadomatsu_at_Kadoma_2024.jpg/1280px-Kadomatsu_at_Kadoma_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
