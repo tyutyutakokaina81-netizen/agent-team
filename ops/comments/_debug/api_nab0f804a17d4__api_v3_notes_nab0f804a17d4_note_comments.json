@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "key": "nc16912e7900af",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "てつさん　はじめまして。\n町の中を走る路面電車と、郊外から山へ向かう本線とが同じ会社の中にあるなら、地鉄の話は、乗る人の数も走る距離も違う二つの電車の話として読めます。\n\n記事の終わりに「確かめていないこと」を一つずつ挙げておけば、決まったことと、まだ案のままのことの境目を、読む側でもそのまま見分けられます。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-25T20:20:30.629+09:00",
+   "updated_at": "2026-12-25T20:20:30.629+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "9ef8a2cfa8f366aeda8cc45e9a670591",
+    "urlname": "fit_sage5978",
+    "nickname": "円の蔵本舗・四万十川",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/355382718/profile_9dbc4ad502212b6f369e56807ada7394.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "nab0f804a17d4",
+   "is_blocked": false,
+   "is_muted": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}
