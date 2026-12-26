@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/nonnina/n/na28125207768",
+ "url": "https://note.com/novel_dog7764/n/nfc65d594fb5a",
  "buttons": [
   {
    "tag": "button",
@@ -58,8 +58,8 @@
   },
   {
    "tag": "button",
-   "txt": "200",
-   "aria": "200スキ この記事にスキをつけたユーザーを見る",
+   "txt": "210",
+   "aria": "210スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -76,14 +76,20 @@
   },
   {
    "tag": "button",
+   "txt": "チップで応援する",
+   "aria": "",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+  },
+  {
+   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
-   "txt": "200",
-   "aria": "200スキ この記事にスキをつけたユーザーを見る",
+   "txt": "210",
+   "aria": "210スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -118,6 +124,12 @@
   },
   {
    "tag": "button",
+   "txt": "自己紹介を もっとみる",
+   "aria": "",
+   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
+  },
+  {
+   "tag": "button",
    "txt": "",
    "aria": "",
    "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
@@ -126,7 +138,7 @@
    "tag": "button",
    "txt": "",
    "aria": "",
-   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
+   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
   },
   {
    "tag": "button",
@@ -148,8 +160,8 @@
   },
   {
    "tag": "button",
-   "txt": "200",
-   "aria": "200スキ この記事にスキをつけたユーザーを見る",
+   "txt": "210",
+   "aria": "210スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -196,8 +208,8 @@
   },
   {
    "tag": "button",
-   "txt": "200",
-   "aria": "200スキ この記事にスキをつけたユーザーを見る",
+   "txt": "210",
+   "aria": "210スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
