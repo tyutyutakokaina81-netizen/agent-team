@@ -43,6 +43,14 @@ def v3(nid):
     return d.get("data", d)
 
 
+def _intentional_drafts():
+    p = Path(__file__).resolve().parents[3] / "ops" / "intentional_drafts.tsv"
+    try:
+        return {l.split("\t")[0] for l in p.read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")}
+    except Exception:
+        return set()
+
+
 def list_paid(page):
     out = []
     for pg in range(1, 30):
@@ -54,6 +62,10 @@ def list_paid(page):
         notes = d.get("contents", d.get("notes", [])) if isinstance(d, dict) else []
         for n in notes:
             pr = n.get("price", 0) or 0
+            # 2026-12-26：下書きに戻した重複（ops/intentional_drafts.tsv）や下書きは対象にしない
+            #   （ICOCA の重複4本が『公開中』と表示されていた。更新ボタンしか押さないので実害はなかったが、数え方を正す）
+            if n.get("status") not in (None, "published") or n.get("key") in _intentional_drafts():
+                continue
             if int(pr) > 0:
                 out.append((n.get("key"), int(pr), str(n.get("name"))[:60]))
         if d.get("isLastPage") or not notes:

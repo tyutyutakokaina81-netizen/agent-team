@@ -30,6 +30,9 @@ def main():
     en = Path(c["en"]).read_text(encoding="utf-8").rstrip("\n")
     links = "\n".join(f"・{t}\nhttps://note.com/safe_canna441/n/{nid}" for nid, t in c["links"])
     follow = (c.get("follow", "") + "\n\n") if c.get("follow") else ""
+    # 2026-12-26 修正：英語の先頭に【English】見出しが無いまま組んでいた（12-21〜12-30 の30本）。無ければ足す。
+    if not en.lstrip().startswith("【English】"):
+        en = "【English】\n\n" + en.lstrip()
     body = f"{jp}\n\n――――――――――\n{follow}あわせて読む\n{links}\n\n［写真1］\n\n――――――――――\n{en}"
     md = f"""# note記事：{c['h1']}
 
