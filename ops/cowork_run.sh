@@ -247,6 +247,10 @@ if [ $login_fail -eq 0 ]; then
       # ★2026-12-17 オーナー「コメントがあった過去記事は必ず返信して」＝巡回のかわりに、
       #   Actions（note-comment-watch.yml・毎朝6:13）がコメント数の増えた記事を
       #   ops/comments/new_comment_targets.tsv に OPEN で出す。その記事だけ開く（1日20本まで）。
+      # ★2026-12-26 修正：Actions の cron は毎日 10:00 JST ごろまで遅れて動き（実測 12-19〜12-26）、
+      #   8:00 のこの便より後になる＝新しいコメントの拾いが毎回1日遅れていた。
+      #   → この便の中で先に同じ数え方（公開APIだけ・依存なし）を回してから targets を読む。
+      python3 ops/comment_watch.py 2>&1 | tail -3 || echo "⚠️ comment_watch.py が失敗（targets は前回のまま）"
       cout="$("$PYBIN" "$CFETCH" --limit 10 --debug 2>&1; "$PYBIN" "$CFETCH" --targets-file ops/comments/new_comment_targets.tsv --limit 20 --debug 2>&1)"
     fi
     echo "$cout"
