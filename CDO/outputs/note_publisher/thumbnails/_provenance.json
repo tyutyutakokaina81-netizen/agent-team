@@ -5111,6 +5111,15 @@
 "query": "Shiroishi umen",
 "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Umen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
 },
+"2026-12-30_note記事_おせち_今年の平均の値段は去年から0.7パーセントしか上がっていない": {
+"author": "",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Japanese_Osechi.jpg",
+"file": "File:Japanese Osechi.jpg",
+"license": "Public domain",
+"query": "Osechi",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Japanese_Osechi.jpg/1280px-Japanese_Osechi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
 "2026-12-30_note記事_門松_飾るのは二十八日までにと言われている": {
 "author": "Mr.ちゅらさん",
 "backend": "wikimedia",
@@ -5119,5 +5128,23 @@
 "license": "CC0",
 "query": "kadomatsu",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Kadomatsu_at_Kadoma_2024.jpg/1280px-Kadomatsu_at_Kadoma_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-30_note記事_鯛めし_同じ県の中に炊く鯛めしと炊かない鯛めしがある": {
+"author": "Pcs34560 at Japanese Wikipedia\n\n This photo was taken with Canon EOS 6D",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:%E6%B0%97%E6%AF%94%E3%81%AE%E9%AF%9B%E3%82%81%E3%81%97_photo_by_Pcs34560_20160116_1300.jpg",
+"file": "File:気比の鯛めし photo by Pcs34560 20160116 1300.jpg",
+"license": "Public domain",
+"query": "Tai meshi",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%E6%B0%97%E6%AF%94%E3%81%AE%E9%AF%9B%E3%82%81%E3%81%97_photo_by_Pcs34560_20160116_1300.jpg/1280px-%E6%B0%97%E6%AF%94%E3%81%AE%E9%AF%9B%E3%82%81%E3%81%97_photo_by_Pcs34560_20160116_1300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-31_note記事_大掃除_七割がすると答えた調査と半分だった調査": {
+"author": "Andrés Nieto Porras from Palma de Mallorca, España",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Cleaning_windows.jpg",
+"file": "File:Cleaning windows.jpg",
+"license": "CC BY-SA 2.0",
+"query": "Cleaning window",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cleaning_windows.jpg/1280px-Cleaning_windows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
