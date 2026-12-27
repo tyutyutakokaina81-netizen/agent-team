@@ -101,7 +101,11 @@ def _rows_from_page(page) -> list[dict]:
           //   直さずに動かしたら、20本すべての「閲覧数」が 2026 になった
           //   ＝行の先頭にある公開日「2026/12/2」の年を拾っていた。
           //   日付・年・月日・時刻を落としてから数を取る。
-          const t = rawt
+          // ★2026-12-28: **題名の中の数字で止まっていた。**『2027年3〜6月』『1月』『1日で回る』のような
+          //   題名だと、題名だけの段で数が2つ揃って登るのをやめ、数のセルまで届かなかった
+          //   （有料の第4回以降が空欄になった原因）。題名の文字を消してから数える。
+          const ttl = (a.innerText || '').replace(/\s+/g, ' ').trim();
+          const t = (ttl ? rawt.split(ttl).join(' ') : rawt)
             .replace(/\d{4}\s*[\/年-]\s*\d{1,2}\s*[\/月-]\s*\d{1,2}\s*日?/g, ' ')
             .replace(/\b20\d{2}\b/g, ' ')
             .replace(/\d{1,2}:\d{2}/g, ' ');
@@ -113,7 +117,7 @@ def _rows_from_page(page) -> list[dict]:
           id,
           title: (a.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 120),
           nums: nums.slice(0, 6),
-          row: (rawt || '').trim().slice(0, 200),
+          row: (rawt || '').trim().slice(0, 800),  // ★2026-12-28: 200 では長い題名で数のセルが切れていた
         });
       }
       return out;

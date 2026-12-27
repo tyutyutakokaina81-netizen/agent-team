@@ -259,6 +259,11 @@ def plan_next(live_all: list[dict], st: dict) -> dict:
                 age = 0
             if not nid or nid not in st or age < 2:
                 continue
+            # 2026-12-28: ダッシュボードの数が空欄（読み取れなかった）回は 0 として数えない。
+            #   第4回以降の空欄を 0 と数えて『毎月更新の保存版は開かれない（5本で PV 0）』と判定していたが、
+            #   画面の実物では 7・4・2・9・2 回開かれていた（fetch_note_stats.py の題名の数字の不具合）。
+            if st[nid].get("pv") is None:
+                continue
             pv_n, sale_n = int(st[nid].get("pv") or 0), int(st[nid].get("sales") or 0)
         perf[t]["n"] += 1
         perf[t]["pv"] += pv_n
