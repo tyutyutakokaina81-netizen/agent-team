@@ -202,6 +202,8 @@ https://note.com/safe_canna441/n/n034867558874
 
 ［写真1］
 
+（見出し画像：Olkhon Island, GPS navigation, Smartphone, Lake Baikal, Russia.jpg ／ 撮影 Vyacheslav Argenberg ／ CC BY 4.0（https://creativecommons.org/licenses/by/4.0/） ／ 出典 https://commons.wikimedia.org/wiki/File:Olkhon_Island,_GPS_navigation,_Smartphone,_Lake_Baikal,_Russia.jpg ／ 一部を加工（本体の縁のメーカー名を消した））
+
 ――――――――――
 【English】
 
@@ -403,4 +405,5 @@ By the end of this winter, I think I will be able to write a little more about b
 - 面積は計算：16 Pro 6.3²×2.174/(1+2.174²)≈15.1平方インチ。Duo の画面比は不明→本体比 1.397 で代用し 7.6²×1.397/(1+1.397²)≈27.3（約1.8倍）・外 5.4²×1.40/(1+1.96)≈13.8＝仮定を本文に明記。
 - ✅ 氷見線・城端線 ICOCA 2026-03-14〜・万葉線 2024-09〜（既公開の有料第3回と同じ出典）。
 - 『折りたたみは値段・重さ・折り目の耐久が課題と言われてきた』は一般論（出典なし）。
-- A4: 個人名・町名・店名なし。A5: 楽になった点はオーナーの回答の範囲・計算は仮定を明記。
+- サムネ：大きな画面の端末を手に持ち、地図を表示している写真（Wikimedia Commons・CC BY 4.0・2巡目）。**iPhone Duo ではない**（1巡目の他社の折りたたみ機は、Duo と取り違えるので却下）。本体の縁に読めたメーカー名だけを塗りつぶした（CC BY 4.0 は改変可・クレジットに明記）。地図はロシアの湖のもので、高岡の地図ではない。人の顔なし。
+- A4: 個人名・町名・店名なし（見出し画像のクレジット行には表示義務として撮影者名とファイル名が入る）。A5: 楽になった点はオーナーの回答の範囲・計算は仮定を明記。
