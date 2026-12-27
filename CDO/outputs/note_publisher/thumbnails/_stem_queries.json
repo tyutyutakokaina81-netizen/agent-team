@@ -1640,5 +1640,32 @@
    "Kombu sashimi"
   ],
   "reject": "店名・商品名・値札・ロゴが読めるもの、人物の顔"
+ },
+ "2026-12-31_note記事_酒粕_酒米が去年の一・五倍から二倍を超えた冬に蔵から出てくるもの": {
+  "queries": [
+   "Sake kasu",
+   "Sakekasu",
+   "Sake lees",
+   "酒粕"
+  ],
+  "reject": "蔵の名前・商品名・値札・ロゴが読めるもの、人物の顔"
+ },
+ "2026-12-31_note記事_信玄餅_戦国武将の名前がついた昭和の菓子": {
+  "queries": [
+   "Shingen mochi",
+   "Shingen-mochi",
+   "信玄餅",
+   "Kinako mochi kuromitsu"
+  ],
+  "reject": "店名・商品名・ロゴ・包装の文字が読めるもの、人物の顔"
+ },
+ "2027-01-01_note記事_書き初め_書道が十二月に無形文化遺産になった": {
+  "queries": [
+   "Kakizome",
+   "Shodo calligraphy brush",
+   "Japanese calligraphy brush ink",
+   "書道"
+  ],
+  "reject": "人物の顔、個人名が読めるもの（作品の署名など）"
  }
 }
