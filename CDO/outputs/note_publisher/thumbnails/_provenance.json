@@ -5155,5 +5155,14 @@
 "license": "CC BY-SA 2.0",
 "query": "Cleaning window",
 "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Cleaning_windows.jpg/1280px-Cleaning_windows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+"2026-12-31_note記事_酒粕_酒米が去年の一・五倍から二倍を超えた冬に蔵から出てくるもの": {
+"author": "DryPot",
+"backend": "wikimedia",
+"descpage": "https://commons.wikimedia.org/wiki/File:Japanese_Sakekasu.JPG",
+"file": "File:Japanese Sakekasu.JPG",
+"license": "CC BY-SA 3.0",
+"query": "Sake kasu",
+"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Japanese_Sakekasu.JPG/1280px-Japanese_Sakekasu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 }
