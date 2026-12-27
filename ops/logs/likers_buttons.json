@@ -1,6 +1,6 @@
 {
  "why": "一覧は開いたが handle が増えなかった",
- "url": "https://note.com/safe_canna441/n/n5215214fc156",
+ "url": "https://note.com/safe_canna441/n/na0a57cda8127",
  "buttons": [
   {
    "tag": "a",
@@ -78,7 +78,7 @@
    "tag": "a",
    "txt": "",
    "aria": "見出し画像を拡大",
-   "href": "https://assets.st-note.com/production/uploads/images/355783835/rectangle_large_type_2_e8ae616ec8bfe695b89c05cd003f4c15.jpeg?width=1200"
+   "href": "https://assets.st-note.com/production/uploads/images/356354411/rectangle_large_type_2_87f4bc83662d5c4f3a0db9b937b4e516.jpeg?width=1200"
   },
   {
    "tag": "button",
@@ -88,8 +88,14 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "6",
+   "aria": "6スキ この記事にスキをつけたユーザーを見る",
+   "href": ""
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "この記事を別の言語で読む",
    "href": ""
   },
   {
@@ -114,19 +120,19 @@
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n242960f609cf"
+   "href": "https://note.com/safe_canna441/n/ncc12155dc118"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n1756339db42f"
+   "href": "https://note.com/safe_canna441/n/n5ceb4b0d5252"
   },
   {
    "tag": "a",
    "txt": "",
    "aria": "",
-   "href": "https://note.com/safe_canna441/n/n2c3bba941305"
+   "href": "https://note.com/safe_canna441/n/n08665018f322"
   },
   {
    "tag": "a",
@@ -136,9 +142,33 @@
   },
   {
    "tag": "a",
+   "txt": "#暮らし",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E6%9A%AE%E3%82%89%E3%81%97"
+  },
+  {
+   "tag": "a",
+   "txt": "#掃除",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E6%8E%83%E9%99%A4"
+  },
+  {
+   "tag": "a",
    "txt": "#年末",
    "aria": "",
    "href": "https://note.com/hashtag/%E5%B9%B4%E6%9C%AB"
+  },
+  {
+   "tag": "a",
+   "txt": "#japan",
+   "aria": "",
+   "href": "https://note.com/hashtag/japan"
+  },
+  {
+   "tag": "a",
+   "txt": "#大掃除",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E5%A4%A7%E6%8E%83%E9%99%A4"
   },
   {
    "tag": "a",
@@ -148,33 +178,9 @@
   },
   {
    "tag": "a",
-   "txt": "#大晦日",
+   "txt": "#高岡",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%A4%A7%E6%99%A6%E6%97%A5"
-  },
-  {
-   "tag": "a",
-   "txt": "#そば",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%81%9D%E3%81%B0"
-  },
-  {
-   "tag": "a",
-   "txt": "#年越しそば",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0"
-  },
-  {
-   "tag": "a",
-   "txt": "#toyama",
-   "aria": "",
-   "href": "https://note.com/hashtag/toyama"
-  },
-  {
-   "tag": "a",
-   "txt": "#南砺",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E5%8D%97%E7%A0%BA"
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1"
   },
   {
    "tag": "a",
@@ -184,9 +190,33 @@
   },
   {
    "tag": "a",
+   "txt": "#暮らし",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E6%9A%AE%E3%82%89%E3%81%97"
+  },
+  {
+   "tag": "a",
+   "txt": "#掃除",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E6%8E%83%E9%99%A4"
+  },
+  {
+   "tag": "a",
    "txt": "#年末",
    "aria": "",
    "href": "https://note.com/hashtag/%E5%B9%B4%E6%9C%AB"
+  },
+  {
+   "tag": "a",
+   "txt": "#japan",
+   "aria": "",
+   "href": "https://note.com/hashtag/japan"
+  },
+  {
+   "tag": "a",
+   "txt": "#大掃除",
+   "aria": "",
+   "href": "https://note.com/hashtag/%E5%A4%A7%E6%8E%83%E9%99%A4"
   },
   {
    "tag": "a",
@@ -196,33 +226,9 @@
   },
   {
    "tag": "a",
-   "txt": "#大晦日",
+   "txt": "#高岡",
    "aria": "",
-   "href": "https://note.com/hashtag/%E5%A4%A7%E6%99%A6%E6%97%A5"
-  },
-  {
-   "tag": "a",
-   "txt": "#そば",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E3%81%9D%E3%81%B0"
-  },
-  {
-   "tag": "a",
-   "txt": "#年越しそば",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E5%B9%B4%E8%B6%8A%E3%81%97%E3%81%9D%E3%81%B0"
-  },
-  {
-   "tag": "a",
-   "txt": "#toyama",
-   "aria": "",
-   "href": "https://note.com/hashtag/toyama"
-  },
-  {
-   "tag": "a",
-   "txt": "#南砺",
-   "aria": "",
-   "href": "https://note.com/hashtag/%E5%8D%97%E7%A0%BA"
+   "href": "https://note.com/hashtag/%E9%AB%98%E5%B2%A1"
   },
   {
    "tag": "button",
@@ -232,8 +238,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "6",
+   "aria": "6スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -292,21 +298,21 @@
   },
   {
    "tag": "a",
-   "txt": "料理・グルメ",
+   "txt": "ライフスタイル",
    "aria": "",
-   "href": "https://note.com/topic/cooking_gourmet"
+   "href": "https://note.com/topic/lifestyle"
   },
   {
    "tag": "a",
-   "txt": "食レポ・トレンド",
+   "txt": "住まい・暮らし",
    "aria": "",
-   "href": "https://note.com/topic/cooking_gourmet/food_reports_trends"
+   "href": "https://note.com/topic/lifestyle/housing_living"
   },
   {
    "tag": "a",
    "txt": "",
-   "aria": "高岡の食",
-   "href": "https://note.com/safe_canna441/m/m264cf69f123b"
+   "aria": "北陸の暮らし",
+   "href": "https://note.com/safe_canna441/m/m22a5ea6838c5"
   },
   {
    "tag": "button",
@@ -346,8 +352,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "6",
+   "aria": "6スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -394,8 +400,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "6",
+   "aria": "6スキ この記事にスキをつけたユーザーを見る",
    "href": ""
   },
   {
@@ -485,12 +491,60 @@
   {
    "tag": "a",
    "txt": "",
-   "aria": "sugihirock",
-   "href": "https://note.com/sugihirock"
+   "aria": "小森 信（こもりしん）",
+   "href": "https://note.com/quick_snake5465"
   },
   {
    "tag": "button",
    "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "lovely plants@note",
+   "href": "https://note.com/lovely_plants"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "Salon Doganne",
+   "href": "https://note.com/salon_doganne"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "ペン条旗｜英語の語源を辿る旅",
+   "href": "https://note.com/witty_wasp6338"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー中",
+   "aria": "",
+   "href": ""
+  },
+  {
+   "tag": "a",
+   "txt": "",
+   "aria": "かい",
+   "href": "https://note.com/novel_dog7764"
+  },
+  {
+   "tag": "button",
+   "txt": "フォロー中",
    "aria": "",
    "href": ""
   },

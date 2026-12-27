@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/novel_dog7764/n/nfc65d594fb5a",
+ "url": "https://note.com/nihonisan_mag/n/nf50dfcb9ba3d",
  "buttons": [
   {
    "tag": "button",
@@ -58,9 +58,15 @@
   },
   {
    "tag": "button",
-   "txt": "210",
-   "aria": "210スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "この記事を別の言語で読む",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
@@ -88,8 +94,8 @@
   },
   {
    "tag": "button",
-   "txt": "210",
-   "aria": "210スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -121,12 +127,6 @@
    "txt": "フォロー",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
-  },
-  {
-   "tag": "button",
-   "txt": "自己紹介を もっとみる",
-   "aria": "",
-   "cls": "text-sm text-text-secondary underline outline-border-focus hover:text-"
   },
   {
    "tag": "button",
@@ -160,8 +160,8 @@
   },
   {
    "tag": "button",
-   "txt": "210",
-   "aria": "210スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -208,8 +208,8 @@
   },
   {
    "tag": "button",
-   "txt": "210",
-   "aria": "210スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
