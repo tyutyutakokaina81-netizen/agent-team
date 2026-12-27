@@ -1669,5 +1669,15 @@
    "Kakizome 2"
   ],
   "reject": "人物の顔、絵画・版画、博物館の展示品、中国の文房具、個人名が読めるもの（作品の署名など）"
+ },
+ "2027-01-01_note記事_羊_来年の干支の動物は日本に二万五千頭ほどしかいない": {
+  "queries": [
+   "Sheep Japan",
+   "Sheep farm Hokkaido",
+   "Sheep in field",
+   "Suffolk sheep",
+   "羊"
+  ],
+  "reject": "人物の顔、牧場名・看板・ロゴが読めるもの、絵・イラスト、羊肉料理"
  }
 }
