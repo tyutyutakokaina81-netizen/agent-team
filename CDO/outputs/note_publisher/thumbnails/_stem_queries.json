@@ -1702,12 +1702,12 @@
  },
  "2026-12-28_note記事_Anthropicの株価_上場から一か月で公開価格を割りそこから二倍近くになった": {
   "queries": [
-   "Nasdaq MarketSite",
-   "stock market ticker board",
-   "stock chart screen",
-   "Nasdaq Times Square",
-   "stock exchange display"
+   "candlestick chart",
+   "stock chart",
+   "stock market graph monitor",
+   "financial chart screen",
+   "stock price chart"
   ],
-  "reject": "人物の顔、他社のロゴが主題、店名・電話番号、イラスト・合成、特定の他社の株価が大きく読めるもの"
+  "reject": "人物の顔、他社のロゴ・銘柄名が主題、店名・電話番号、イラスト・合成（描いたグラフ）"
  }
 }
