@@ -1689,5 +1689,15 @@
    "Himi port boats"
   ],
   "reject": "人物の顔、店名・看板・電話番号が読めるもの、他県の港、白黒の古い写真"
+ },
+ "2026-12-28_note記事_iPhoneDuo_16Proから折りたたみに替えて地図と読むことと仕事が楽になった": {
+  "queries": [
+   "foldable smartphone",
+   "folding phone open",
+   "foldable phone",
+   "smartphone map navigation",
+   "tablet reading"
+  ],
+  "reject": "人物の顔、店名・電話番号が読めるもの、Apple以外の社名ロゴが大きく主題のもの、イラスト・合成"
  }
 }

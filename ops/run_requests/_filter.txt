@@ -1,2 +1,2 @@
-date=2026-12-27
-filter=有料note_氷見を1日
+date=2026-12-28
+filter=iPhoneDuo
