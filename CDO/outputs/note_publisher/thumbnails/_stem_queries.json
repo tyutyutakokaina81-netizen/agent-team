@@ -1682,12 +1682,12 @@
  },
  "2026-12-27_有料note_氷見を1日で回る_朝の競りと魚市場の食堂と番屋街と温泉の時間と休み": {
   "queries": [
-   "Himi fishing port",
-   "Himi Toyama",
-   "氷見漁港",
-   "Himi fish market",
-   "Amaharashi coast"
+   "Amaharashi Coast",
+   "Amaharashi beach Tateyama",
+   "Himi Banyagai",
+   "雨晴海岸",
+   "Himi port boats"
   ],
-  "reject": "人物の顔、店名・看板・電話番号が読めるもの、他県の港"
+  "reject": "人物の顔、店名・看板・電話番号が読めるもの、他県の港、白黒の古い写真"
  }
 }
