@@ -173,7 +173,10 @@ try:
         if not _f2f:
             continue                      # 出典未記録＝判定不能
         _judged += 1
-        if _fw._is_rejected_file(_f2f):
+        # ★2026-12-28: 落とした理由をトリミングで取り除いて**同じ記事で**採り直したものは、
+        #   provenance に readopted_after_crop（理由の文字列）があるときだけ通す。
+        #   台帳の file: は残す＝トリミング前の元画像は、ほかの記事では引き続き塞がれる。
+        if _fw._is_rejected_file(_f2f) and not (isinstance(_rec, dict) and _rec.get("readopted_after_crop")):
             _bad2f.append((_stem, _f2f))
     _unk = len(verified) - _judged
     # ★2026-09-30: この検査は「過去に落とした**名前**」と照合するのに、
