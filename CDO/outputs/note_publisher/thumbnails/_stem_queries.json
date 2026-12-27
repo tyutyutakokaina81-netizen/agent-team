@@ -1662,12 +1662,12 @@
  },
  "2027-01-01_note記事_書き初め_書道が十二月に無形文化遺産になった": {
   "queries": [
-   "Calligraphy brush inkstone",
-   "Shodo tools",
-   "Suzuri inkstone",
-   "Fude brush",
-   "習字 道具"
+   "Japanese calligraphy",
+   "Shodō",
+   "Sumi ink brush",
+   "Calligraphy brush Japan",
+   "Kakizome 2"
   ],
-  "reject": "人物の顔、絵画・版画、個人名が読めるもの（作品の署名など）"
+  "reject": "人物の顔、絵画・版画、博物館の展示品、中国の文房具、個人名が読めるもの（作品の署名など）"
  }
 }
