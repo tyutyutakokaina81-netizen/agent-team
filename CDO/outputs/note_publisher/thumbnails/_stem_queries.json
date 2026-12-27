@@ -1652,12 +1652,13 @@
  },
  "2026-12-31_note記事_信玄餅_戦国武将の名前がついた昭和の菓子": {
   "queries": [
-   "Shingen mochi",
-   "Shingen-mochi",
-   "信玄餅",
-   "Kinako mochi kuromitsu"
+   "Kinako mochi",
+   "Abekawa mochi",
+   "Abekawamochi",
+   "きなこ餅",
+   "Warabimochi kinako kuromitsu"
   ],
-  "reject": "店名・商品名・ロゴ・包装の文字が読めるもの、人物の顔"
+  "reject": "店名・商品名・ロゴ・包装の文字が読めるもの、人物の顔、わらび餅だけが主題のもの"
  },
  "2027-01-01_note記事_書き初め_書道が十二月に無形文化遺産になった": {
   "queries": [

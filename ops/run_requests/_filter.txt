@@ -1,2 +1,2 @@
 date=2026-12-27
-filter=信玄餅
+filter=書き初め
