@@ -1692,12 +1692,12 @@
  },
  "2026-12-28_note記事_iPhoneDuo_16Proから折りたたみに替えて地図と読むことと仕事が楽になった": {
   "queries": [
-   "foldable smartphone",
-   "folding phone open",
-   "foldable phone",
    "smartphone map navigation",
-   "tablet reading"
+   "GPS navigation smartphone hand",
+   "map on phone",
+   "train timetable smartphone",
+   "reading e-book"
   ],
-  "reject": "人物の顔、店名・電話番号が読めるもの、Apple以外の社名ロゴが大きく主題のもの、イラスト・合成"
+  "reject": "人物の顔、店名・電話番号が読めるもの、Apple以外のメーカー名が読める機種、イラスト・合成、他県の駅名が主題"
  }
 }
