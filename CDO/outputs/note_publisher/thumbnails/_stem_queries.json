@@ -1719,5 +1719,15 @@
    "kirimochi"
   ],
   "reject": "人物の顔、店名・値札・商品パッケージ、イラスト"
+ },
+ "2026-12-29_note記事_七草_一月七日の一日のために年末に収穫して送り出す": {
+  "queries": [
+   "nanakusa-gayu",
+   "nanakusa",
+   "seven herbs rice porridge",
+   "nanakusa set",
+   "七草粥"
+  ],
+  "reject": "人物の顔、店名・値札・商品パッケージの商品名、イラスト"
  }
 }
