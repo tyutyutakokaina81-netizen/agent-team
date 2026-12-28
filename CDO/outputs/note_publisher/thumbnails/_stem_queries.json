@@ -1729,5 +1729,15 @@
    "七草粥"
   ],
   "reject": "人物の顔、店名・値札・商品パッケージの商品名、イラスト"
+ },
+ "2026-12-29_note記事_高山ラーメン_地元では中華そばと呼び箱にだけ土地の名前が付く": {
+  "queries": [
+   "Takayama ramen",
+   "Hida Takayama ramen",
+   "chuka soba shoyu ramen",
+   "shoyu ramen",
+   "高山ラーメン"
+  ],
+  "reject": "人物の顔、店名・暖簾・看板・品書きが読めるもの、商品パッケージ、イラスト"
  }
 }
