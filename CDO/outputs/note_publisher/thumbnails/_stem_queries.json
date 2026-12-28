@@ -1712,12 +1712,12 @@
  },
  "2026-12-29_note記事_かんもち_正月の餅とは反対にわざと固くしてから食べる": {
   "queries": [
-   "kakimochi",
-   "kakimochi drying",
-   "hoshi mochi",
-   "dried mochi hanging",
-   "かき餅"
+   "mochi drying",
+   "rice cake drying",
+   "shimi mochi",
+   "dried rice cake",
+   "kirimochi"
   ],
-  "reject": "人物の顔、店名・商品パッケージ、イラスト、焼き菓子（せんべい）だけで干している様子がない場合は可"
+  "reject": "人物の顔、店名・値札・商品パッケージ、イラスト"
  }
 }
