@@ -1709,5 +1709,15 @@
    "newspaper stock tables"
   ],
   "reject": "人物の顔、他社のロゴ・銘柄名が大きく主題、店名・電話番号、イラスト・合成"
+ },
+ "2026-12-29_note記事_かんもち_正月の餅とは反対にわざと固くしてから食べる": {
+  "queries": [
+   "kakimochi",
+   "kakimochi drying",
+   "hoshi mochi",
+   "dried mochi hanging",
+   "かき餅"
+  ],
+  "reject": "人物の顔、店名・商品パッケージ、イラスト、焼き菓子（せんべい）だけで干している様子がない場合は可"
  }
 }

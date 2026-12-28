@@ -1,2 +1,2 @@
 date=2026-12-28
-filter=Anthropicの株価
+filter=かんもち
