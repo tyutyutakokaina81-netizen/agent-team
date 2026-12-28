@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "key": "nc5f79d4f11bbd",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "地図と資料を並べられる話、よく分かります。パソコンの中にしかない資料が要る日は、家のPCの画面をDuoを開いた側に映すと、そのまま読んで直せますよ（私たちのアプリRemioなら無料で、家のPCは起こしたままにしておきます）。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-28T15:56:15.966+09:00",
+   "updated_at": "2026-12-28T15:56:15.966+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "390f573f866301cf844babb8488c774d",
+    "urlname": "remioapp",
+    "nickname": "Huynh Long Ngo (Remio)",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/349779412/profile_5595821e54f3e29589b9744a0bcd1bb0.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "naa7f6098128f",
+   "is_blocked": false,
+   "is_muted": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}

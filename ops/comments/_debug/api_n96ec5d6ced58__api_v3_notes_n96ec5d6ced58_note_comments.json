@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "key": "ncf53470694422",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "「Anthropic という会社の株が、二〇二六年十一月に、アメリカの株式市場に上場した」、参考になりました。\nGogoJungleの王と申します。\n弊社では、トレードに関する知識やコンテンツをお持ちの方へ、ＡＩ搭載型EA・インジケーター・動画・電子書籍・ソフトウェア・オンラインセミナーなどの販売や集客、投資助言に該当する範囲についてもご案内しご支援しています。\n今後、コンテンツ提供や情報発信の幅を広げることにご関心がございましたら、ぜひ一度ご案内させてください。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-28T19:20:47.274+09:00",
+   "updated_at": "2026-12-28T19:20:47.274+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "d871a465e5342de4ea54d4fdcafbee47",
+    "urlname": "ggj_shechu25",
+    "nickname": "ゴゴジャン_王",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/249366381/profile_cedf478e65c127565fed08157455b51b.png?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "n96ec5d6ced58",
+   "is_blocked": false,
+   "is_muted": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}
