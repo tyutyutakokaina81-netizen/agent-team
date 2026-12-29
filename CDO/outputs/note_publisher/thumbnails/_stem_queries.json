@@ -1759,5 +1759,15 @@
    "寒ブリ"
   ],
   "reject": "人物の顔、店名・値札が主題のもの、商品の商標、イラスト、料理だけで魚の姿がないもの"
+ },
+ "2026-12-30_note記事_お年玉_平均は二万円で一番多い答えは三千円": {
+  "queries": [
+   "otoshidama",
+   "pochi bukuro",
+   "otoshidama envelope",
+   "New Year money envelope Japan",
+   "お年玉"
+  ],
+  "reject": "人物の顔、キャラクターの絵柄が主題のもの、商品名、イラスト、名前が書かれた袋"
  }
 }
