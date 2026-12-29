@@ -1752,12 +1752,12 @@
  },
  "2026-12-30_note記事_フクラギとガンド_富山の市場ではブリは重さで三つに分かれる": {
   "queries": [
-   "Japanese amberjack",
-   "Seriola quinqueradiata",
-   "buri fish market",
-   "hamachi whole fish",
-   "ブリ"
+   "yellowtail fish market",
+   "Seriola quinqueradiata fish",
+   "buri yellowtail whole",
+   "Himi fishing port yellowtail",
+   "寒ブリ"
   ],
-  "reject": "人物の顔、店名・値札が主題のもの、商品パッケージ、イラスト、料理だけで魚の姿がないもの"
+  "reject": "人物の顔、店名・値札が主題のもの、商品の商標、イラスト、料理だけで魚の姿がないもの"
  }
 }
