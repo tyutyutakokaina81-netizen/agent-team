@@ -1749,5 +1749,15 @@
    "富山駅"
   ],
   "reject": "人物の顔が分かるもの、店名・看板・広告が主題のもの、商品パッケージの商品名、イラスト"
+ },
+ "2026-12-30_note記事_フクラギとガンド_富山の市場ではブリは重さで三つに分かれる": {
+  "queries": [
+   "Japanese amberjack",
+   "Seriola quinqueradiata",
+   "buri fish market",
+   "hamachi whole fish",
+   "ブリ"
+  ],
+  "reject": "人物の顔、店名・値札が主題のもの、商品パッケージ、イラスト、料理だけで魚の姿がないもの"
  }
 }
