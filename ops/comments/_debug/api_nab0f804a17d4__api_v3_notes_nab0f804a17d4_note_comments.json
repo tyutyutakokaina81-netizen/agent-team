@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-27T08:35:01.001+09:00",
    "updated_at": "2026-12-27T08:35:01.001+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "d5df541b018949f3deafcca8d283f57d",
     "urlname": "ozconsultingeasy",
@@ -39,7 +39,52 @@
    "is_blocked": false,
    "is_muted": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc0625a9df9bc9",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "コメントありがとうございます。黄色の矢印は路面電車のための信号なので、路面電車の走る町でしか見られないものですね。教習で習ったきりの信号が目の前で本当に光っている、というのは、たしかに町の違いを感じる瞬間だと思います。富山の市内電車の通りでも、電車と車が同じ道を分け合って走っています。並走する車までやさしく見えるのが贔屓目かどうかは私には分かりませんが、そう感じてもらえる景色なのはうれしいです。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-29T08:07:09.837+09:00",
+    "updated_at": "2026-12-29T08:07:09.837+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "d5df541b018949f3deafcca8d283f57d",
+     "urlname": "ozconsultingeasy",
+     "nickname": "刻空",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/261487970/profile_0207c79d5a95b79d85e934fa294a3300.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "nab0f804a17d4",
+    "is_blocked": false,
+    "is_muted": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   },
   {
    "key": "nc16912e7900af",

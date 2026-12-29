@@ -322,3 +322,9 @@ DUMP: 画面の実物を /Users/apple/agent-team-run/ops/logs/note_stats_dump.js
 ✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
 X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
 posted: ops/outbox/2026-12-29_003_cowork_code.yaml  id=2026-12-29_003
+[main 2215b150] cowork: daily backfill (english/follow/x-queue) 2026-12-29_080003
+ 16 files changed, 685 insertions(+), 603 deletions(-)
+ create mode 100644 ops/logs/backfill_tags_2026-12-29_082009.log
+ create mode 100644 ops/outbox/2026-12-29_003_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   6f8c5ddd..2215b150  main -> main
