@@ -1779,5 +1779,15 @@
    "かしわめし"
   ],
   "reject": "人物の顔、包装紙の店名・会社名が主題のもの、イラスト"
+ },
+ "2026-12-29_有料note_富山の魚のふるさと納税_12月31日の締め切りと届く時期": {
+  "queries": [
+   "Chionoecetes japonicus",
+   "red snow crab Toyama",
+   "boiled crab Japan",
+   "Himi yellowtail",
+   "紅ズワイガニ"
+  ],
+  "reject": "人物の顔、店名・値札・業者名が主題のもの、商品パッケージ、イラスト"
  }
 }
