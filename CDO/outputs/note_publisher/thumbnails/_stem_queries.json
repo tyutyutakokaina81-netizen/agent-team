@@ -1769,5 +1769,15 @@
    "お年玉"
   ],
   "reject": "人物の顔、キャラクターの絵柄が主題のもの、商品名、イラスト、名前が書かれた袋"
+ },
+ "2026-12-30_note記事_かしわめし_駅のホームで百年以上立ち売りされてきた鶏のご飯": {
+  "queries": [
+   "kashiwa meshi",
+   "kashiwameshi ekiben",
+   "Orio Station ekiben",
+   "chicken rice ekiben",
+   "かしわめし"
+  ],
+  "reject": "人物の顔、包装紙の店名・会社名が主題のもの、イラスト"
  }
 }
