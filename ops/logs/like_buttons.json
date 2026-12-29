@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/springgale/n/n275823dda6ad",
+ "url": "https://note.com/ebi_tankun/n/n54d809e79e85",
  "buttons": [
   {
    "tag": "button",
@@ -58,9 +58,15 @@
   },
   {
    "tag": "button",
-   "txt": "190",
-   "aria": "190スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "この記事を別の言語で読む",
+   "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
   },
   {
    "tag": "button",
@@ -88,8 +94,8 @@
   },
   {
    "tag": "button",
-   "txt": "190",
-   "aria": "190スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -124,18 +130,6 @@
   },
   {
    "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
-  },
-  {
-   "tag": "button",
-   "txt": "",
-   "aria": "",
-   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
-  },
-  {
-   "tag": "button",
    "txt": "スキ",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
@@ -154,8 +148,8 @@
   },
   {
    "tag": "button",
-   "txt": "190",
-   "aria": "190スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -202,8 +196,8 @@
   },
   {
    "tag": "button",
-   "txt": "190",
-   "aria": "190スキ この記事にスキをつけたユーザーを見る",
+   "txt": "2",
+   "aria": "2スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
