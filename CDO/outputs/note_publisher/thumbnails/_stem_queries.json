@@ -1799,5 +1799,15 @@
    "Toyama Chiho Railway 10030"
   ],
   "reject": "人物の顔、他県の鉄道、広告の看板が主題のもの、イラスト"
+ },
+ "2026-12-31_note記事_スルメイカ_富山の春のイカが今年は平年の三分の一だった": {
+  "queries": [
+   "Todarodes pacificus",
+   "Japanese flying squid",
+   "surume ika",
+   "squid fish market Japan",
+   "スルメイカ"
+  ],
+  "reject": "人物の顔、料理店の看板、商品パッケージ、イラスト、ホタルイカ"
  }
 }
