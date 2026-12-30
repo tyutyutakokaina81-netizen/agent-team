@@ -1789,5 +1789,15 @@
    "紅ズワイガニ"
   ],
   "reject": "人物の顔、店名・値札・業者名が主題のもの、商品パッケージ、イラスト"
+ },
+ "2026-12-31_note記事_富山地鉄の新しい駅_赤字とされる南の線に駅を二つ足す方針が出た": {
+  "queries": [
+   "Toyama Chiho Railway Kamidaki Line",
+   "Toyama Chiho Railway train",
+   "Minami-Toyama Station",
+   "富山地方鉄道 上滝線",
+   "Toyama Chiho Railway 10030"
+  ],
+  "reject": "人物の顔、他県の鉄道、広告の看板が主題のもの、イラスト"
  }
 }
