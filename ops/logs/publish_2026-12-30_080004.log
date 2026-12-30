@@ -338,3 +338,9 @@ API .is_recently_tip = false
 ✅ /Users/apple/agent-team-run/ops/x_queue.txt を書き換えました
 X 自動投稿: キー未投入のため投稿していない（bash ops/run_x.sh --setup で入れられる）
 posted: ops/outbox/2026-12-30_003_cowork_code.yaml  id=2026-12-30_003
+[main 4c4edf3c] cowork: daily backfill (english/follow/x-queue) 2026-12-30_080004
+ 14 files changed, 735 insertions(+), 570 deletions(-)
+ create mode 100644 ops/logs/backfill_tags_2026-12-30_082005.log
+ create mode 100644 ops/outbox/2026-12-30_003_cowork_code.yaml
+To https://github.com/tyutyutakokaina81-netizen/agent-team.git
+   e215e513..4c4edf3c  main -> main

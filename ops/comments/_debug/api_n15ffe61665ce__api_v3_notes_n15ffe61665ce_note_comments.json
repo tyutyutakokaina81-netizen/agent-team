@@ -1,0 +1,48 @@
+{
+ "data": [
+  {
+   "key": "ncf9f41ad14946",
+   "comment": {
+    "type": "root",
+    "children": [
+     {
+      "type": "element",
+      "children": [
+       {
+        "type": "text",
+        "value": "折尾駅で百年以上続く立ち売りの姿と、鶏・錦糸卵・海苔の三色が並ぶかしわめしの見た目が、とても印象に残りました。「鶏肉よりもご飯がおいしい」と評判になったという話も、鶏のスープで炊くご飯ならではですね。分からないことは分からないと書かれているところも含め、冷めた状態で食べる駅弁の工夫がよく伝わってきました。"
+       }
+      ],
+      "tag_name": "p"
+     }
+    ]
+   },
+   "like_count": 0,
+   "reply_count": 0,
+   "is_edited": false,
+   "created_at": "2026-12-30T19:21:30.048+09:00",
+   "updated_at": "2026-12-30T19:21:30.048+09:00",
+   "is_liked": false,
+   "is_creator_liked": false,
+   "is_creator_replied": false,
+   "user": {
+    "key": "afc9f130b66b7bbb1b1e01fe2f758c30",
+    "urlname": "mofutann",
+    "nickname": "もふたん",
+    "profile_image_url": "https://assets.st-note.com/production/uploads/images/116920108/profile_385813efcfc1fd0f8747cca2cb537039.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+   },
+   "to_user": null,
+   "comment_like_appeal_text": null,
+   "comment_like_appeal_image": null,
+   "is_root": true,
+   "note_key": "n15ffe61665ce",
+   "is_blocked": false,
+   "is_muted": false,
+   "is_replied_to_root": false,
+   "latest_creator_reply": null
+  }
+ ],
+ "current_page": 1,
+ "next_page": null,
+ "total_count": 1
+}

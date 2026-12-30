@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-28T15:56:15.966+09:00",
    "updated_at": "2026-12-28T15:56:15.966+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "390f573f866301cf844babb8488c774d",
     "urlname": "remioapp",
@@ -39,7 +39,52 @@
    "is_blocked": false,
    "is_muted": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nc76a01b46f6a8",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "コメントありがとうございます。地図と資料を並べて見られるのは、開いたときの画面が広いからこそだと感じています。家のパソコンの画面を手元で読むという使い方は、私はまだ試していません。いまは、手元に置いた資料を開いて読む使い方が中心です。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2026-12-30T08:06:59.344+09:00",
+    "updated_at": "2026-12-30T08:06:59.344+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "390f573f866301cf844babb8488c774d",
+     "urlname": "remioapp",
+     "nickname": "Huynh Long Ngo (Remio)",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/349779412/profile_5595821e54f3e29589b9744a0bcd1bb0.png?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "naa7f6098128f",
+    "is_blocked": false,
+    "is_muted": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,
