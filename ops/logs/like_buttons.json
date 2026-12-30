@@ -1,6 +1,6 @@
 {
  "why": "スキのボタンが見つからない",
- "url": "https://note.com/ebi_tankun/n/n54d809e79e85",
+ "url": "https://note.com/walktosee/n/n98ed2be53a4c",
  "buttons": [
   {
    "tag": "button",
@@ -58,8 +58,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -94,8 +94,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -130,6 +130,18 @@
   },
   {
    "tag": "button",
+   "txt": "",
+   "aria": "",
+   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
+  },
+  {
+   "tag": "button",
+   "txt": "",
+   "aria": "",
+   "cls": "relative m-0 inline-flex touch-manipulation appearance-none items-cent"
+  },
+  {
+   "tag": "button",
    "txt": "スキ",
    "aria": "",
    "cls": "relative m-0 inline-flex cursor-pointer touch-manipulation appearance-"
@@ -148,8 +160,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
@@ -196,8 +208,8 @@
   },
   {
    "tag": "button",
-   "txt": "2",
-   "aria": "2スキ この記事にスキをつけたユーザーを見る",
+   "txt": "3",
+   "aria": "3スキ この記事にスキをつけたユーザーを見る",
    "cls": "ml-2 whitespace-nowrap text-sm text-text-secondary"
   },
   {
