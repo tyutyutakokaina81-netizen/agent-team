@@ -1819,5 +1819,15 @@
    "Karasumi Nagasaki"
   ],
   "reject": "人物の顔、店の看板・店名・値札が主題のもの、商品パッケージ、イラスト、パスタ料理"
+ },
+ "2026-12-30_有料note_高岡氷見の年越し_大晦日の寺の時間と元日の百円電車と番屋街の休み": {
+  "queries": [
+   "Zuiryuji Takaoka",
+   "Zuiryu-ji temple Takaoka",
+   "瑞龍寺 高岡",
+   "Zuiryuji Buddha hall",
+   "Manyosen tram Takaoka"
+  ],
+  "reject": "人物の顔、他県の寺、看板の文字が主題のもの、イラスト"
  }
 }

@@ -118,6 +118,30 @@ def promo_of(md: Path) -> tuple[str, str, int, list[str], str]:
             int(pr.group(1)) if pr else 300, kws, md.name)
 
 
+def _published_date(nid: str) -> str:
+    """note_id → 公開日（YYYY-MM-DD）。registry の recorded_at、無ければ毎朝の公開確認ログから。無ければ空。"""
+    reg = ROOT / "CDO" / "outputs" / "note_publisher" / "published_registry.json"
+    try:
+        for d in json.loads(reg.read_text(encoding="utf-8")):
+            if str(d.get("url", "")).rstrip("/").endswith(nid):
+                v = str(d.get("recorded_at", ""))[:10]
+                date.fromisoformat(v)
+                return v
+    except Exception:
+        pass
+    # 有料記事は registry に載らない → 毎朝の公開確認（ops/logs/verify_new_<日付>.tsv：日付\tnote_id\t判定\t記事）から。
+    for f in sorted((ROOT / "ops" / "logs").glob("verify_new_*.tsv")):
+        try:
+            for ln in f.read_text(encoding="utf-8").splitlines():
+                p = ln.split("\t")
+                if len(p) >= 2 and p[1].strip() == nid:
+                    date.fromisoformat(p[0].strip())
+                    return p[0].strip()
+        except Exception:
+            continue
+    return ""
+
+
 # ---------- 1. 台帳 ----------
 def update_ledger(st: dict, pub: dict) -> list[dict]:
     head, rows, com = read_tsv(LEDGER)
@@ -133,6 +157,15 @@ def update_ledger(st: dict, pub: dict) -> list[dict]:
         nid = pub.get(md.name, "") if md else ""
         if nid:
             r[ix["note_id"]] = nid
+            # 2026-12-30: 書いた夜は『(公開待ち)』のまま台帳に入り、公開後も日付に直す処理が無かった
+            #   → 経過日数が0のまま＝型の集計（n/PV）にも 7日PV にも永久に入らなかった（第14〜17回）。
+            #   公開の記録（published_registry.json の recorded_at）から実際の公開日を書き戻す。
+            try:
+                date.fromisoformat(r[ix["公開予定日"]])
+            except ValueError:
+                pd = _published_date(nid)
+                if pd:
+                    r[ix["公開予定日"]] = pd
             s = st.get(nid, {})
             try:
                 age = (today - date.fromisoformat(r[ix["公開予定日"]])).days
