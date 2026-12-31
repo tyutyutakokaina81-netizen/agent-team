@@ -1842,13 +1842,13 @@
  },
  "2027-01-01_note記事_よごし_大根の葉に味噌とごま油を合わせる砺波の家の料理": {
   "queries": [
-   "daikon greens stir fry",
-   "大根葉 炒め",
-   "radish leaves sesame",
-   "daikon leaves cooked",
-   "大根の葉 料理"
+   "daikon leaves",
+   "radish greens",
+   "zuiki taro stem",
+   "tonburi",
+   "大根葉"
   ],
-  "reject": "肉・魚が主役の料理、店名・商品パッケージ、イラスト、人物の顔"
+  "reject": "肉・魚が主役の料理、2枚以上をつないだ写真、店名・商品パッケージ、イラスト、人物の顔"
  },
  "2027-01-01_note記事_峠の釜めし_駅で売れた数より駅の外で売れた数のほうが多い": {
   "queries": [
