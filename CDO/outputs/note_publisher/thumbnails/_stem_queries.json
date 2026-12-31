@@ -1842,11 +1842,11 @@
  },
  "2027-01-01_note記事_よごし_大根の葉に味噌とごま油を合わせる砺波の家の料理": {
   "queries": [
-   "daikon leaves miso",
-   "大根葉",
-   "radish greens dish",
-   "Japanese vegetable miso dish",
-   "daikon leaf"
+   "daikon greens stir fry",
+   "大根葉 炒め",
+   "radish leaves sesame",
+   "daikon leaves cooked",
+   "大根の葉 料理"
   ],
   "reject": "肉・魚が主役の料理、店名・商品パッケージ、イラスト、人物の顔"
  },

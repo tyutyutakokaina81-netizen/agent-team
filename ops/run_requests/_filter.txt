@@ -1,2 +1,2 @@
 date=2026-12-31
-filter=2027-01-01_note記事
+filter=よごし
