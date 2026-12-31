@@ -1,2 +1,3 @@
-# 最終実行: 2026-12-30T12:37:53Z UTC / 成功: 0 / 失敗: 0
+# 最終実行: 2026-12-31T10:52:58Z UTC / 成功: 0 / 失敗: 1
 # ✗ の行＝取得できなかった記事とその理由。diag= は候補が落ちた内訳。
+  ✗ 2027-01-01_note記事_二十歳の集い_成人の日は十一日でも富山では三日に開く市と五月に開いていた市がある  (tried ['富山 成人式', 'Toyama coming of age day', 'Toyama furisode', '富山 振袖', 'Toyama Seijin Shiki']): RuntimeError — 候補なし（query='Toyama Seijin Shiki'） diag={'pages': 0, 'img': 0, 'nonphoto': 0, 'jp_first': 0}
