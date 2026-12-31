@@ -1832,12 +1832,32 @@
  },
  "2027-01-01_note記事_二十歳の集い_成人の日は十一日でも富山では三日に開く市と五月に開いていた市がある": {
   "queries": [
-   "富山 成人式",
-   "Toyama coming of age day",
-   "Toyama furisode",
-   "富山 振袖",
-   "Toyama Seijin Shiki"
+   "furisode back",
+   "Seijin no Hi furisode",
+   "成人の日 振袖",
+   "Coming of Age Day Japan furisode",
+   "furisode obi"
   ],
-  "reject": "人物の顔（後ろ姿・顔の見えないものは可）、店名・会社名、イラスト、他県の会場"
+  "reject": "人物の顔が見えるもの（後ろ姿・帯・袖だけは可）、店名・写真館名、イラスト、特定の他県の会場名が主題"
+ },
+ "2027-01-01_note記事_よごし_大根の葉に味噌とごま油を合わせる砺波の家の料理": {
+  "queries": [
+   "daikon leaves miso",
+   "大根葉",
+   "radish greens dish",
+   "Japanese vegetable miso dish",
+   "daikon leaf"
+  ],
+  "reject": "肉・魚が主役の料理、店名・商品パッケージ、イラスト、人物の顔"
+ },
+ "2027-01-01_note記事_峠の釜めし_駅で売れた数より駅の外で売れた数のほうが多い": {
+  "queries": [
+   "Toge no kamameshi",
+   "峠の釜めし",
+   "Kamameshi Yokokawa",
+   "Yokokawa Station",
+   "釜めし 駅弁"
+  ],
+  "reject": "会社名・店名の看板が主題、人物の顔、イラスト、別の駅弁"
  }
 }
