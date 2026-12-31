@@ -1,2 +1,2 @@
 date=2026-12-31
-filter=よごし
+filter=高岡なべ祭り
