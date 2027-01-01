@@ -1879,5 +1879,15 @@
    "bed sheets pillow"
   ],
   "reject": "人物の顔、ホテル名・店名・商品ロゴ、イラスト、古い写真・絵画"
+ },
+ "2027-01-02_note記事_合掌造りのライトアップ_菅沼の集落に冬の三晩だけ灯りがともる": {
+  "queries": [
+   "Suganuma Gokayama",
+   "菅沼合掌造り集落",
+   "Gokayama Suganuma snow",
+   "Gokayama light up",
+   "五箇山 菅沼"
+  ],
+  "reject": "人物の顔、白川郷（岐阜）が主題のもの、店名・看板、イラスト"
  }
 }
