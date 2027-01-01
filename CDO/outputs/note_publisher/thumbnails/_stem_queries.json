@@ -1869,5 +1869,15 @@
    "Takaoka winter"
   ],
   "reject": "人物の顔、店名・会社名の看板が主題、イラスト、他県の祭り"
+ },
+ "2027-01-01_note記事_ミラクルピロー_空気で少しずつ動く枕を買った寝つけない夜が多い人に": {
+  "queries": [
+   "pillow bed",
+   "bed pillow",
+   "white pillow",
+   "枕",
+   "pillows on bed"
+  ],
+  "reject": "人物の顔、ホテル名・店名・商品ロゴ、イラスト、子どもの寝顔"
  }
 }
