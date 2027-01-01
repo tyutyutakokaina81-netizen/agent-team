@@ -1872,12 +1872,12 @@
  },
  "2027-01-01_note記事_ミラクルピロー_空気で少しずつ動く枕を買った寝つけない夜が多い人に": {
   "queries": [
-   "pillow bed",
-   "bed pillow",
-   "white pillow",
-   "枕",
-   "pillows on bed"
+   "memory foam pillow",
+   "pillow closeup",
+   "pillows white sheets",
+   "bed with pillows",
+   "pillow"
   ],
-  "reject": "人物の顔、ホテル名・店名・商品ロゴ、イラスト、子どもの寝顔"
+  "reject": "人物の顔、ホテル名・店名・商品ロゴ、イラスト、古い写真・絵画"
  }
 }
