@@ -18,13 +18,13 @@
     ]
    },
    "like_count": 0,
-   "reply_count": 0,
+   "reply_count": 1,
    "is_edited": false,
    "created_at": "2026-12-30T19:21:30.048+09:00",
    "updated_at": "2026-12-30T19:21:30.048+09:00",
    "is_liked": false,
    "is_creator_liked": false,
-   "is_creator_replied": false,
+   "is_creator_replied": true,
    "user": {
     "key": "afc9f130b66b7bbb1b1e01fe2f758c30",
     "urlname": "mofutann",
@@ -39,7 +39,52 @@
    "is_blocked": false,
    "is_muted": false,
    "is_replied_to_root": false,
-   "latest_creator_reply": null
+   "latest_creator_reply": {
+    "key": "nce94f0dcf8718",
+    "comment": {
+     "type": "root",
+     "children": [
+      {
+       "type": "element",
+       "children": [
+        {
+         "type": "text",
+         "value": "読んでくださってありがとうございます。三色の見た目と、ホームでの立ち売りが百年以上続いていることは、調べていて私もいちばん心に残ったところでした。「鶏肉よりもご飯がおいしい」という評判を、鶏のスープで炊いたご飯と結びつけて読んでくださったのも、なるほどと思いました。私はまだ食べていないので、いつか実際に取り寄せたら、冷めたご飯がどうなのかも含めて、あらためて書きたいと思います。"
+        }
+       ],
+       "tag_name": "p"
+      }
+     ]
+    },
+    "like_count": 0,
+    "reply_count": 0,
+    "is_edited": false,
+    "created_at": "2027-01-01T08:06:55.001+09:00",
+    "updated_at": "2027-01-01T08:06:55.001+09:00",
+    "is_liked": false,
+    "is_creator_liked": false,
+    "is_creator_replied": false,
+    "user": {
+     "key": "3f24c0c02b8db78cbc112d8e4d60016c",
+     "urlname": "safe_canna441",
+     "nickname": "てつ",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/270087626/profile_17a96f088a56f81c4d9ab4a5acbc822c.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "to_user": {
+     "key": "afc9f130b66b7bbb1b1e01fe2f758c30",
+     "urlname": "mofutann",
+     "nickname": "もふたん",
+     "profile_image_url": "https://assets.st-note.com/production/uploads/images/116920108/profile_385813efcfc1fd0f8747cca2cb537039.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+    },
+    "comment_like_appeal_text": "スキありがとうございます",
+    "comment_like_appeal_image": null,
+    "is_root": false,
+    "note_key": "n15ffe61665ce",
+    "is_blocked": false,
+    "is_muted": false,
+    "is_replied_to_root": true,
+    "latest_creator_reply": null
+   }
   }
  ],
  "current_page": 1,
