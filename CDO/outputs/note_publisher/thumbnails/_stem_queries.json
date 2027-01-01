@@ -1912,12 +1912,12 @@
  },
  "2027-01-01_有料note_五箇山を1日で回る_高岡駅から世界遺産バス冬の夜の灯りの日": {
   "queries": [
-   "Ainokura gassho",
-   "相倉合掌造り集落",
-   "Gokayama Ainokura snow",
-   "Gokayama winter",
-   "Ainokura Nanto"
+   "Ainokura village",
+   "相倉集落",
+   "Gokayama gassho-zukuri",
+   "Ainokura gassho-zukuri snow",
+   "合掌造り 雪"
   ],
-  "reject": "人物の顔、白川郷（岐阜）が主題のもの、菅沼の紅葉（無料記事と同じ写真）、店名・看板、イラスト"
+  "reject": "人物の顔、白川郷（岐阜）が主題のもの、合掌造りの家が写っていないもの、店名・看板、イラスト"
  }
 }
