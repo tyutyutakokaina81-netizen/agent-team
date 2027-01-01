@@ -1909,5 +1909,15 @@
    "natto"
   ],
   "reject": "人物の顔、商品パッケージの銘柄が主題のもの、イラスト、富山の料理"
+ },
+ "2027-01-01_有料note_五箇山を1日で回る_高岡駅から世界遺産バス冬の夜の灯りの日": {
+  "queries": [
+   "Ainokura gassho",
+   "相倉合掌造り集落",
+   "Gokayama Ainokura snow",
+   "Gokayama winter",
+   "Ainokura Nanto"
+  ],
+  "reject": "人物の顔、白川郷（岐阜）が主題のもの、菅沼の紅葉（無料記事と同じ写真）、店名・看板、イラスト"
  }
 }
