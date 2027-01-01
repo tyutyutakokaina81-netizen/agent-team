@@ -1892,12 +1892,12 @@
  },
  "2027-01-02_note記事_昼セリ_新湊の港では魚の競りが昼過ぎに始まる": {
   "queries": [
-   "Shinminato fish market",
-   "新湊漁港",
-   "fish auction Japan",
-   "Shinminato port",
-   "魚市場 競り"
+   "新湊きっときと市場",
+   "Imizu fishing port",
+   "red snow crab Toyama",
+   "fish market auction tuna floor",
+   "Shinminato Imizu"
   ],
-  "reject": "人物の顔がはっきり写るもの、店名・看板、イラスト、他県の市場が主題のもの"
+  "reject": "人物の顔がはっきり写るもの、店名・看板、イラスト、古い白黒写真、東京の市場が主題のもの"
  }
 }
