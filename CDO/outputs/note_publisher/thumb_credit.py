@@ -31,7 +31,10 @@ CREDIT_MARK = "（見出し画像："
 #   A3 は「サムネはオーナー/cloudが取得」なので owner 提供は想定内だが、
 #   実際に来たのは初めてで（_provenance に0件だった）、R16 が
 #   **自分の写真にクレジットを要求する**状態になっていた。自分の写真に表示義務はない。
-NO_ATTRIB = ("cc0", "public domain", "pd-", "no restrictions", "owner own work")
+# ★2027-01-01 追加: `owner supplied` ＝**オーナーが指定して渡した画像**（自分で撮ったものとは限らない。
+#   例＝ミラクルピローの記事に、オーナーが商品の写真を「サムネはこれ」と渡した）。
+#   コモンズの画像ではないので、コモンズ式のクレジット行は入れない。使うかどうかはオーナーの判断。
+NO_ATTRIB = ("cc0", "public domain", "pd-", "no restrictions", "owner own work", "owner supplied")
 # CC BY 系はライセンス本文へのリンクが要求される。よく出るものだけ持つ（未知なら名前のみ表示）。
 LICENSE_URLS = {
     "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
