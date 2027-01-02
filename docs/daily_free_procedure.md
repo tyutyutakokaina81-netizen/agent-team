@@ -42,6 +42,8 @@
 - A4：店名・町名・地区名・住所・個人名を書かない（市まで）。
 
 ## 3. サムネ
+
+- （2027-01-02 追加）**その夜の3本のサムネは1回の実行でまとめて取れる**：`ops/run_requests/_filter.txt` の `filter=` に3本に共通する部分（例＝`2027-01-03_note記事`）を書く。1本ずつ3回待つより早い。記事名に『富山』『高岡』などの土地名があると、検索語がすべて土地名つきになる（場所の決まり）。写真が土地に依らない記事（寿司一般・タイヤなど）は `fetch_thumbnails_wikimedia.py` の `PLACE_EXEMPT` に理由つきで足してから取る。
 - `CDO/outputs/note_publisher/thumbnails/_stem_queries.json` に記事ごとの `{"queries":[...],"reject":"..."}`。
   『富山』を名乗る記事は土地名入りの語を含める。
 - **記事の md を push してから**取得を起こす（fetcher は CMO/outputs を見て回る）。
