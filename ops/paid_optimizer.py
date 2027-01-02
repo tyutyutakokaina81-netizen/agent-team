@@ -331,6 +331,40 @@ def plan_next(live_all: list[dict], st: dict) -> dict:
 
 
 # ---------- 4. 一覧 ----------
+def funnel_lines(live: list[dict]) -> list[str]:
+    """2027-01-02 追加（オーナー『改善して、何が不足してたのか分析すること』）。
+    有料の壁を3段に分けて毎朝数える：①表示（届いているか）②表示→開かれた率（無料との差）③開かれた→購入。
+    ④題名の【英語版つき】の有無で開かれた率を分けて出す（1/2 から括弧なしを試すため）。
+    数字は ops/note_stats.tsv（ダッシュボードの実物）から。重複公開の分も画面に出ている数なので含める。"""
+    head, rows, _ = read_tsv(STATS)
+    def n(v):
+        v = (v or "").replace(",", "")
+        return int(v) if v.isdigit() else None
+    paid_ids = {x["nid"] for x in live}
+    P = {"imp": 0, "pv": 0}; F = {"imp": 0, "pv": 0}
+    br = {"あり": [0, 0], "なし": [0, 0]}
+    for r in rows:
+        d = dict(zip(head, r))
+        i, v = n(d.get("imp")), n(d.get("pv"))
+        if i is None or v is None:
+            continue
+        t = d.get("title", "")
+        if d.get("note_id") in paid_ids:
+            P["imp"] += i; P["pv"] += v
+            k = "あり" if "英語版つき" in t else "なし"
+            br[k][0] += i; br[k][1] += v
+        elif (d.get("date") or "") >= "2026-12-11":
+            F["imp"] += i; F["pv"] += v
+    def pct(a, b): return f"{a / b * 100:.1f}%" if b else "-"
+    sales = sum(x["sales"] for x in live)
+    out = ["", "## 三段の壁（毎朝の実測）",
+           f"- ① 表示：有料 {P['imp']}回（1本あたり {P['imp'] // max(len(live), 1)}回）",
+           f"- ② 表示→開かれた率：有料 {pct(P['pv'], P['imp'])} ／ 同じ時期の無料 {pct(F['pv'], F['imp'])}",
+           f"- ③ 開かれた→購入：{sales}冊 ／ 開かれた {P['pv']}回（判断線＝150回で無料部分の見せ方を変える・300回で毎日やめる案）",
+           f"- ④ 題名の【英語版つき】：あり {pct(br['あり'][1], br['あり'][0])}（表示{br['あり'][0]}）／なし {pct(br['なし'][1], br['なし'][0])}（表示{br['なし'][0]}）"]
+    return out
+
+
 def dashboard(live: list[dict], plan: dict, log: list[str]) -> str:
     total_sales = sum(x["sales"] for x in live)
     lines = [f"# 有料テスト ダッシュボード（{date.today().isoformat()}・paid_optimizer.py が毎朝書く）", "",
@@ -338,6 +372,7 @@ def dashboard(live: list[dict], plan: dict, log: list[str]) -> str:
              f"- 次に書く型: **{plan['type']}**（{plan['why']}）",
              f"- 次の価格: **¥{plan['price']}**（{plan['price_why']}）", "", "## 今朝の配分"]
     lines += [f"- {l}" for l in log] or ["- なし"]
+    lines += funnel_lines(live)
     lines += ["", "## 各回", "| 記事 | 経過日数 | PV | 売上 |", "|---|---|---|---|"]
     lines += [f"| {x['md'].name[:40]} | {x['age']} | {x['pv']} | {x['sales']} |" for x in live] or ["| まだ無い | | | |"]
     lines += ["", "## 読者が来ている題材（PV上位・次の題材の近く）"]
