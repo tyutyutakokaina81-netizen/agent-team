@@ -1962,11 +1962,11 @@
  },
  "2027-01-02_有料note_2027年3月13日のダイヤ改正_富山高岡氷見で変わる10のこと": {
   "queries": [
-   "Ainokaze Toyama Railway 521",
-   "あいの風とやま鉄道 521系",
-   "Ainokaze Toyama Railway",
-   "Toyama Emaki 413",
-   "Toyama Station Ainokaze"
+   "Ainokaze Toyama Railway Takaoka Station",
+   "高岡駅 あいの風とやま鉄道",
+   "Takaoka Station train",
+   "Ainokaze Toyama Railway 521 Toyama",
+   "富山駅 あいの風とやま鉄道"
   ],
   "reject": "人物の顔、駅名以外の店名・看板、ナンバープレート、イラスト、他県の鉄道会社の車両だけのもの"
  }
