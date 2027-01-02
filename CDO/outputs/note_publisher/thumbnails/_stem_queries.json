@@ -1932,12 +1932,12 @@
  },
  "2027-01-03_note記事_富山湾鮨_十貫と県の米と汁物決まりは三つだけ": {
   "queries": [
-   "nigiri sushi",
-   "sushi nigiri set",
-   "握り寿司",
-   "nigirizushi",
-   "sushi platter nigiri"
+   "寿司 盛り合わせ",
+   "nigiri sushi assortment Japan",
+   "sushi moriawase",
+   "nigiri sushi on geta",
+   "上寿司"
   ],
-  "reject": "人物の顔、店名・看板・のれんの文字、回転寿司のレーン、イラスト、巻き寿司だけのもの"
+  "reject": "人物の顔、店名・看板・のれんの文字、回転寿司のレーン、イラスト、うなぎ・巻き寿司だけのもの、海外の家庭料理"
  }
 }
