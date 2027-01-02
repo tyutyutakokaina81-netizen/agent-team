@@ -387,6 +387,17 @@ def funnel_lines(live: list[dict]) -> list[str]:
             F["imp"] += i; F["pv"] += v
     def pct(a, b): return f"{a / b * 100:.1f}%" if b else "-"
     sales = sum(x["sales"] for x in live)
+    # 2027-01-02: 毎朝の値を1行ずつ残す（オーナー『日々分析して改善するように』）。同じ日は上書き。
+    if GO:
+        log_p = ROOT / "ops" / "logs" / "paid_funnel_daily.tsv"
+        hdr = "date\tpaid_n\tpaid_imp\tpaid_pv\tpaid_ctr\tfree_imp\tfree_pv\tfree_ctr\tsales\tbracket_ctr\tnobracket_ctr\tnobracket_imp"
+        old = log_p.read_text(encoding="utf-8").splitlines()[1:] if log_p.exists() else []
+        today = date.today().isoformat()
+        row = "\t".join([today, str(len(live)), str(P["imp"]), str(P["pv"]), pct(P["pv"], P["imp"]),
+                         str(F["imp"]), str(F["pv"]), pct(F["pv"], F["imp"]), str(sales),
+                         pct(br["あり"][1], br["あり"][0]), pct(br["なし"][1], br["なし"][0]), str(br["なし"][0])])
+        rows = [r for r in old if not r.startswith(today)] + [row]
+        log_p.write_text(hdr + "\n" + "\n".join(sorted(rows)) + "\n", encoding="utf-8")
     out = ["", "## 三段の壁（毎朝の実測）",
            f"- ① 表示：有料 {P['imp']}回（1本あたり {P['imp'] // max(len(live), 1)}回）",
            f"- ② 表示→開かれた率：有料 {pct(P['pv'], P['imp'])} ／ 同じ時期の無料 {pct(F['pv'], F['imp'])}",

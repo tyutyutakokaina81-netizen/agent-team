@@ -358,6 +358,7 @@ fi
 #   数字は前の朝に取った ops/note_stats.tsv を使う。note には触らない。
 python3 ops/paid_optimizer.py --go 2>&1 | sed -n '3,8p' || true
 git add CAO/research/2026-12-11_有料記事テスト台帳.tsv CAO/outputs/paid_dashboard.md ops/paid_next_plan.json CDO/outputs/note_footer/paid_footer_manifest.json 2>/dev/null || true
+git add -f ops/logs/paid_funnel_daily.tsv 2>/dev/null || true
 
 FOOTER_SCRIPT="CDO/outputs/note_footer/append_paid_footer.py"
 FOOTER_STATE="CDO/outputs/note_footer/.append_state.json"
