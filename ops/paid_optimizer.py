@@ -186,8 +186,38 @@ def update_ledger(st: dict, pub: dict) -> list[dict]:
 
 
 # ---------- 2. 案内の配分 ----------
+# 2027-01-02: 期限の過ぎた有料記事を無料記事の案内に足し続けていた（12/31締め切りのふるさと納税を 1/2 にも登録）。
+#   中身が『その日まで』の記事は、期限の翌日から案内しない。新しい記事は PROMO 行に until=YYYY-MM-DD を書けばよい。
+PROMO_UNTIL = {
+    "有料note_富山の魚のふるさと納税": "2026-12-31",
+    "有料note_高岡氷見の年越し": "2027-01-01",
+    "有料note_富山高岡氷見の1月何がいつあるか": "2027-01-31",
+    "有料note_富山の1月雪と寒さはどのくらいか": "2027-01-31",
+    "有料note_富山で1月に食べるもの": "2027-01-31",
+    "有料note_高岡なべ祭り": "2027-01-17",
+    "有料note_富山の2月何がいつあるか": "2027-02-28",
+    "有料note_富山で2月に食べるもの": "2027-02-28",
+    "有料note_五箇山を1日で回る": "2027-02-21",
+    "有料note_この冬の富山高岡氷見": "2027-03-31",
+    "有料note_ひみ寒ぶり今季は": "2027-03-31",
+    "有料note_富山のカニこの冬どれを買うか": "2027-03-20",
+}
+
+
+def promo_until(md: Path) -> str:
+    m = re.search(r"<!-- PROMO [^>]*until=(\d{4}-\d{2}-\d{2})", md.read_text(encoding="utf-8"))
+    if m:
+        return m.group(1)
+    return next((d for k, d in PROMO_UNTIL.items() if k in md.name), "")
+
+
 def allocate(live: list[dict], st: dict) -> list[str]:
     log = []
+    today = date.today().isoformat()
+    expired = [x for x in live if (promo_until(x["md"]) or "9999") < today]
+    for x in expired:
+        log.append(f"案内しない（期限 {promo_until(x['md'])} を過ぎた）: {x['md'].name[:40]}")
+    live = [x for x in live if x not in expired]
     if not live:
         return ["案内: 公開済みの有料テストがまだ無い（公開されたら翌朝から配る）"]
     free = public_free()
