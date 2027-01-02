@@ -386,6 +386,13 @@ def fetch_comments_via_api(page, note_key: str, debug: bool = False, note_id: st
         got = _walk_comments(data, [], _replied)
         # 記事本文そのもの（長すぎるもの）は除く＝コメントだけ残す
         got = [g for g in got if 1 <= len(g["text"]) <= 2000]
+        # ★2027-01-02: 返信済みの root の**下に付いた返信**を拾う。
+        #   この API は root と「こちらの最新の返信（latest_creator_reply）」しか返さない。
+        #   相手がこちらの返信にさらに返信すると、root の reply_count だけが増え、本文はどこにも無い
+        #   （実例＝iPhone Duo の記事：コメント数 2→3・reply_count=2 なのに『返信待ちなし』で DONE）。
+        #   返信の一覧を返す URL は A1 で確かめられないので、候補を順に試し、応答はすべて保存する。
+        #   どれも取れなければ『未確認の返信』として ops/comments/unseen_replies.tsv に残す（夜に人が見る）。
+        got += _nested_replies(page, data, note_key, summary, debug)
         if got:
             log(f"    API命中: {url} （{len(got)}件）")
             _write_api_summary(note_key, note_id, summary)
@@ -399,6 +406,97 @@ def fetch_comments_via_api(page, note_key: str, debug: bool = False, note_id: st
             return [], saved, len(_replied)
     _write_api_summary(note_key, note_id, summary)
     return [], saved, 0
+
+
+_REPLY_PATHS = [
+    "https://note.com/api/v3/note_comments/{ck}/replies",
+    "https://note.com/api/v3/notes/{key}/note_comments/{ck}/replies",
+    "https://note.com/api/v3/note_comments/{ck}/children",
+    "https://note.com/api/v3/notes/{key}/note_comments?parent_key={ck}",
+]
+_SELF = "safe_canna441"
+
+
+def _nested_replies(page, data, note_key, summary, debug):
+    """返信済みの root で reply_count がこちらの返信数より多いものについて、下の返信を取りに行く。"""
+    out = []
+    roots = data.get("data") if isinstance(data, dict) else None
+    if not isinstance(roots, list):
+        return out
+    for r in roots:
+        if not isinstance(r, dict) or not r.get("is_creator_replied"):
+            continue
+        rc = r.get("reply_count") or 0
+        lcr = r.get("latest_creator_reply") or {}
+        if rc <= 1:
+            continue                       # 返信はこちらの1件だけ＝取りに行かない
+        ck = str(r.get("key") or "")
+        since = str(lcr.get("created_at") or "")
+        found = False
+        for tpl in _REPLY_PATHS:
+            url = tpl.format(ck=ck, key=note_key)
+            try:
+                resp = page.request.get(url, timeout=20000)
+            except Exception as e:
+                summary.append((url, f"err:{type(e).__name__}", "", ""))
+                continue
+            summary.append((url, str(resp.status), "", ""))
+            if resp.status != 200:
+                continue
+            try:
+                d2 = resp.json()
+            except Exception:
+                continue
+            if debug:
+                try:
+                    _t = re.sub(r"[^A-Za-z0-9]+", "_", url.split("note.com/")[-1])[:60]
+                    (DEBUG_DIR / f"api_{note_key}__reply_{_t}.json").write_text(
+                        json.dumps(d2, ensure_ascii=False, indent=1)[:200000], encoding="utf-8")
+                except Exception:
+                    pass
+            items = []
+            def _w(o):
+                if isinstance(o, dict):
+                    if o.get("key") and isinstance(o.get("user"), dict) and o.get("comment") is not None:
+                        items.append(o)
+                    for v in o.values():
+                        _w(v)
+                elif isinstance(o, list):
+                    for v in o:
+                        _w(v)
+            _w(d2)
+            if not items:
+                continue
+            found = True
+            for it in items:
+                u = it.get("user") or {}
+                if (u.get("urlname") or "") == _SELF or str(it.get("key")) == ck:
+                    continue
+                if since and str(it.get("created_at") or "") <= since:
+                    continue                # こちらの最新の返信より前＝返信済み
+                body = it.get("comment")
+                if isinstance(body, dict):
+                    body = _rich_text(body)
+                body = (body or "").strip()
+                if not body:
+                    continue
+                who = (u.get("nickname") or "").strip()
+                h = (u.get("urlname") or "").strip()
+                out.append({"author": f"{who}(@{h})" if h else who, "text": body,
+                            "id": str(it.get("key") or "")})
+            break
+        if not found:
+            log(f"    ⚠️ 返信済みのコメント {ck} の下に、こちらの返信以外の返信が {rc - 1} 件ある見込み（本文は取れなかった）")
+            try:
+                f = COMMENT_DIR / "unseen_replies.tsv"
+                head = not f.exists() or f.stat().st_size == 0
+                with open(f, "a", encoding="utf-8") as fh:
+                    if head:
+                        fh.write("at\tnote_key\troot_key\treply_count\tlatest_creator_reply_at\n")
+                    fh.write(f"{datetime.datetime.now().isoformat(timespec='seconds')}\t{note_key}\t{ck}\t{rc}\t{since}\n")
+            except Exception:
+                pass
+    return out
 
 
 def _write_api_summary(note_key, note_id, rows):
