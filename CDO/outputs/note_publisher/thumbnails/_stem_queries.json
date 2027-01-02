@@ -1929,5 +1929,15 @@
    "Zuiryuji Takaoka temple building"
   ],
   "reject": "絵画・屏風・掛け軸、人物の顔、別の寺、看板、イラスト"
+ },
+ "2027-01-03_note記事_富山湾鮨_十貫と県の米と汁物決まりは三つだけ": {
+  "queries": [
+   "nigiri sushi Toyama",
+   "富山 寿司 握り",
+   "sushi set nigiri ten pieces",
+   "Toyama sushi",
+   "nigiri sushi platter"
+  ],
+  "reject": "人物の顔、店名・看板・のれんの文字、回転寿司のレーン、イラスト、他県の店が主題のもの"
  }
 }
