@@ -1932,12 +1932,32 @@
  },
  "2027-01-03_note記事_富山湾鮨_十貫と県の米と汁物決まりは三つだけ": {
   "queries": [
-   "寿司 盛り合わせ",
-   "nigiri sushi assortment Japan",
-   "sushi moriawase",
-   "nigiri sushi on geta",
-   "上寿司"
+   "sushi counter nigiri Japan",
+   "Edomae sushi nigiri",
+   "nigiri sushi tuna squid shrimp",
+   "sushi nigiri plate Japan restaurant",
+   "お寿司"
   ],
-  "reject": "人物の顔、店名・看板・のれんの文字、回転寿司のレーン、イラスト、うなぎ・巻き寿司だけのもの、海外の家庭料理"
+  "reject": "人物の顔、店名・看板・のれんの文字、回転寿司のレーン、イラスト、うなぎ・巻き寿司・押し寿司だけのもの、ファイル名に店名"
+ },
+ "2027-01-03_note記事_冬タイヤ_雪の道を夏のタイヤで走ると反則金の対象になる": {
+  "queries": [
+   "snow tire",
+   "winter tire tread",
+   "studless tire",
+   "スタッドレスタイヤ",
+   "snow tyre close-up"
+  ],
+  "reject": "人物の顔、ナンバープレートが読めるもの、店名・看板・ブランドロゴが主題のもの、事故車、イラスト"
+ },
+ "2027-01-03_note記事_えびめし_黒いのはえびではなくソースの色": {
+  "queries": [
+   "えびめし",
+   "ebimeshi",
+   "Okayama ebimeshi",
+   "えびめし 岡山",
+   "shrimp fried rice dark sauce"
+  ],
+  "reject": "人物の顔、店名・看板、白いえびピラフ、別の料理、イラスト"
  }
 }
