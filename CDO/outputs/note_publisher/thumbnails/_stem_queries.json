@@ -1922,12 +1922,12 @@
  },
  "2027-01-02_note記事_瑞龍寺_仏殿の屋根は瓦ではなく鉛でできている": {
   "queries": [
-   "Zuiryuji Takaoka",
-   "瑞龍寺 仏殿",
    "Zuiryu-ji Butsuden",
-   "瑞龍寺 高岡",
-   "Zuiryuji temple Toyama"
+   "Zuiryuji Buddha hall",
+   "瑞龍寺 仏殿",
+   "Zuiryu-ji Sanmon",
+   "Zuiryuji Takaoka temple building"
   ],
-  "reject": "人物の顔、別の寺、看板・店名、イラスト"
+  "reject": "絵画・屏風・掛け軸、人物の顔、別の寺、看板、イラスト"
  }
 }
